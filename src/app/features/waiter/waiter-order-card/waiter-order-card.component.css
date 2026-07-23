@@ -1,0 +1,193 @@
+.order-card-container {
+  position: relative;
+  margin: 12px;
+  background-color: var(--main-color);
+  border-radius: 10px;
+}
+
+.order-card-container.new {
+  border: 1px solid var(--order-status-new);
+  box-shadow: 0 0 7px var(--order-status-new);
+}
+.order-card-container.preparing {
+  border: 1px solid var(--order-status-prepering);
+  box-shadow: 0 0 7px var(--order-status-prepering);
+}
+.order-card-container.ready {
+  border: 1px solid var(--order-status-ready);
+  box-shadow: 0 0 7px var(--order-status-ready);
+}
+.order-card-container.completed,
+.order-card-container.cancelled {
+  pointer-events: none;
+  opacity: 0.5;
+  box-shadow: 0 0 7px var(--menu-navbar-shadow);
+}
+
+.section1 {
+  display: flex;
+  justify-content: space-between;
+}
+.status-n-table {
+  padding-top: 15px;
+  padding-left: 15px;
+}
+.table-number {
+  font-size: 1.4em;
+  font-weight: bold;
+  padding-top: 10px;
+}
+.status {
+  color: white;
+  font-size: 0.7em;
+  border-radius: 50px;
+  padding: 5px 15px;
+}
+.status.new {
+  background-color: var(--order-status-new);
+}
+.status.preparing {
+  background-color: var(--order-status-prepering);
+}
+.status.ready {
+  background-color: var(--order-status-ready);
+}
+.status.completed {
+  background-color: var(--order-status-completed);
+}
+.status.cancelled {
+  background-color: var(--order-status-canceled);
+}
+
+.time-n-menu {
+  display: flex;
+  padding: 5px;
+}
+.time-n-menu .order-options-btn {
+  color: rgb(0, 0, 0);
+  font-size: 1em;
+  height: 20px;
+  width: 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: transparent;
+}
+.order-options-container {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  border: 1px solid var(--separator-text);
+  border-radius: 10px;
+  background-color: var(--bgc-color);
+  transform-origin: top right;
+  transform: scale(0);
+  transition: 0.3s;
+}
+.order-options-container.visible {
+  transform: scale(1);
+  z-index: 1;
+}
+.order-options-overlay {
+  position: absolute;
+  inset: 0;
+}
+.create-time {
+  font-size: 0.8em;
+  font-weight: bold;
+  padding: 10px;
+}
+.notes-container {
+  display: flex;
+  align-items: flex-start;
+}
+.notes {
+  width: 100%;
+  font-size: 0.8em;
+  margin: 0 10px;
+  margin-bottom: 10px;
+  padding: 9px;
+  border: 1px solid rgb(165, 165, 165);
+  border-radius: 5px;
+}
+.notes h4 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.notes.waiter {
+  color: green;
+  padding-bottom: 1px;
+}
+.notes textarea {
+  font-family: "Inter", sans-serif;
+  margin-bottom: 0;
+  padding: 2px;
+  background-color: transparent;
+  border: none;
+  width: 100%;
+  min-height: 20px;
+}
+.section3 {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.status-btn {
+  color: white;
+  font-size: 0.9em;
+  height: 40px;
+  min-width: 100px;
+  padding: 5px;
+  border-radius: 10px;
+  border: none;
+  box-shadow: 0 0 4px var(--menu-navbar-shadow);
+}
+.status-btn.accept {
+  background-color: var(--order-status-new);
+}
+.status-btn.ready {
+  position: relative;
+  background-color: var(--order-status-prepering);
+}
+.status-btn.complete {
+  background-color: var(--order-status-ready);
+}
+.status-btn.cancel {
+  background-color: var(--order-status-canceled);
+}
+.status-btn.edit-note {
+  background-color: rgb(180, 180, 180);
+}
+
+.chef-status {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+  font-size: 1.4em;
+  height: 40px;
+  width: 40px;
+  background-color: rgb(180, 193, 255);
+  border-radius: 10px;
+}
+.chef-status.ready {
+  background-color: rgb(83, 111, 255);
+}
+.ready-btns-wrapper {
+  display: flex;
+  gap: 15px;
+}
+.is-ready-info {
+  position: absolute;
+  top: -11px;
+  right: -9px;
+  font-size: 17px;
+  color: green;
+}

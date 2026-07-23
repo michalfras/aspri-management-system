@@ -1,0 +1,32 @@
+@if(selectedProducts.length > 0){
+
+<ul>
+  <h3>{{ title }}</h3>
+  @for(product of selectedProducts; track product){
+
+  <li #item (click)="item.classList.toggle('completed')">
+    <div class="product-row">
+      <span class="product-qty">{{ product.quantity }}</span>
+      <i class="fa-solid fa-xmark"></i>
+      <div class="product-name-container">
+        <span class="product-name">
+          {{ languageService.getTranslatedName(product.product) }}
+        </span>
+        @if(product.selectedChoice){
+        <span class="product-choice">
+          Wybrano :
+          {{ languageService.getTranslatedChoice(product.selectedChoice) }}
+        </span>
+        }
+      </div>
+    </div>
+
+    @if(usedBy === 'waiter'){
+    <p class="product-price">
+      {{ product.selectedChoice?.price ?? product.product.price }} zł
+    </p>
+    }
+  </li>
+  }
+</ul>
+}

@@ -14,18 +14,62 @@
       "choices": [
         {
           "labelKey": "MENU.KOTLET_SCHABOWY.CHOICE_A",
+          "adminLabel": {
+            "pl": "Frytki",
+            "en": "French fries",
+            "ger": "Pommes frites",
+            "jpn": "フライドポテト",
+            "ukr": "Картопля фрі"
+          },
           "price": 42
         },
         {
           "labelKey": "MENU.KOTLET_SCHABOWY.CHOICE_B",
+          "adminLabel": {
+            "pl": "Ziemniaczki ze skórką",
+            "en": "Skin-on potatoes",
+            "ger": "Kartoffeln mit Schale",
+            "jpn": "皮付きポテト",
+            "ukr": "Картопля в шкірці"
+          },
           "price": 42
         },
         {
           "labelKey": "MENU.KOTLET_SCHABOWY.CHOICE_C",
-          "price": 42
+          "adminLabel": {
+            "pl": "Ziemniaki gotowane",
+            "en": "Boiled potatoes",
+            "ger": "Salzkartoffeln",
+            "jpn": "茹でじゃがいも",
+            "ukr": "Варена картопля"
+          },
+          "price": 642
         }
       ],
-      "isHidden": false
+      "isHidden": true,
+      "adminName": {
+        "pl": "Kotlet Schabowy",
+        "en": "Breaded Pork Cutlet",
+        "ger": "Schweineschnitzel",
+        "jpn": "豚ロースカツ",
+        "ukr": "Відбивна зі свинини"
+      },
+      "adminInfo": {
+        "pl": "Tradycyjny panierowany kotlet schabowy smażony na złoty kolor. Do wyboru frytki lub ziemniaczki ze skórką, podawany z bukietem surówek.",
+        "en": "Traditional breaded pork cutlet, fried until golden and crispy. Served with a choice of French fries or skin-on potatoes, accompanied by a selection of fresh salads.",
+        "ger": "Traditionelles paniertes Schweineschnitzel, goldbraun und knusprig gebraten. Serviert mit Pommes frites oder Kartoffeln mit Schale nach Wahl sowie einem Salatbouquet.",
+        "jpn": "伝統的な豚ロースカツを香ばしく黄金色に揚げました。フライドポテトまたは皮付きポテトからお選びいただけます。サラダの盛り合わせ付き。",
+        "ukr": "Відбивна зі свинини"
+      },
+      "adminShortInfo": {
+        "pl": "( 1,3 )",
+        "en": "( 1,3 )",
+        "ger": "( 1,3 )",
+        "jpn": "( 1,3 )",
+        "ukr": "( 1,3 )"
+      },
+      "badge": "",
+      "showInfoInMenu": false
     },
     {
       "id": 2,
@@ -37,23 +81,66 @@
       "category": "food",
       "subcategory": "main-dishes",
       "isPopular": true,
-      "badge": "favourite",
+      "badge": "beer",
       "forcePopup": false,
       "choices": [
         {
           "labelKey": "MENU.KOTLET_DRWALA.CHOICE_A",
+          "adminLabel": {
+            "pl": "Frytki",
+            "en": "French fries",
+            "ger": "Pommes frites",
+            "jpn": "フライドポテト",
+            "ukr": "Картопля фрі"
+          },
           "price": 44
         },
         {
           "labelKey": "MENU.KOTLET_DRWALA.CHOICE_B",
+          "adminLabel": {
+            "pl": "Ziemniaczki ze skórką",
+            "en": "Skin-on potatoes",
+            "ger": "Kartoffeln mit Schale",
+            "jpn": "皮付きポテト",
+            "ukr": "Картопля в шкірці"
+          },
           "price": 44
         },
         {
           "labelKey": "MENU.KOTLET_DRWALA.CHOICE_C",
+          "adminLabel": {
+            "pl": "Ziemniaki gotowane",
+            "en": "Boiled potatoes",
+            "ger": "Salzkartoffeln",
+            "jpn": "茹でじゃがいも",
+            "ukr": "Варена картопля"
+          },
           "price": 44
         }
       ],
-      "isHidden": false
+      "isHidden": false,
+      "adminName": {
+        "pl": "Kotlet Drwala",
+        "en": "Lumberjack Cutlet",
+        "ger": "Holzfäller-Schnitzel",
+        "jpn": "木こり風ポークカツ",
+        "ukr": "Відбивна «Дроворуб»"
+      },
+      "adminInfo": {
+        "pl": "Klasyczny kotlet schabowy zapiekany z grillowanym boczkiem, papryką, cebulą i serem. Do wyboru frytki lub ziemniaczki ze skórką, podawany z bukietem surówek.",
+        "en": "Classic breaded pork cutlet baked with grilled bacon, bell pepper, onion and cheese. Served with a choice of French fries or skin-on potatoes, accompanied by a selection of fresh salads.",
+        "ger": "Klassisches Schweineschnitzel, überbacken mit gegrilltem Speck, Paprika, Zwiebeln und Käse. Serviert mit Pommes frites oder Kartoffeln mit Schale nach Wahl sowie einem Salatbouquet",
+        "jpn": "定番のポークカツに、グリルしたベーコン、パプリカ、玉ねぎ、チーズをのせて焼き上げました。フライドポテトまたは皮付きポテトからお選びいただけます。サラダの盛り合わせ付き。",
+        "ukr": "Класична свиняча відбивна, запечена з обсмаженим беконом, солодким перцем, цибулею та сиром. Подається на вибір із картоплею фрі або картоплею в шкірці та асорті зі свіжих салатів."
+      },
+      "adminShortInfo": {
+        "pl": "( 1,3 )",
+        "en": "( 1,3 )",
+        "ger": "( 1,3 )",
+        "jpn": "( 1,3 )",
+        "ukr": "( 1,3 )"
+      },
+      "showInfoInMenu": false
     },
     {
       "id": 3,
@@ -69,45 +156,62 @@
       "choices": [
         {
           "labelKey": "MENU.ROLADKA_SCHABOWA.CHOICE_A",
+          "adminLabel": {
+            "pl": "Frytki",
+            "en": "French fries",
+            "ger": "Pommes frites",
+            "jpn": "フライドポテト",
+            "ukr": "Картопля фрі"
+          },
           "price": 44
         },
         {
           "labelKey": "MENU.ROLADKA_SCHABOWA.CHOICE_B",
+          "adminLabel": {
+            "pl": "Ziemniaczki ze skórką",
+            "en": "Skin-on potatoes",
+            "ger": "Kartoffeln mit Schale",
+            "jpn": "皮付きポテト",
+            "ukr": "Картопля в шкірці"
+          },
           "price": 44
         },
         {
           "labelKey": "MENU.ROLADKA_SCHABOWA.CHOICE_C",
-          "price": 44
+          "adminLabel": {
+            "pl": "Ziemniaki gotowane",
+            "en": "Boiled potatoes",
+            "ger": "Salzkartoffeln",
+            "jpn": "茹でじゃがいも",
+            "ukr": "Варена картопля"
+          },
+          "price": 244
         }
       ],
-      "isHidden": false
-    },
-    {
-      "id": 4,
-      "nameKey": "MENU.CORDON_BLEU.NAME",
-      "shortInfoKey": "MENU.CORDON_BLEU.SHORT",
-      "infoKey": "MENU.CORDON_BLEU.INFO",
-      "price": 46,
-      "image": "images/food/cordon-bleu.webp",
-      "category": "food",
-      "subcategory": "main-dishes",
-      "isPopular": false,
-      "forcePopup": false,
-      "choices": [
-        {
-          "labelKey": "MENU.ROLADKA_SCHABOWA.CHOICE_A",
-          "price": 46
-        },
-        {
-          "labelKey": "MENU.ROLADKA_SCHABOWA.CHOICE_B",
-          "price": 46
-        },
-        {
-          "labelKey": "MENU.ROLADKA_SCHABOWA.CHOICE_C",
-          "price": 46
-        }
-      ],
-      "isHidden": false
+      "isHidden": false,
+      "adminName": {
+        "pl": "Roladka Schabowaooooooo",
+        "en": "Pork Loin Roll",
+        "ger": "Schweineroulade",
+        "jpn": "豚ロースロール",
+        "ukr": "Рулет зі свинячої корейки"
+      },
+      "adminInfo": {
+        "pl": "Roladka schabowa z pieczarkami i cebulą. Do wyboru frytki lub ziemniaczki ze skórką, podawana z bukietem surówek.",
+        "en": "Pork loin roll stuffed with mushrooms and onion. Served with a choice of French fries or skin-on potatoes, accompanied by a selection of fresh salads.",
+        "ger": "Schweineroulade gefüllt mit Champignons und Zwiebeln. Serviert mit Pommes frites oder Kartoffeln mit Schale nach Wahl sowie einem Salatbouquet.",
+        "jpn": "マッシュルームと玉ねぎを包んだ豚ロースロール。フライドポテトまたは皮付きポテトからお選びいただけます。サラダの盛り合わせ付き。",
+        "ukr": "Рулет зі свинячої корейки з печерицями та цибулею. Подається на вибір із картоплею фрі або картоплею в шкірці та асорті зі свіжих салатів."
+      },
+      "adminShortInfo": {
+        "pl": "( 1,3 )",
+        "en": "( 1,3 )",
+        "ger": "( 1,3 )",
+        "jpn": "( 1,3 )",
+        "ukr": "( 1,3 )"
+      },
+      "badge": "",
+      "showInfoInMenu": false
     },
     {
       "id": 5,
@@ -124,43 +228,61 @@
       "choices": [
         {
           "labelKey": "MENU.SCHAB_NA_TRZY.CHOICE_A",
+          "adminLabel": {
+            "pl": "Frytki",
+            "en": "French fries",
+            "ger": "Pommes frites",
+            "jpn": "フライドポテト",
+            "ukr": "Картопля фрі"
+          },
           "price": 50
         },
         {
           "labelKey": "MENU.SCHAB_NA_TRZY.CHOICE_B",
+          "adminLabel": {
+            "pl": "Ziemniaczki ze skórką",
+            "en": "Skin-on potatoes",
+            "ger": "Kartoffeln mit Schale",
+            "jpn": "皮付きポテト",
+            "ukr": "Картопля в шкірці"
+          },
           "price": 50
         },
         {
           "labelKey": "MENU.SCHAB_NA_TRZY.CHOICE_C",
-          "price": 50
+          "adminLabel": {
+            "pl": "Ziemniaki gotowane",
+            "en": "Boiled potatoes",
+            "ger": "Salzkartoffeln",
+            "jpn": "茹でじゃがいも",
+            "ukr": "Варена картопля"
+          },
+          "price": 55
         }
       ],
-      "isHidden": false
-    },
-    {
-      "id": 6,
-      "nameKey": "MENU.GRILLOWANY_FILET.NAME",
-      "infoKey": "MENU.GRILLOWANY_FILET.INFO",
-      "price": 44,
-      "image": "images/food/grillowany-filet.webp",
-      "category": "food",
-      "subcategory": "main-dishes",
-      "isPopular": true,
-      "forcePopup": false,
-      "choices": [
-        {
-          "labelKey": "MENU.GRILLOWANY_FILET.CHOICE_A",
-          "price": 44
-        },
-        {
-          "labelKey": "MENU.GRILLOWANY_FILET.CHOICE_B",
-          "price": 44
-        },
-        {
-          "labelKey": "MENU.GRILLOWANY_FILET.CHOICE_C",
-          "price": 44
-        }
-      ]
+      "isHidden": false,
+      "adminName": {
+        "pl": "Schab na Trzy Sposoby",
+        "en": " Three-Way Pork Loin",
+        "ger": "  Schweinelachs auf drei Arten",
+        "jpn": "三種のポークロイン",
+        "ukr": "Свиняча корейка трьома способами"
+      },
+      "adminInfo": {
+        "pl": "Trzy małe kotlety schabowe: klasyczny, z kapustą zasmażaną oraz z boczkiem i serem. Do wyboru frytki lub ziemniaczki ze skórką, podawane z bukietem surówek.",
+        "en": "Three small pork loin cutlets: classic, topped with braised cabbage, and topped with bacon and cheese. Served with a choice of French fries or skin-on potatoes, accompanied by a selection of fresh salads.",
+        "ger": "Drei kleine Schweinelachsschnitzel: klassisch, mit geschmortem Weißkohl sowie mit Speck und Käse überbacken. Dazu wahlweise Pommes frites oder Kartoffeln mit Schale, serviert mit einem Salatbouquet.",
+        "jpn": "ポークロインを使用した3種類の小さなカツレツ（定番、炒め煮キャベツ添え、ベーコンとチーズのせ）。フライドポテトまたは皮付きポテトからお選びいただけます。新鮮なサラダの盛り合わせ付き。",
+        "ukr": "Три невеликі відбивні зі свинячої корейки: класична, з тушкованою капустою та з беконом і сиром. Подається на вибір із картоплею фрі або картоплею в шкірці та асорті зі свіжих салатів."
+      },
+      "adminShortInfo": {
+        "pl": "( 1,3 )",
+        "en": "( 1,3 )",
+        "ger": "( 1,3 )",
+        "jpn": "( 1,3 )",
+        "ukr": "( 1,3 )"
+      },
+      "showInfoInMenu": false
     },
     {
       "id": 7,
@@ -190,32 +312,6 @@
       "isHidden": false
     },
     {
-      "id": 8,
-      "nameKey": "MENU.PIERS_W_SEZAMIE.NAME",
-      "infoKey": "MENU.PIERS_W_SEZAMIE.INFO",
-      "shortInfoKey": "MENU.PIERS_W_SEZAMIE.SHORT",
-      "price": 42,
-      "image": "images/food/piers-sezam.webp",
-      "category": "food",
-      "subcategory": "main-dishes",
-      "isPopular": false,
-      "forcePopup": false,
-      "choices": [
-        {
-          "labelKey": "MENU.PIERS_W_SEZAMIE.CHOICE_A",
-          "price": 42
-        },
-        {
-          "labelKey": "MENU.PIERS_W_SEZAMIE.CHOICE_B",
-          "price": 42
-        },
-        {
-          "labelKey": "MENU.PIERS_W_SEZAMIE.CHOICE_C",
-          "price": 42
-        }
-      ]
-    },
-    {
       "id": 9,
       "nameKey": "MENU.SER_SMAZONY.NAME",
       "infoKey": "MENU.SER_SMAZONY.INFO",
@@ -237,19 +333,6 @@
           "price": 35
         }
       ]
-    },
-    {
-      "id": 10,
-      "nameKey": "MENU.PLACEK_WEGIERSKI.NAME",
-      "shortInfoKey": "MENU.PLACEK_WEGIERSKI.SHORT",
-      "infoKey": "MENU.PLACEK_WEGIERSKI.INFO",
-      "price": 40,
-      "image": "images/food/placek-po-wegiersku.webp",
-      "category": "food",
-      "subcategory": "dishes",
-      "isPopular": true,
-      "badge": "hot",
-      "forcePopup": false
     },
     {
       "id": 11,
@@ -293,13 +376,36 @@
       "nameKey": "MENU.POKUSA.NAME",
       "shortInfoKey": "MENU.POKUSA.SHORT",
       "infoKey": "MENU.POKUSA.INFO",
-      "price": 32,
+      "price": 232,
       "image": "images/food/pokusa.webp",
       "category": "food",
       "subcategory": "salads",
       "isPopular": false,
       "badge": "vegetarian",
-      "forcePopup": true
+      "forcePopup": true,
+      "adminName": {
+        "pl": "Pokusa",
+        "en": "Pokusa",
+        "ger": "Pokusa",
+        "jpn": "誘惑",
+        "ukr": "Спокуса"
+      },
+      "adminInfo": {
+        "pl": "Sałata lodowa, pomidor, ogórek zielony, papryka, jajko, ser feta, ser żółty, słonecznik, dressing jogurtowy, podawane z grzanką.",
+        "en": "Iceberg lettuce, tomato, fresh cucumber, bell pepper, egg, feta cheese, yellow cheese, sunflower seeds, yogurt dressing, served with toast.",
+        "ger": "Eisbergsalat, Tomate, frische Gurke, Paprika, Ei, Feta, Schnittkäse, Sonnenblumenkerne, Joghurt-Dressing, serviert mit Toast.",
+        "jpn": "アイスバーグレタス、トマト、キュウリ、パプリカ、卵、フェタチーズ、チーズ、ひまわりの種、ヨーグルトドレッシング、トースト添え。",
+        "ukr": "Салат айсберг, помідор, свіжий огірок, болгарський перець, яйце, сир фета, твердий сир, насіння соняшнику, йогуртовий дресинг, подається з грінкою."
+      },
+      "adminShortInfo": {
+        "pl": "( 1,3,7 )",
+        "en": "( 1,3,7 )",
+        "ger": "( 1,3,7 )",
+        "jpn": "( 1,3,7 )",
+        "ukr": "( 1,3,7 )"
+      },
+      "showInfoInMenu": false,
+      "isHidden": false
     },
     {
       "id": 15,
@@ -363,7 +469,8 @@
       "subcategory": "soups",
       "isPopular": false,
       "forcePopup": false,
-      "showInfoInMenu": false
+      "showInfoInMenu": false,
+      "isHidden": false
     },
     {
       "id": 20,
@@ -375,19 +482,8 @@
       "subcategory": "soups",
       "isPopular": false,
       "forcePopup": false,
-      "showInfoInMenu": false
-    },
-    {
-      "id": 21,
-      "nameKey": "MENU.FRYTKI.NAME",
-      "infoKey": "MENU.FRYTKI.INFO",
-      "price": 10,
-      "image": "images/food/frytki.webp",
-      "category": "food",
-      "subcategory": "sides",
-      "isPopular": false,
-      "forcePopup": false,
-      "showInfoInMenu": false
+      "showInfoInMenu": false,
+      "isHidden": false
     },
     {
       "id": 22,
@@ -416,13 +512,36 @@
       "id": 24,
       "nameKey": "MENU.KRAZKI_CEBULOWE.NAME",
       "infoKey": "MENU.KRAZKI_CEBULOWE.INFO",
-      "price": 12,
+      "price": 112,
       "image": "images/food/krazki-cebulowe.webp",
       "category": "food",
       "subcategory": "sides",
       "isPopular": false,
       "forcePopup": false,
-      "showInfoInMenu": false
+      "showInfoInMenu": false,
+      "adminName": {
+        "pl": "Krążki Cebulowe",
+        "en": "Onion Rings",
+        "ger": "Zwiebelringe",
+        "jpn": "オニオンリング",
+        "ukr": "Цибулеві кільця"
+      },
+      "adminInfo": {
+        "pl": "Panierowane krążki cebuli smażone w głębokim tłuszczu.",
+        "en": "Battered and deep-fried onion rings.",
+        "ger": "Panierte und frittierte Zwiebelringe.",
+        "jpn": "衣をつけて揚げたオニオンリング。",
+        "ukr": "Панірувані та смажені у фритюрі кільця цибулі."
+      },
+      "adminShortInfo": {
+        "pl": "",
+        "en": "",
+        "ger": "",
+        "jpn": "",
+        "ukr": ""
+      },
+      "badge": "",
+      "isHidden": false
     },
     {
       "id": 25,
@@ -521,7 +640,8 @@
       "subcategory": "desserts",
       "isPopular": true,
       "forcePopup": false,
-      "showInfoInMenu": false
+      "showInfoInMenu": false,
+      "isHidden": false
     },
     {
       "id": 32,
@@ -532,7 +652,8 @@
       "subcategory": "desserts",
       "isPopular": false,
       "forcePopup": false,
-      "showInfoInMenu": false
+      "showInfoInMenu": false,
+      "isHidden": false
     },
     {
       "id": 33,
@@ -548,13 +669,50 @@
       "choices": [
         {
           "labelKey": "MENU.COLA.CHOICE_A",
-          "price": 9
+          "adminLabel": {
+            "pl": "Coca-Cola 250ml",
+            "en": "Coca-Cola 250ml",
+            "ger": "Coca-Cola 250ml",
+            "jpn": "コカ・コーラ 250ml",
+            "ukr": "Кока-Кола 250ml"
+          },
+          "price": 119
         },
         {
           "labelKey": "MENU.COLA.CHOICE_B",
+          "adminLabel": {
+            "pl": "Coca-Cola 1L",
+            "en": "Coca-Cola 1L",
+            "ger": "Coca-Cola 1L",
+            "jpn": "コカ・コーラ 1L",
+            "ukr": "Кока-Кола 1L"
+          },
           "price": 16
         }
-      ]
+      ],
+      "adminName": {
+        "pl": "Coca-Cola",
+        "en": "Coca-Cola",
+        "ger": "Coca-Cola",
+        "jpn": "コカ・コーラ",
+        "ukr": "Кока-Кола"
+      },
+      "adminInfo": {
+        "pl": "",
+        "en": "",
+        "ger": "",
+        "jpn": "",
+        "ukr": ""
+      },
+      "adminShortInfo": {
+        "pl": "250ml /1L",
+        "en": "250ml /1L",
+        "ger": "250ml /1L",
+        "jpn": "250ml /1L",
+        "ukr": "250ml /1L"
+      },
+      "badge": "",
+      "isHidden": false
     },
     {
       "id": 34,
@@ -562,18 +720,6 @@
       "shortInfoKey": "MENU.FANTA.SHORT",
       "price": 9,
       "image": "images/drink/fanta.webp",
-      "category": "drink",
-      "subcategory": "cold-drinks",
-      "isPopular": true,
-      "forcePopup": false,
-      "showInfoInMenu": false
-    },
-    {
-      "id": 35,
-      "nameKey": "MENU.SPRITE.NAME",
-      "shortInfoKey": "MENU.SPRITE.SHORT",
-      "price": 9,
-      "image": "images/drink/sprite.webp",
       "category": "drink",
       "subcategory": "cold-drinks",
       "isPopular": true,
@@ -828,9 +974,56 @@
       "image": "images/alcohol/aperol-spritz.webp",
       "category": "alcohol",
       "subcategory": "cocktails",
-      "isPopular": false,
-      "forcePopup": false,
-      "showInfoInMenu": true
+      "isPopular": true,
+      "forcePopup": true,
+      "showInfoInMenu": true,
+      "adminName": {
+        "pl": "Aperol Spritz",
+        "en": "Aperol Spritz",
+        "ger": "Aperol Spritz",
+        "jpn": "アペロール・スプリッツ",
+        "ukr": "Апероль Спріц"
+      },
+      "adminInfo": {
+        "pl": "Prosecco, Aperol, Woda Gazowana, Pomarańcza",
+        "en": "Prosecco, Aperol, Sparkling Water, Orange",
+        "ger": "Prosecco, Aperol, Mineralwasser Mit Kohlensäure, Orange",
+        "jpn": "プロセッコ、アペロール、炭酸水、オレンジ",
+        "ukr": "Просекко, Апероль, Газована Вода, Апельсин"
+      },
+      "adminShortInfo": {
+        "pl": "",
+        "en": "",
+        "ger": "",
+        "jpn": "",
+        "ukr": ""
+      },
+      "badge": "",
+      "isHidden": true,
+      "choices": [
+        {
+          "labelKey": "",
+          "adminLabel": {
+            "pl": "z pomarancza",
+            "en": "z pomarancza",
+            "ger": "z pomarancza",
+            "jpn": "z pomarancza",
+            "ukr": "z pomarancza"
+          },
+          "price": 280
+        },
+        {
+          "labelKey": "",
+          "adminLabel": {
+            "pl": "bananem",
+            "en": "bananem",
+            "ger": "bananem",
+            "jpn": "bananem",
+            "ukr": "bananem"
+          },
+          "price": 330
+        }
+      ]
     },
     {
       "id": 50,
@@ -840,9 +1033,32 @@
       "image": "images/alcohol/hugo.webp",
       "category": "alcohol",
       "subcategory": "cocktails",
-      "isPopular": false,
+      "isPopular": true,
       "forcePopup": false,
-      "showInfoInMenu": true
+      "showInfoInMenu": true,
+      "adminName": {
+        "pl": "Hugo",
+        "en": "Hugo",
+        "ger": "Hugo",
+        "jpn": "ヒューゴ",
+        "ukr": "Хуго"
+      },
+      "adminInfo": {
+        "pl": "Prosecco, Wódka, Syrop z Czarnego Bzu, Woda Gazowana, Limonka",
+        "en": "Prosecco, Vodka, Elderflower Syrup, Sparkling Water, Lime",
+        "ger": "Prosecco, Wodka, Holunderblütensirup, Mineralwasser Mit Kohlensäure, Limette",
+        "jpn": "プロセッコ、ウォッカ、エルダーフラワーシロップ、炭酸水、ライム",
+        "ukr": "Просекко, Горілка, Сироп З Квітів Бузини, Газована Вода, Лайм"
+      },
+      "adminShortInfo": {
+        "pl": "",
+        "en": "",
+        "ger": "",
+        "jpn": "",
+        "ukr": ""
+      },
+      "badge": "beer",
+      "isHidden": true
     },
     {
       "id": 51,
@@ -864,7 +1080,30 @@
       "subcategory": "cocktails",
       "isPopular": false,
       "forcePopup": false,
-      "showInfoInMenu": true
+      "showInfoInMenu": true,
+      "adminName": {
+        "pl": "Mango Margarita",
+        "en": "Mango Margarita",
+        "ger": "Mango Margarita",
+        "jpn": "マンゴー・マルガリータ",
+        "ukr": "Манго Маргарита"
+      },
+      "adminInfo": {
+        "pl": "Likier Triple Sec, Tequila, Sok z Limonki, Puree Mango",
+        "en": "Triple Sec Liqueur, Tequila, Lime Juice, Mango Purée",
+        "ger": "Triple-Sec-Likör, Tequila, Limettensaft, Mango-Püree",
+        "jpn": "トリプルセック、テキーラ、ライムジュース、マンゴーピューレ",
+        "ukr": "Лікер Triple Sec, Текіла, Сік Лайма, Пюре Манго"
+      },
+      "adminShortInfo": {
+        "pl": "siuuuuuuuuuu",
+        "en": "",
+        "ger": "",
+        "jpn": "",
+        "ukr": ""
+      },
+      "badge": "",
+      "isHidden": false
     },
     {
       "id": 53,
@@ -921,7 +1160,8 @@
       "subcategory": "cocktails",
       "isPopular": false,
       "forcePopup": false,
-      "showInfoInMenu": true
+      "showInfoInMenu": true,
+      "isHidden": true
     },
     {
       "id": 58,
@@ -993,7 +1233,7 @@
       "id": 64,
       "nameKey": "MENU.FINLANDIA.NAME",
       "shortInfoKey": "MENU.FINLANDIA.SHORT",
-      "price": 11,
+      "price": 111,
       "image": "images/alcohol/finlandia.webp",
       "category": "alcohol",
       "subcategory": "vodka",
@@ -1003,13 +1243,50 @@
       "choices": [
         {
           "labelKey": "MENU.FINLANDIA.CHOICE_A",
+          "adminLabel": {
+            "pl": "40ml",
+            "en": "40ml",
+            "ger": "40ml",
+            "jpn": "40ml",
+            "ukr": "40ml"
+          },
           "price": 11
         },
         {
           "labelKey": "MENU.FINLANDIA.CHOICE_B",
+          "adminLabel": {
+            "pl": "0.5L",
+            "en": "0.5L",
+            "ger": "0.5L",
+            "jpn": "0.5L",
+            "ukr": "0.5L"
+          },
           "price": 90
         }
-      ]
+      ],
+      "adminName": {
+        "pl": "Finlandia",
+        "en": "Finlandia",
+        "ger": "Finlandia",
+        "jpn": "フィンランディア",
+        "ukr": "Фінляндія"
+      },
+      "adminInfo": {
+        "pl": "",
+        "en": "",
+        "ger": "",
+        "jpn": "",
+        "ukr": ""
+      },
+      "adminShortInfo": {
+        "pl": "40ml / 0.5L",
+        "en": "40ml / 0.5L",
+        "ger": "40ml / 0.5L",
+        "jpn": "40ml / 0.5L",
+        "ukr": "40ml / 0.5L"
+      },
+      "badge": "",
+      "isHidden": false
     },
     {
       "id": 65,
@@ -1254,18 +1531,6 @@
       "image": "images/alcohol/bacardi.webp",
       "category": "alcohol",
       "subcategory": "rum",
-      "isPopular": false,
-      "forcePopup": false,
-      "showInfoInMenu": false
-    },
-    {
-      "id": 82,
-      "nameKey": "MENU.HENNESSY.NAME",
-      "shortInfoKey": "MENU.HENNESSY.SHORT",
-      "price": 20,
-      "image": "images/alcohol/hennessy.webp",
-      "category": "alcohol",
-      "subcategory": "cognac",
       "isPopular": false,
       "forcePopup": false,
       "showInfoInMenu": false
@@ -1813,7 +2078,7 @@
       "forcePopup": true,
       "showInfoInMenu": false,
       "id": 119,
-      "isHidden": true,
+      "isHidden": false,
       "choices": [
         {
           "labelKey": "",
@@ -1838,39 +2103,6 @@
           "price": null
         }
       ]
-    },
-    {
-      "nameKey": "ADMIN_DATA",
-      "price": 0,
-      "adminName": {
-        "pl": "test 11",
-        "en": "",
-        "ger": "",
-        "jpn": "",
-        "ukr": ""
-      },
-      "adminInfo": {
-        "pl": "",
-        "en": "",
-        "ger": "",
-        "jpn": "",
-        "ukr": ""
-      },
-      "adminShortInfo": {
-        "pl": "",
-        "en": "",
-        "ger": "",
-        "jpn": "",
-        "ukr": ""
-      },
-      "category": "food",
-      "subcategory": "main-dishes",
-      "badge": "",
-      "isPopular": true,
-      "forcePopup": false,
-      "showInfoInMenu": false,
-      "id": 120,
-      "isHidden": true
     },
     {
       "nameKey": "ADMIN_DATA",
@@ -2008,6 +2240,261 @@
       "showInfoInMenu": false,
       "id": 123,
       "isHidden": true
+    },
+    {
+      "nameKey": "ADMIN_DATA",
+      "price": 0,
+      "adminName": {
+        "pl": "mleko",
+        "en": "",
+        "ger": "",
+        "jpn": "",
+        "ukr": ""
+      },
+      "adminInfo": {
+        "pl": "",
+        "en": "",
+        "ger": "",
+        "jpn": "",
+        "ukr": ""
+      },
+      "adminShortInfo": {
+        "pl": "",
+        "en": "",
+        "ger": "",
+        "jpn": "",
+        "ukr": ""
+      },
+      "category": "food",
+      "subcategory": "main-dishes",
+      "badge": "",
+      "isPopular": false,
+      "forcePopup": false,
+      "showInfoInMenu": false,
+      "isHidden": false,
+      "id": 125
+    },
+    {
+      "nameKey": "ADMIN_DATA",
+      "price": 0,
+      "adminName": {
+        "pl": "zupa",
+        "en": "",
+        "ger": "",
+        "jpn": "",
+        "ukr": ""
+      },
+      "adminInfo": {
+        "pl": "",
+        "en": "",
+        "ger": "",
+        "jpn": "",
+        "ukr": ""
+      },
+      "adminShortInfo": {
+        "pl": "",
+        "en": "",
+        "ger": "",
+        "jpn": "",
+        "ukr": ""
+      },
+      "category": "food",
+      "subcategory": "dumplings",
+      "badge": "",
+      "isPopular": false,
+      "forcePopup": false,
+      "showInfoInMenu": false,
+      "isHidden": false,
+      "id": 126
+    },
+    {
+      "nameKey": "ADMIN_DATA",
+      "price": null,
+      "adminName": {
+        "pl": "glowa",
+        "en": "glowa",
+        "ger": "glowa",
+        "jpn": "glowa",
+        "ukr": "glowa"
+      },
+      "adminInfo": {
+        "pl": "",
+        "en": "",
+        "ger": "",
+        "jpn": "",
+        "ukr": ""
+      },
+      "adminShortInfo": {
+        "pl": "",
+        "en": "",
+        "ger": "",
+        "jpn": "",
+        "ukr": ""
+      },
+      "category": "food",
+      "subcategory": "main-dishes",
+      "badge": "favourite",
+      "isPopular": true,
+      "forcePopup": true,
+      "showInfoInMenu": true,
+      "isHidden": false,
+      "choices": [
+        {
+          "labelKey": "",
+          "adminLabel": {
+            "pl": "bubble tea głowa ",
+            "en": "bubble tea głowa ",
+            "ger": "bubble tea głowa ",
+            "jpn": "bubble tea głowa ",
+            "ukr": "bubble tea głowa "
+          },
+          "price": 12
+        },
+        {
+          "labelKey": "",
+          "adminLabel": {
+            "pl": "glowa",
+            "en": "glowa",
+            "ger": "glowa",
+            "jpn": "glowa",
+            "ukr": "glowa"
+          },
+          "price": 0
+        }
+      ],
+      "id": 127
+    },
+    {
+      "nameKey": "ADMIN_DATA",
+      "price": 0,
+      "adminName": {
+        "pl": "barszcz",
+        "en": "",
+        "ger": "",
+        "jpn": "",
+        "ukr": ""
+      },
+      "adminInfo": {
+        "pl": "",
+        "en": "",
+        "ger": "",
+        "jpn": "",
+        "ukr": ""
+      },
+      "adminShortInfo": {
+        "pl": "",
+        "en": "",
+        "ger": "",
+        "jpn": "",
+        "ukr": ""
+      },
+      "category": "food",
+      "subcategory": "main-dishes",
+      "badge": "",
+      "isPopular": false,
+      "forcePopup": false,
+      "showInfoInMenu": false,
+      "isHidden": false,
+      "id": 128
+    },
+    {
+      "nameKey": "ADMIN_DATA",
+      "price": 0,
+      "adminName": {
+        "pl": "tak",
+        "en": "",
+        "ger": "",
+        "jpn": "",
+        "ukr": ""
+      },
+      "adminInfo": {
+        "pl": "",
+        "en": "",
+        "ger": "",
+        "jpn": "",
+        "ukr": ""
+      },
+      "adminShortInfo": {
+        "pl": "",
+        "en": "",
+        "ger": "",
+        "jpn": "",
+        "ukr": ""
+      },
+      "category": "food",
+      "subcategory": "main-dishes",
+      "badge": "",
+      "isPopular": false,
+      "forcePopup": false,
+      "showInfoInMenu": false,
+      "isHidden": false,
+      "id": 129
+    },
+    {
+      "nameKey": "ADMIN_DATA",
+      "price": 0,
+      "adminName": {
+        "pl": "tak",
+        "en": "",
+        "ger": "tak",
+        "jpn": "",
+        "ukr": ""
+      },
+      "adminInfo": {
+        "pl": "",
+        "en": "",
+        "ger": "",
+        "jpn": "",
+        "ukr": ""
+      },
+      "adminShortInfo": {
+        "pl": "",
+        "en": "",
+        "ger": "",
+        "jpn": "",
+        "ukr": ""
+      },
+      "category": "food",
+      "subcategory": "main-dishes",
+      "badge": "",
+      "isPopular": false,
+      "forcePopup": false,
+      "showInfoInMenu": false,
+      "isHidden": false,
+      "id": 130
+    },
+    {
+      "nameKey": "ADMIN_DATA",
+      "price": 20,
+      "adminName": {
+        "pl": "opis",
+        "en": "opis",
+        "ger": "opis",
+        "jpn": "opis",
+        "ukr": "opis"
+      },
+      "adminInfo": {
+        "pl": "opis",
+        "en": "opis",
+        "ger": "opis",
+        "jpn": "opis",
+        "ukr": "opis"
+      },
+      "adminShortInfo": {
+        "pl": "dxd",
+        "en": "dxd",
+        "ger": "dxd",
+        "jpn": "dxd",
+        "ukr": "dxd"
+      },
+      "category": "food",
+      "subcategory": "main-dishes",
+      "badge": "",
+      "isPopular": false,
+      "forcePopup": false,
+      "showInfoInMenu": false,
+      "isHidden": false,
+      "id": 131
     }
   ],
   "users": [
@@ -2015,89 +2502,715 @@
       "id": 1,
       "username": "admin",
       "password": "admin",
-      "name": "Michał",
+      "name": "admin",
       "role": "admin",
       "isProtected": true,
       "mustChangePassword": false
     },
     {
+      "name": "qwe",
+      "username": "zosia",
+      "role": "waiter",
+      "password": "zosia",
+      "isProtected": false,
+      "mustChangePassword": false,
+      "id": 2
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "status": "new",
+      "waiterReady": true,
+      "chefReady": false,
+      "tableNumber": 3,
+      "note": "Bez cebuli proszę.",
+      "waiterNote": "",
+      "createdBy": "guest",
+      "createdAt": "2026-07-18T17:05:00",
+      "history": [
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-23T19:18:04.283Z"
+        },
+        {
+          "status": "completed",
+          "changedAt": "2026-07-23T19:18:10.291Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-23T19:19:08.506Z"
+        },
+        {
+          "status": "completed",
+          "changedAt": "2026-07-23T19:19:10.863Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-23T19:20:00.482Z"
+        },
+        {
+          "status": "completed",
+          "changedAt": "2026-07-23T19:20:11.334Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-23T19:20:24.273Z"
+        },
+        {
+          "status": "completed",
+          "changedAt": "2026-07-23T19:20:26.662Z"
+        }
+      ],
+      "items": [
+        {
+          "product": {
+            "id": 122,
+            "nameKey": "MENU.ROLADKA_SCHABOWA.NAME",
+            "shortInfoKey": "MENU.ROLADKA_SCHABOWA.SHORT",
+            "infoKey": "MENU.ROLADKA_SCHABOWA.INFO",
+            "price": 44,
+            "image": "images/food/roladka-schabowa.webp",
+            "category": "food",
+            "subcategory": "main-dishes",
+            "badge": "hot",
+            "isPopular": true,
+            "forcePopup": false,
+            "showInfoInMenu": false,
+            "isHidden": false,
+            "adminName": {
+              "pl": "Roladka Schabowa edytowana",
+              "en": "Pork Loin Roll",
+              "ger": "zmiana",
+              "jpn": "豚ロースロール",
+              "ukr": "Рулет зі свинячої корейки"
+            },
+            "adminInfo": {
+              "pl": "Roladka schabowa z pieczarkami i cebulą. Do wyboru frytki lub ziemniaczki ze skórką, podawana z bukietem surówek.",
+              "en": "Pork loin roll stuffed with mushrooms and onion. Served with a choice of French fries or skin-on potatoes, accompanied by a selection of fresh salads.",
+              "ger": "zmiana",
+              "jpn": "マッシュルームと玉ねぎを包んだ豚ロースロール。フライドポテトまたは皮付きポテトからお選びいただけます。サラダの盛り合わせ付き。",
+              "ukr": "Рулет зі свинячої корейки з печерицями та цибулею. Подається на вибір із картоплею фрі або картоплею в шкірці та асорті зі свіжих салатів."
+            },
+            "adminShortInfo": {
+              "pl": "( 1,3 )",
+              "en": "( 1,3 )",
+              "ger": "zmiana",
+              "jpn": "( 1,3 )",
+              "ukr": "( 1,3 )"
+            },
+            "choices": [
+              {
+                "labelKey": "MENU.ROLADKA_SCHABOWA.CHOICE_A",
+                "adminLabel": {
+                  "pl": "Frytki",
+                  "en": "French fries",
+                  "ger": "zmiana",
+                  "jpn": "フライドポテト",
+                  "ukr": "Картопля фрі"
+                },
+                "price": 47
+              },
+              {
+                "labelKey": "MENU.ROLADKA_SCHABOWA.CHOICE_B",
+                "adminLabel": {
+                  "pl": "Ziemniaczki ze skórką",
+                  "en": "Skin-on potatoes",
+                  "ger": "Kartoffeln mit Schale",
+                  "jpn": "皮付きポテト",
+                  "ukr": "Картопля в шкірці"
+                },
+                "price": 47
+              },
+              {
+                "labelKey": "MENU.ROLADKA_SCHABOWA.CHOICE_C",
+                "adminLabel": {
+                  "pl": "Ziemniaki gotowane",
+                  "en": "Boiled potatoes",
+                  "ger": "Salzkartoffeln",
+                  "jpn": "茹でじゃがいも",
+                  "ukr": "Варена картопля"
+                },
+                "price": 54
+              }
+            ]
+          },
+          "quantity": 2,
+          "selectedChoice": {
+            "labelKey": "MENU.ROLADKA_SCHABOWA.CHOICE_B",
+            "adminLabel": {
+              "pl": "Ziemniaczki ze skórką",
+              "en": "Skin-on potatoes",
+              "ger": "Kartoffeln mit Schale",
+              "jpn": "皮付きポテト",
+              "ukr": "Картопля в шкірці"
+            },
+            "price": 47
+          }
+        },
+        {
+          "product": {
+            "id": 33,
+            "nameKey": "MENU.COLA.NAME",
+            "shortInfoKey": "MENU.COLA.SHORT",
+            "price": 9,
+            "image": "images/drink/coca-cola.webp",
+            "category": "drink",
+            "subcategory": "cold-drinks",
+            "isPopular": true,
+            "forcePopup": false,
+            "showInfoInMenu": false,
+            "choices": [
+              {
+                "labelKey": "MENU.COLA.CHOICE_A",
+                "price": 9
+              },
+              {
+                "labelKey": "MENU.COLA.CHOICE_B",
+                "price": 16
+              }
+            ]
+          },
+          "quantity": 2,
+          "selectedChoice": {
+            "labelKey": "MENU.COLA.CHOICE_A",
+            "price": 9
+          }
+        }
+      ]
+    },
+    {
       "id": 2,
-      "username": "admin11",
-      "password": "admin1",
-      "name": "Paulinaaa",
-      "role": "chef",
-      "mustChangePassword": true
+      "status": "preparing",
+      "waiterReady": true,
+      "chefReady": true,
+      "tableNumber": 7,
+      "waiterNote": "Jakieś bardzo długie informacje od kelnera, dotyczace szczególów zamówienia, moze wazni goscie, albo prosba o dopieszczenie szczegółów, albo przykładowo informacja o uroczystosci jak urodziny, zareczyny lub imieniny",
+      "createdBy": "waiter",
+      "createdAt": "2026-07-18T18:15:00",
+      "history": [
+        {
+          "status": "new",
+          "changedAt": "2026-07-18T18:15:00"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-18T18:18:00"
+        },
+        {
+          "status": "completed",
+          "changedAt": "2026-07-21T18:29:39.766Z"
+        },
+        {
+          "status": "completed",
+          "changedAt": "2026-07-23T19:18:31.632Z"
+        }
+      ],
+      "items": [
+        {
+          "product": {
+            "id": 2,
+            "nameKey": "MENU.KOTLET_DRWALA.NAME",
+            "shortInfoKey": "MENU.KOTLET_DRWALA.SHORT",
+            "infoKey": "MENU.KOTLET_DRWALA.INFO",
+            "price": 44,
+            "image": "images/food/kotlet-drwala.webp",
+            "category": "food",
+            "subcategory": "main-dishes",
+            "badge": "favourite",
+            "isPopular": true,
+            "forcePopup": false,
+            "isHidden": false,
+            "choices": [
+              {
+                "labelKey": "MENU.KOTLET_DRWALA.CHOICE_A",
+                "price": 44
+              },
+              {
+                "labelKey": "MENU.KOTLET_DRWALA.CHOICE_B",
+                "price": 44
+              },
+              {
+                "labelKey": "MENU.KOTLET_DRWALA.CHOICE_C",
+                "price": 44
+              }
+            ]
+          },
+          "quantity": 1,
+          "selectedChoice": {
+            "labelKey": "MENU.KOTLET_DRWALA.CHOICE_C",
+            "price": 44
+          }
+        },
+        {
+          "product": {
+            "id": 19,
+            "nameKey": "MENU.ZUREK.NAME",
+            "shortInfoKey": "MENU.ZUREK.SHORT",
+            "infoKey": "MENU.ZUREK.INFO",
+            "price": 20,
+            "image": "images/food/zurek.webp",
+            "category": "food",
+            "subcategory": "soups",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": false
+          },
+          "quantity": 2
+        },
+        {
+          "product": {
+            "id": 33,
+            "nameKey": "MENU.COLA.NAME",
+            "shortInfoKey": "MENU.COLA.SHORT",
+            "price": 9,
+            "image": "images/drink/coca-cola.webp",
+            "category": "drink",
+            "subcategory": "cold-drinks",
+            "isPopular": true,
+            "forcePopup": false,
+            "showInfoInMenu": false,
+            "choices": [
+              {
+                "labelKey": "MENU.COLA.CHOICE_A",
+                "price": 9
+              },
+              {
+                "labelKey": "MENU.COLA.CHOICE_B",
+                "price": 16
+              }
+            ]
+          },
+          "quantity": 2,
+          "selectedChoice": {
+            "labelKey": "MENU.COLA.CHOICE_B",
+            "price": 16
+          }
+        },
+        {
+          "product": {
+            "id": 30,
+            "nameKey": "MENU.SOSY.NAME",
+            "infoKey": "MENU.SOSY.INFO",
+            "price": 2,
+            "category": "food",
+            "subcategory": "sides",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": true,
+            "choices": [
+              {
+                "labelKey": "MENU.SOSY.CHOICE_A",
+                "price": 2
+              },
+              {
+                "labelKey": "MENU.SOSY.CHOICE_B",
+                "price": 2
+              },
+              {
+                "labelKey": "MENU.SOSY.CHOICE_C",
+                "price": 2
+              },
+              {
+                "labelKey": "MENU.SOSY.CHOICE_D",
+                "price": 2
+              },
+              {
+                "labelKey": "MENU.SOSY.CHOICE_E",
+                "price": 2
+              }
+            ]
+          },
+          "quantity": 1,
+          "selectedChoice": {
+            "labelKey": "MENU.SOSY.CHOICE_B",
+            "price": 2
+          }
+        }
+      ]
     },
     {
       "id": 3,
-      "username": "admin13",
-      "password": "admin123",
-      "name": "Beata",
-      "role": "chef",
-      "mustChangePassword": true
+      "status": "preparing",
+      "waiterReady": false,
+      "chefReady": true,
+      "tableNumber": 12,
+      "createdBy": "guest",
+      "createdAt": "2026-07-20T20:10:00",
+      "history": [
+        {
+          "status": "new",
+          "changedAt": "2026-07-20T20:10:00"
+        },
+        {
+          "status": "completed",
+          "changedAt": "2026-07-21T18:38:53.573Z"
+        }
+      ],
+      "items": [
+        {
+          "product": {
+            "id": 33,
+            "nameKey": "MENU.COLA.NAME",
+            "shortInfoKey": "MENU.COLA.SHORT",
+            "price": 9,
+            "image": "images/drink/coca-cola.webp",
+            "category": "drink",
+            "subcategory": "cold-drinks",
+            "isPopular": true,
+            "forcePopup": false,
+            "showInfoInMenu": false,
+            "choices": [
+              {
+                "labelKey": "MENU.COLA.CHOICE_B",
+                "price": 16
+              }
+            ]
+          },
+          "quantity": 2,
+          "selectedChoice": {
+            "labelKey": "MENU.COLA.CHOICE_B",
+            "price": 16
+          }
+        },
+        {
+          "product": {
+            "id": 42,
+            "nameKey": "MENU.ESPRESSO.NAME",
+            "price": 10,
+            "image": "images/drink/espresso.webp",
+            "category": "drink",
+            "subcategory": "hot-drinks",
+            "isPopular": true,
+            "forcePopup": false,
+            "showInfoInMenu": false,
+            "choices": [
+              {
+                "labelKey": "MENU.ESPRESSO.CHOICE_A",
+                "price": 10
+              }
+            ]
+          },
+          "quantity": 2,
+          "selectedChoice": {
+            "labelKey": "MENU.ESPRESSO.CHOICE_A",
+            "price": 10
+          }
+        },
+        {
+          "product": {
+            "id": 49,
+            "nameKey": "MENU.APEROL_SPRITZ.NAME",
+            "infoKey": "MENU.APEROL_SPRITZ.INFO",
+            "price": 32,
+            "image": "images/alcohol/aperol-spritz.webp",
+            "category": "alcohol",
+            "subcategory": "cocktails",
+            "isPopular": true,
+            "forcePopup": true,
+            "showInfoInMenu": true,
+            "choices": [
+              {
+                "labelKey": "",
+                "price": 32
+              }
+            ]
+          },
+          "quantity": 1,
+          "selectedChoice": {
+            "labelKey": "",
+            "price": 32
+          }
+        }
+      ],
+      "waiterNote": ""
     },
     {
-      "name": "Halinka",
-      "username": "Lisia",
-      "role": "waiter",
-      "password": "LzfZBM",
-      "isProtected": false,
-      "mustChangePassword": true,
-      "id": 10
+      "id": 4,
+      "status": "completed",
+      "waiterReady": false,
+      "chefReady": false,
+      "tableNumber": 5,
+      "note": "Zupa dla dziecka najpierw.",
+      "createdBy": "waiter",
+      "createdAt": "2026-07-20T20:25:00",
+      "history": [
+        {
+          "status": "new",
+          "changedAt": "2026-07-20T20:25:00"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-20T20:27:00"
+        }
+      ],
+      "items": [
+        {
+          "product": {
+            "id": 17,
+            "nameKey": "MENU.PIEROGI_RUSKIE.NAME",
+            "shortInfoKey": "MENU.PIEROGI_RUSKIE.SHORT",
+            "infoKey": "MENU.PIEROGI_RUSKIE.INFO",
+            "price": 24,
+            "image": "images/food/pierogi-ruskie.webp",
+            "category": "food",
+            "subcategory": "dumplings",
+            "badge": "vegetarian",
+            "isPopular": true,
+            "forcePopup": false,
+            "showInfoInMenu": false
+          },
+          "quantity": 2
+        },
+        {
+          "product": {
+            "id": 20,
+            "nameKey": "MENU.POMIDOROWA.NAME",
+            "shortInfoKey": "MENU.POMIDOROWA.SHORT",
+            "infoKey": "MENU.POMIDOROWA.INFO",
+            "price": 18,
+            "category": "food",
+            "subcategory": "soups",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": false
+          },
+          "quantity": 1
+        },
+        {
+          "product": {
+            "id": 30,
+            "nameKey": "MENU.SOSY.NAME",
+            "infoKey": "MENU.SOSY.INFO",
+            "price": 2,
+            "category": "food",
+            "subcategory": "sides",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": true,
+            "choices": [
+              {
+                "labelKey": "MENU.SOSY.CHOICE_D",
+                "price": 2
+              }
+            ]
+          },
+          "quantity": 2,
+          "selectedChoice": {
+            "labelKey": "MENU.SOSY.CHOICE_D",
+            "price": 2
+          }
+        }
+      ]
     },
     {
-      "name": "testt",
-      "username": "tes",
-      "role": "waiter",
-      "password": "tes",
-      "isProtected": false,
-      "mustChangePassword": false,
-      "id": 14
+      "id": 5,
+      "status": "preparing",
+      "waiterReady": false,
+      "chefReady": false,
+      "tableNumber": 9,
+      "note": "Najpierw podać napoje. Bez lodu do coli i sos czosnkowy osobno.",
+      "createdBy": "guest",
+      "createdAt": "2026-07-20T20:42:00",
+      "history": [
+        {
+          "status": "new",
+          "changedAt": "2026-07-20T20:42:00"
+        }
+      ],
+      "items": [
+        {
+          "product": {
+            "id": 2,
+            "nameKey": "MENU.KOTLET_DRWALA.NAME",
+            "shortInfoKey": "MENU.KOTLET_DRWALA.SHORT",
+            "infoKey": "MENU.KOTLET_DRWALA.INFO",
+            "price": 44,
+            "image": "images/food/kotlet-drwala.webp",
+            "category": "food",
+            "subcategory": "main-dishes",
+            "badge": "beer",
+            "isPopular": true,
+            "forcePopup": false,
+            "choices": [
+              {
+                "labelKey": "MENU.KOTLET_DRWALA.CHOICE_A",
+                "price": 44
+              }
+            ]
+          },
+          "quantity": 1,
+          "selectedChoice": {
+            "labelKey": "MENU.KOTLET_DRWALA.CHOICE_A",
+            "price": 44
+          }
+        },
+        {
+          "product": {
+            "id": 30,
+            "nameKey": "MENU.SOSY.NAME",
+            "infoKey": "MENU.SOSY.INFO",
+            "price": 2,
+            "category": "food",
+            "subcategory": "sides",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": true,
+            "choices": [
+              {
+                "labelKey": "MENU.SOSY.CHOICE_A",
+                "price": 2
+              }
+            ]
+          },
+          "quantity": 1,
+          "selectedChoice": {
+            "labelKey": "MENU.SOSY.CHOICE_A",
+            "price": 2
+          }
+        },
+        {
+          "product": {
+            "id": 33,
+            "nameKey": "MENU.COLA.NAME",
+            "shortInfoKey": "MENU.COLA.SHORT",
+            "price": 9,
+            "image": "images/drink/coca-cola.webp",
+            "category": "drink",
+            "subcategory": "cold-drinks",
+            "isPopular": true,
+            "forcePopup": false,
+            "showInfoInMenu": false,
+            "choices": [
+              {
+                "labelKey": "MENU.COLA.CHOICE_B",
+                "price": 16
+              }
+            ]
+          },
+          "quantity": 2,
+          "selectedChoice": {
+            "labelKey": "MENU.COLA.CHOICE_B",
+            "price": 16
+          }
+        },
+        {
+          "product": {
+            "id": 50,
+            "nameKey": "MENU.HUGO.NAME",
+            "infoKey": "MENU.HUGO.INFO",
+            "price": 30,
+            "image": "images/alcohol/hugo.webp",
+            "category": "alcohol",
+            "subcategory": "cocktails",
+            "isPopular": true,
+            "forcePopup": false,
+            "showInfoInMenu": true
+          },
+          "quantity": 2
+        }
+      ]
     },
     {
-      "name": "GdDcDd",
-      "username": "jjhh",
-      "role": "chef",
-      "password": "ZiEQgU",
-      "isProtected": false,
-      "mustChangePassword": true,
-      "id": 15
-    },
-    {
-      "name": "test",
-      "username": "test111",
-      "role": "waiter",
-      "password": "test",
-      "isProtected": false,
-      "mustChangePassword": true,
-      "id": 16
-    },
-    {
-      "name": "test",
-      "username": "testtt",
-      "role": "waiter",
-      "password": "Ur6MQR",
-      "isProtected": false,
-      "mustChangePassword": true,
-      "id": 17
-    },
-    {
-      "name": "test",
-      "username": "test555",
-      "role": "",
-      "password": "huTRu6",
-      "isProtected": false,
-      "mustChangePassword": true,
-      "id": 18
-    },
-    {
-      "name": "lisie",
-      "username": "lisia",
-      "role": "admin",
-      "password": "iLHkPW",
-      "isProtected": false,
-      "mustChangePassword": true,
-      "id": 19
+      "id": 6,
+      "status": "cancelled",
+      "waiterReady": true,
+      "chefReady": false,
+      "tableNumber": 14,
+      "createdBy": "waiter",
+      "createdAt": "2026-07-20T21:05:00",
+      "history": [
+        {
+          "status": "new",
+          "changedAt": "2026-07-20T21:05:00"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-20T21:08:00"
+        }
+      ],
+      "items": [
+        {
+          "product": {
+            "id": 19,
+            "nameKey": "MENU.ZUREK.NAME",
+            "shortInfoKey": "MENU.ZUREK.SHORT",
+            "infoKey": "MENU.ZUREK.INFO",
+            "price": 20,
+            "image": "images/food/zurek.webp",
+            "category": "food",
+            "subcategory": "soups",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": false
+          },
+          "quantity": 2
+        },
+        {
+          "product": {
+            "id": 31,
+            "nameKey": "MENU.MALINY_NA_GORACO.NAME",
+            "infoKey": "MENU.MALINY_NA_GORACO.INFO",
+            "price": 26,
+            "image": "images/food/maliny-na-goraco.webp",
+            "category": "food",
+            "subcategory": "desserts",
+            "isPopular": true,
+            "forcePopup": false,
+            "showInfoInMenu": false
+          },
+          "quantity": 1
+        },
+        {
+          "product": {
+            "id": 41,
+            "nameKey": "MENU.SOK.NAME",
+            "shortInfoKey": "MENU.SOK.SHORT",
+            "price": 8,
+            "image": "images/drink/sok.webp",
+            "category": "drink",
+            "subcategory": "drinks",
+            "isPopular": true,
+            "forcePopup": false,
+            "showInfoInMenu": false,
+            "choices": [
+              {
+                "labelKey": "MENU.SOK.CHOICE_B",
+                "price": 8
+              }
+            ]
+          },
+          "quantity": 2,
+          "selectedChoice": {
+            "labelKey": "MENU.SOK.CHOICE_B",
+            "price": 8
+          }
+        },
+        {
+          "product": {
+            "id": 84,
+            "nameKey": "MENU.TYSKIE_GRONIE_LANE.NAME",
+            "shortInfoKey": "MENU.TYSKIE_GRONIE_LANE.SHORT",
+            "price": 9,
+            "category": "alcohol",
+            "subcategory": "draft-beer",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": false,
+            "choices": [
+              {
+                "labelKey": "MENU.TYSKIE_GRONIE_LANE.CHOICE_B",
+                "price": 14
+              }
+            ]
+          },
+          "quantity": 3,
+          "selectedChoice": {
+            "labelKey": "MENU.TYSKIE_GRONIE_LANE.CHOICE_B",
+            "price": 14
+          }
+        }
+      ]
     }
   ]
 }

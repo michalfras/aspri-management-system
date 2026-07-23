@@ -1,0 +1,17 @@
+<div class="order-status-navbar">
+  @for(filter of statusFilters; track filter.value){
+  <div class="btn-container">
+    <button class="btn" [class]="filter.value">
+      {{ filter.label }} <span>2</span>
+    </button>
+  </div>
+  }
+</div>
+
+@if (allOrders){
+<div class="order-cards-content-wrapper">
+  @for(order of allOrders; track order.id){
+  <app-waiter-order-card [order]="order"></app-waiter-order-card>
+  }
+</div>
+}

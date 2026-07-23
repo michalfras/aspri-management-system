@@ -1,0 +1,93 @@
+<div class="order-card-container" [ngClass]="order.status">
+  <div class="section1">
+    <div class="status-n-table">
+      <span class="status" [class]="order.status">
+        {{ orderService.getStatusLabel(order.status) }}
+      </span>
+      <p class="table-number">Stolik {{ order.tableNumber }}</p>
+    </div>
+    <div class="time-n-menu">
+      <div class="create-time">
+        {{ orderService.getOrderTime(order.createdAt) }}
+      </div>
+      <button class="order-options-btn" (click)="isOptionMenuOpen = true">
+        <i class="fa-solid fa-ellipsis"></i>
+      </button>
+      <div class="order-options-container" [class.visible]="isOptionMenuOpen">
+        <button class="status-btn edit-note" (click)="toggleWaiterNote()">
+          {{
+            waiterNote || order.waiterNote ? "Usuń Notatkę" : "Dodaj Notatke "
+          }}
+        </button>
+        <button class="status-btn cancel" (click)="changeStatus('cancelled')">
+          Zakończ
+        </button>
+      </div>
+      @if(isOptionMenuOpen){
+      <div
+        class="order-options-overlay"
+        (click)="isOptionMenuOpen = false"
+      ></div>
+      }
+    </div>
+  </div>
+  <div class="section2">
+    <app-order-list
+      [order]="order"
+      [title]="'Bar'"
+      [usedBy]="'waiter'"
+    ></app-order-list>
+    <app-order-list
+      [order]="order"
+      [title]="'Kuchnia'"
+      [usedBy]="'waiter'"
+    ></app-order-list>
+  </div>
+  <div class="notes-container">
+    @if(order.note){
+    <div class="notes guest">
+      <h4>Uwagi:</h4>
+      <p>"{{ order.note }}"</p>
+    </div>
+    } @if( order.waiterNote || waiterNote){
+    <div class="notes waiter">
+      <h4>Notatka:</h4>
+      <textarea #text (input)="onInput(text)" (blur)="addWaiterNote()"
+        >{{ order.waiterNote }}
+</textarea
+      >
+    </div>
+    }
+  </div>
+  <div class="section3">
+    @if(order.status=== 'new'){
+    <button class="status-btn accept" (click)="changeStatus('preparing')">
+      Akceptuj
+    </button>
+    } @if(order.status=== 'preparing'){
+    <div class="ready-btns-wrapper">
+      <button class="status-btn ready" (click)="waiterReadyStatus()">
+        Gotowe @if(order.waiterReady){
+        <span class="is-ready-info">
+          <i class="fa-solid fa-circle-check"> </i
+        ></span>
+        }
+      </button>
+      <div class="chef-status" [class.ready]="order.chefReady">
+        <i class="fa-solid fa-utensils"></i>@if(order.chefReady){
+        <span class="is-ready-info"
+          ><i class="fa-solid fa-circle-check"></i
+        ></span>
+        }
+      </div>
+    </div>
+    <button class="status-btn complete" (click)="changeStatus('completed')">
+      Wydano
+    </button>
+    } @if(order.status=== 'ready'){
+    <button class="status-btn complete" (click)="changeStatus('completed')">
+      Wydano
+    </button>
+    }
+  </div>
+</div>

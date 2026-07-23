@@ -1,0 +1,67 @@
+.order-status-navbar {
+  position: fixed;
+  top: 54px;
+  left: 0;
+  right: 0;
+  padding: 5px 0;
+  background-color: var(--main-color);
+  border-bottom: 1px solid var(--separator-text);
+
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+  z-index: 2;
+}
+.btn-container {
+  scroll-snap-align: start;
+}
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 10px;
+  height: 35px;
+  font-size: 0.9em;
+  white-space: nowrap;
+  color: white;
+  background-color: var(--main-color);
+  border: none;
+  border-radius: 10px;
+  margin: 10px;
+}
+.btn span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 25px;
+  width: 25px;
+  margin-left: 10px;
+  border: 1px solid white;
+  border-radius: 50px;
+}
+.btn.all {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+.btn.new {
+  background-color: var(--order-status-new);
+}
+.btn.preparing {
+  background-color: var(--order-status-prepering);
+}
+.btn.ready {
+  background-color: var(--order-status-ready);
+}
+.btn.completed {
+  background-color: var(--order-status-completed);
+}
+.btn.cancelled {
+  background-color: var(--order-status-canceled);
+}
+
+.order-cards-content-wrapper {
+  margin-top: 150px;
+}

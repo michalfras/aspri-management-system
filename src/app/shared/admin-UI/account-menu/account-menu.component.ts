@@ -44,4 +44,8 @@ export class AccountMenuComponent {
     this.UiService.isAccountMenuOpen.set(false);
     this.router.navigate(['/menu']);
   }
+  goToOrderPanel() {
+    this.UiService.isAccountMenuOpen.set(false);
+    this.router.navigate(['/waiter/order_panel']);
+  }
 }

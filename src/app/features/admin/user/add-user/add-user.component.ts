@@ -123,7 +123,6 @@ export class AddUserComponent {
           this.addForm.reset();
           this.generatePassword();
           this.notificationService.openSnackBar('Zapisano Użytkownika', 'X');
-          console.log(this.addForm);
         },
         error: () => {
           this.notificationService.openSnackBar(

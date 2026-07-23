@@ -36,6 +36,12 @@ body {
   --search-shadow: rgb(82, 82, 82);
   --choice-add-button: rgb(241, 235, 227);
   --admin-button-color: rgb(0, 32, 146);
+
+  --order-status-new: rgb(0, 32, 146, 0.7);
+  --order-status-prepering: rgb(196, 156, 71);
+  --order-status-ready: rgb(0, 180, 0);
+  --order-status-completed: rgb(87, 87, 87, 0.7);
+  --order-status-canceled: rgb(255, 0, 0, 0.7);
 }
 .dark {
   --main-font-color: white;

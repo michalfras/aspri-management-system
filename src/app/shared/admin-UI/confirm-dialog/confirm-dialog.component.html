@@ -1,12 +1,22 @@
 <h2 mat-dialog-title>{{ data.title }}</h2>
 <mat-dialog-content> {{ data.message }}</mat-dialog-content>
 <mat-dialog-actions>
-  <button mat-button mat-dialog-close>{{ data.cancelText }}</button>
+  <button
+    mat-button
+    mat-dialog-close
+    [class.black-text]="
+      data.confirmButtonClass === 'accept' ||
+      data.confirmButtonClass === 'danger'
+    "
+  >
+    {{ data.cancelText }}
+  </button>
   <button
     mat-button
     [mat-dialog-close]="true"
     cdkFocusInitial
     [class.danger]="data.confirmButtonClass === 'danger'"
+    [class.accept]="data.confirmButtonClass === 'accept'"
   >
     {{ data.confirmText }}
   </button>
