@@ -2525,7 +2525,7 @@
       "chefReady": false,
       "tableNumber": 3,
       "note": "Bez cebuli proszę.",
-      "waiterNote": "",
+      "waiterNote": "Notatka Kelnera",
       "createdBy": "guest",
       "createdAt": "2026-07-18T17:05:00",
       "history": [
@@ -2560,6 +2560,30 @@
         {
           "status": "completed",
           "changedAt": "2026-07-23T19:20:26.662Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-24T16:42:22.755Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-24T16:48:40.297Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-24T16:49:09.024Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-24T16:53:37.899Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-24T16:57:55.536Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-24T17:11:59.235Z"
         }
       ],
       "items": [
@@ -2683,7 +2707,7 @@
       "id": 2,
       "status": "preparing",
       "waiterReady": true,
-      "chefReady": true,
+      "chefReady": false,
       "tableNumber": 7,
       "waiterNote": "Jakieś bardzo długie informacje od kelnera, dotyczace szczególów zamówienia, moze wazni goscie, albo prosba o dopieszczenie szczegółów, albo przykładowo informacja o uroczystosci jak urodziny, zareczyny lub imieniny",
       "createdBy": "waiter",
@@ -3208,6 +3232,156 @@
           "selectedChoice": {
             "labelKey": "MENU.TYSKIE_GRONIE_LANE.CHOICE_B",
             "price": 14
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "status": "ready",
+      "waiterReady": true,
+      "chefReady": false,
+      "tableNumber": 7,
+      "waiterNote": "",
+      "createdBy": "waiter",
+      "createdAt": "2026-07-18T18:15:00",
+      "history": [
+        {
+          "status": "new",
+          "changedAt": "2026-07-18T18:15:00"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-18T18:18:00"
+        },
+        {
+          "status": "completed",
+          "changedAt": "2026-07-21T18:29:39.766Z"
+        },
+        {
+          "status": "completed",
+          "changedAt": "2026-07-23T19:18:31.632Z"
+        }
+      ],
+      "items": [
+        {
+          "product": {
+            "id": 2,
+            "nameKey": "MENU.KOTLET_DRWALA.NAME",
+            "shortInfoKey": "MENU.KOTLET_DRWALA.SHORT",
+            "infoKey": "MENU.KOTLET_DRWALA.INFO",
+            "price": 44,
+            "image": "images/food/kotlet-drwala.webp",
+            "category": "food",
+            "subcategory": "main-dishes",
+            "badge": "favourite",
+            "isPopular": true,
+            "forcePopup": false,
+            "isHidden": false,
+            "choices": [
+              {
+                "labelKey": "MENU.KOTLET_DRWALA.CHOICE_A",
+                "price": 44
+              },
+              {
+                "labelKey": "MENU.KOTLET_DRWALA.CHOICE_B",
+                "price": 44
+              },
+              {
+                "labelKey": "MENU.KOTLET_DRWALA.CHOICE_C",
+                "price": 44
+              }
+            ]
+          },
+          "quantity": 1,
+          "selectedChoice": {
+            "labelKey": "MENU.KOTLET_DRWALA.CHOICE_C",
+            "price": 44
+          }
+        },
+        {
+          "product": {
+            "id": 19,
+            "nameKey": "MENU.ZUREK.NAME",
+            "shortInfoKey": "MENU.ZUREK.SHORT",
+            "infoKey": "MENU.ZUREK.INFO",
+            "price": 20,
+            "image": "images/food/zurek.webp",
+            "category": "food",
+            "subcategory": "soups",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": false
+          },
+          "quantity": 2
+        },
+        {
+          "product": {
+            "id": 33,
+            "nameKey": "MENU.COLA.NAME",
+            "shortInfoKey": "MENU.COLA.SHORT",
+            "price": 9,
+            "image": "images/drink/coca-cola.webp",
+            "category": "drink",
+            "subcategory": "cold-drinks",
+            "isPopular": true,
+            "forcePopup": false,
+            "showInfoInMenu": false,
+            "choices": [
+              {
+                "labelKey": "MENU.COLA.CHOICE_A",
+                "price": 9
+              },
+              {
+                "labelKey": "MENU.COLA.CHOICE_B",
+                "price": 16
+              }
+            ]
+          },
+          "quantity": 2,
+          "selectedChoice": {
+            "labelKey": "MENU.COLA.CHOICE_B",
+            "price": 16
+          }
+        },
+        {
+          "product": {
+            "id": 30,
+            "nameKey": "MENU.SOSY.NAME",
+            "infoKey": "MENU.SOSY.INFO",
+            "price": 2,
+            "category": "food",
+            "subcategory": "sides",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": true,
+            "choices": [
+              {
+                "labelKey": "MENU.SOSY.CHOICE_A",
+                "price": 2
+              },
+              {
+                "labelKey": "MENU.SOSY.CHOICE_B",
+                "price": 2
+              },
+              {
+                "labelKey": "MENU.SOSY.CHOICE_C",
+                "price": 2
+              },
+              {
+                "labelKey": "MENU.SOSY.CHOICE_D",
+                "price": 2
+              },
+              {
+                "labelKey": "MENU.SOSY.CHOICE_E",
+                "price": 2
+              }
+            ]
+          },
+          "quantity": 1,
+          "selectedChoice": {
+            "labelKey": "MENU.SOSY.CHOICE_B",
+            "price": 2
           }
         }
       ]

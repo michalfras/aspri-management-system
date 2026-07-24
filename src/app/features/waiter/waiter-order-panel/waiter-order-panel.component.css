@@ -18,6 +18,7 @@
 }
 .btn-container {
   scroll-snap-align: start;
+  position: relative;
 }
 .btn {
   display: flex;
@@ -32,8 +33,11 @@
   border: none;
   border-radius: 10px;
   margin: 10px;
+
+  opacity: 0.7;
+  transition: 0.3s;
 }
-.btn span {
+.btn .order-count {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -42,6 +46,19 @@
   margin-left: 10px;
   border: 1px solid white;
   border-radius: 50px;
+}
+.btn-container .warning {
+  position: absolute;
+  top: 8px;
+  right: -17px;
+  color: red;
+  font-size: 30px;
+  font-weight: bold;
+  opacity: 1;
+}
+.btn.selected {
+  opacity: 1;
+  transform: scale(1.07);
 }
 .btn.all {
   background-color: rgba(0, 0, 0, 0.7);
@@ -64,4 +81,12 @@
 
 .order-cards-content-wrapper {
   margin-top: 150px;
+}
+.clean {
+  text-align: center;
+  margin-top: 150px;
+  font-size: 30px;
+}
+.clean i {
+  color: green;
 }

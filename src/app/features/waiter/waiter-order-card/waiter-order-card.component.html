@@ -52,9 +52,13 @@
     } @if( order.waiterNote || waiterNote){
     <div class="notes waiter">
       <h4>Notatka:</h4>
-      <textarea #text (input)="onInput(text)" (blur)="addWaiterNote()"
-        >{{ order.waiterNote }}
-</textarea
+      <textarea
+        #text
+        [rows]="1"
+        spellcheck="false"
+        (input)="onInput(text)"
+        (blur)="addWaiterNote()"
+        >{{ order.waiterNote }}</textarea
       >
     </div>
     }

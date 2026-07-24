@@ -127,7 +127,6 @@ export class WaiterOrderCardComponent {
     this.orderService
       .addWaiterNoteToOrder(this.order, this.text.nativeElement.value)
       .subscribe(() => {
-        console.log(this.text.nativeElement.value);
         this.orderService.loadAllProducts();
       });
   }
