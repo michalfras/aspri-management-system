@@ -30,9 +30,6 @@ export class WaiterOrderCardComponent {
     ...ORDER_STATUSES,
   ];
 
-  ngOnInit() {
-    console.log(this.order);
-  }
   ngOnChanges() {
     this.waiterNote = !!this.order.waiterNote;
   }

@@ -1,0 +1,50 @@
+<div
+  class="order-card-container"
+  [ngClass]="order.status"
+  [class.chef-ready]="order.chefReady"
+>
+  <div class="section1">
+    <div class="status-n-table">
+      @if(!order.chefReady && order.status === 'preparing'){<span
+        class="status"
+        [class]="order.status"
+      >
+        {{ orderService.getStatusLabel(order.status) }}
+      </span>
+      } @else {<span class="status completed"> Gotowe </span>}
+      <p class="table-number">Stolik {{ order.tableNumber }}</p>
+    </div>
+    <div class="time">
+      <div class="create-time">
+        {{ orderService.getOrderTime(order.createdAt) }}
+      </div>
+    </div>
+  </div>
+  <div class="section2">
+    <app-order-list
+      [order]="order"
+      [title]="'Kuchnia'"
+      [usedBy]="'chef'"
+    ></app-order-list>
+  </div>
+  <div class="notes-container">
+    @if(order.note){
+    <div class="notes guest">
+      <h4>Uwagi:</h4>
+      <p>"{{ order.note }}"</p>
+    </div>
+    } @if( order.waiterNote){
+    <div class="notes waiter">
+      <h4>Notatka:</h4>
+      <p>{{ order.waiterNote }}</p>
+    </div>
+    }
+  </div>
+  <div class="section3">
+    @if(order.status=== 'preparing' && !order.chefReady){
+    <div class="ready-btn-wrapper">
+      <button class="btn-ready" (click)="chefReadyStatus()">Gotowe</button>
+    </div>
+    }
+  </div>
+</div>

@@ -1,6 +1,6 @@
 import { Component, inject, Input } from '@angular/core';
 import { AuthService } from '@core/admin-services/auth.service';
-import { User } from '@models/auth-models';
+import { User, UserRole } from '@models/auth-models';
 import { AsyncPipe } from '@angular/common';
 import { Router } from '@angular/router';
 import { UserService } from '@core/admin-services/user.service';
@@ -44,8 +44,8 @@ export class AccountMenuComponent {
     this.UiService.isAccountMenuOpen.set(false);
     this.router.navigate(['/menu']);
   }
-  goToOrderPanel() {
+  goToOrderPanel(user: UserRole) {
     this.UiService.isAccountMenuOpen.set(false);
-    this.router.navigate(['/waiter/order_panel']);
+    this.router.navigate([user, 'order_panel']);
   }
 }

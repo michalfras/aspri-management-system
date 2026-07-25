@@ -2515,6 +2515,15 @@
       "isProtected": false,
       "mustChangePassword": false,
       "id": 2
+    },
+    {
+      "name": "Basia",
+      "username": "basia",
+      "role": "chef",
+      "password": "basia",
+      "isProtected": false,
+      "mustChangePassword": false,
+      "id": 3
     }
   ],
   "orders": [
@@ -2706,10 +2715,11 @@
     {
       "id": 2,
       "status": "preparing",
-      "waiterReady": true,
+      "waiterReady": false,
       "chefReady": false,
       "tableNumber": 7,
       "waiterNote": "Jakieś bardzo długie informacje od kelnera, dotyczace szczególów zamówienia, moze wazni goscie, albo prosba o dopieszczenie szczegółów, albo przykładowo informacja o uroczystosci jak urodziny, zareczyny lub imieniny",
+      "note": "Prosze z ketchupem",
       "createdBy": "waiter",
       "createdAt": "2026-07-18T18:15:00",
       "history": [
@@ -3240,7 +3250,7 @@
       "id": 7,
       "status": "ready",
       "waiterReady": true,
-      "chefReady": false,
+      "chefReady": true,
       "tableNumber": 7,
       "waiterNote": "",
       "createdBy": "waiter",

@@ -14,6 +14,8 @@ import { AddProductComponent } from '@features/admin/product/add-product/add-pro
 import { MyAccountComponent } from '@features/admin/user/my-account/my-account.component';
 import { WaiterComponent } from '@features/waiter/waiter.component';
 import { WaiterOrderPanelComponent } from '@features/waiter/waiter-order-panel/waiter-order-panel.component';
+import { ChefComponent } from '@features/chef/chef.component';
+import { ChefOrderPanelComponent } from '@features/chef/chef-order-panel/chef-order-panel.component';
 
 export const routes: Routes = [
   {
@@ -53,5 +55,10 @@ export const routes: Routes = [
     path: 'waiter',
     component: WaiterComponent,
     children: [{ path: 'order_panel', component: WaiterOrderPanelComponent }],
+  },
+  {
+    path: 'chef',
+    component: ChefComponent,
+    children: [{ path: 'order_panel', component: ChefOrderPanelComponent }],
   },
 ];

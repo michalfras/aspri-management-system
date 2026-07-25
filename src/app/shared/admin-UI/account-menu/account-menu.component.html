@@ -31,13 +31,16 @@
   <button class="btn my-account" (click)="goToMyAccountPanel()">
     <span><i class="fa-solid fa-user-gear"></i></span> Moje Konto
   </button>
+  <button class="btn order-panel" (click)="goToOrderPanel('chef')">
+    <span><i class="fa-solid fa-display"></i></span> Panel Zamówień
+  </button>
 </div>
 } @if(user.role === "waiter"){
 <div class="menu-wrapper">
   <button class="btn my-account" (click)="goToMyAccountPanel()">
     <span><i class="fa-solid fa-user-gear"></i></span> Moje Konto
   </button>
-  <button class="btn order-panel" (click)="goToOrderPanel()">
+  <button class="btn order-panel" (click)="goToOrderPanel('waiter')">
     <span><i class="fa-solid fa-display"></i></span> Panel Zamówień
   </button>
 </div>
