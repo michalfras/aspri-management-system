@@ -7,7 +7,7 @@ import {
   OrderStatusHistory,
 } from '@models/order-model';
 import { environment } from 'environments/environment';
-import { BehaviorSubject, map, Observable, of, switchMap } from 'rxjs';
+import { BehaviorSubject, interval, of, Subscription, switchMap } from 'rxjs';
 
 @Injectable({
   providedIn: 'root',
@@ -17,13 +17,32 @@ export class OrderService {
 
   private allOrdersSubject = new BehaviorSubject<OrderData[]>([]);
   allOrders$ = this.allOrdersSubject.asObservable();
+  private sub?: Subscription;
+  private sub1?: Subscription;
 
-  constructor() {
+  startPollingOrdersForStaff() {
+    if (this.sub) {
+      this.sub.unsubscribe();
+    }
     this.loadAllProducts();
+    this.sub = interval(3000).subscribe(() => {
+      this.loadAllProducts();
+    });
   }
-
-  get allOrders() {
-    return this.allOrdersSubject.value;
+  stopPollingOrdersForStaff() {
+    this.sub?.unsubscribe();
+  }
+  startPollingOrderForClient() {
+    if (this.sub) {
+      this.sub.unsubscribe();
+    }
+    this.loadAllProducts();
+    this.sub1 = interval(3000).subscribe(() => {
+      this.loadAllProducts();
+    });
+  }
+  stopPollingOrderForClient() {
+    this.sub1?.unsubscribe();
   }
 
   loadAllProducts() {
@@ -56,12 +75,10 @@ export class OrderService {
       .pipe(
         switchMap((order) => {
           if (order.chefReady && order.waiterReady) {
-            return this.http.patch<OrderData>(
-              `${environment.apiUrl}/orders/${id}`,
-              {
-                status: 'ready',
-              }
-            );
+            return this.changeOrderStatus(order, 'ready', {
+              status: 'ready',
+              changedAt: new Date().toISOString(),
+            });
           }
           return of(order);
         })
@@ -86,5 +103,8 @@ export class OrderService {
       hour: '2-digit',
       minute: '2-digit',
     });
+  }
+  getOrderDate(createdAt: string) {
+    return new Date(createdAt).toLocaleDateString('pl-Pl');
   }
 }

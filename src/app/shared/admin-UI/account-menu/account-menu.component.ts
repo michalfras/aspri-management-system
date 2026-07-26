@@ -48,4 +48,8 @@ export class AccountMenuComponent {
     this.UiService.isAccountMenuOpen.set(false);
     this.router.navigate([user, 'order_panel']);
   }
+  goToOrderHistory() {
+    this.UiService.isAccountMenuOpen.set(false);
+    this.router.navigate(['admin', 'order_history']);
+  }
 }

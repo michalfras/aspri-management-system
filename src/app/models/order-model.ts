@@ -26,5 +26,5 @@ export const ORDER_STATUSES = [
   { value: 'preparing', label: 'W Przygotowaniu' },
   { value: 'ready', label: 'Gotowe' },
   { value: 'completed', label: 'Wydane' },
-  { value: 'cancelled', label: 'Zakończone' },
+  { value: 'cancelled', label: 'Anulowane' },
 ] as const;

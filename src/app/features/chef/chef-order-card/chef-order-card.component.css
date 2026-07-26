@@ -6,8 +6,8 @@
 }
 
 .order-card-container.preparing {
-  border: 1px solid var(--order-status-prepering);
-  box-shadow: 0 0 7px var(--order-status-prepering);
+  border: 1px solid var(--order-status-preparing);
+  box-shadow: 0 0 7px var(--order-status-preparing);
 }
 
 .order-card-container.completed,
@@ -38,7 +38,7 @@
   padding: 5px 15px;
 }
 .status.preparing {
-  background-color: var(--order-status-prepering);
+  background-color: var(--order-status-preparing);
 }
 .status.ready {
   background-color: var(--order-status-ready);
@@ -96,5 +96,5 @@
   border-radius: 10px;
   border: none;
   box-shadow: 0 0 4px var(--menu-navbar-shadow);
-  background-color: var(--order-status-prepering);
+  background-color: var(--order-status-preparing);
 }

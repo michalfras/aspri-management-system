@@ -24,19 +24,22 @@
   left: 0;
   border-right: 1px solid var(--separator-text);
 }
-
+.btn.my-account span {
+  color: var(--admin-button-color);
+}
+.btn.order-history span {
+  color: rgb(159, 159, 159);
+}
+.btn.edit-product span {
+  color: rgb(107, 0, 125);
+}
 .btn.add-user span {
   color: green;
 }
 .btn.edit-user span {
   color: var(--accent-color);
 }
-.btn.edit-product span {
-  color: rgb(77, 0, 90);
-}
-.btn.my-account span {
-  color: var(--admin-button-color);
-}
+
 .btn.order-panel span {
   color: var(--accent-color);
 }

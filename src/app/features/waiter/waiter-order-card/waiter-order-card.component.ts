@@ -82,6 +82,7 @@ export class WaiterOrderCardComponent {
         .pipe(
           filter(Boolean),
           switchMap(() => {
+            this.isOptionMenuOpen = false;
             return this.orderService.changeOrderStatus(this.order, newStatus, {
               status: newStatus,
               changedAt: new Date().toISOString(),

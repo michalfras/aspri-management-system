@@ -67,7 +67,7 @@
   background-color: var(--order-status-new);
 }
 .btn.preparing {
-  background-color: var(--order-status-prepering);
+  background-color: var(--order-status-preparing);
 }
 .btn.ready {
   background-color: var(--order-status-ready);

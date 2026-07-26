@@ -2529,9 +2529,9 @@
   "orders": [
     {
       "id": 1,
-      "status": "new",
+      "status": "completed",
       "waiterReady": true,
-      "chefReady": false,
+      "chefReady": true,
       "tableNumber": 3,
       "note": "Bez cebuli proszę.",
       "waiterNote": "Notatka Kelnera",
@@ -2540,59 +2540,15 @@
       "history": [
         {
           "status": "preparing",
-          "changedAt": "2026-07-23T19:18:04.283Z"
+          "changedAt": "2026-07-26T15:27:32.036Z"
+        },
+        {
+          "status": "ready",
+          "changedAt": "2026-07-26T15:27:58.673Z"
         },
         {
           "status": "completed",
-          "changedAt": "2026-07-23T19:18:10.291Z"
-        },
-        {
-          "status": "preparing",
-          "changedAt": "2026-07-23T19:19:08.506Z"
-        },
-        {
-          "status": "completed",
-          "changedAt": "2026-07-23T19:19:10.863Z"
-        },
-        {
-          "status": "preparing",
-          "changedAt": "2026-07-23T19:20:00.482Z"
-        },
-        {
-          "status": "completed",
-          "changedAt": "2026-07-23T19:20:11.334Z"
-        },
-        {
-          "status": "preparing",
-          "changedAt": "2026-07-23T19:20:24.273Z"
-        },
-        {
-          "status": "completed",
-          "changedAt": "2026-07-23T19:20:26.662Z"
-        },
-        {
-          "status": "preparing",
-          "changedAt": "2026-07-24T16:42:22.755Z"
-        },
-        {
-          "status": "preparing",
-          "changedAt": "2026-07-24T16:48:40.297Z"
-        },
-        {
-          "status": "preparing",
-          "changedAt": "2026-07-24T16:49:09.024Z"
-        },
-        {
-          "status": "preparing",
-          "changedAt": "2026-07-24T16:53:37.899Z"
-        },
-        {
-          "status": "preparing",
-          "changedAt": "2026-07-24T16:57:55.536Z"
-        },
-        {
-          "status": "preparing",
-          "changedAt": "2026-07-24T17:11:59.235Z"
+          "changedAt": "2026-07-26T15:28:00.384Z"
         }
       ],
       "items": [
@@ -3248,6 +3204,879 @@
     },
     {
       "id": 7,
+      "status": "ready",
+      "waiterReady": true,
+      "chefReady": true,
+      "tableNumber": 7,
+      "waiterNote": "",
+      "createdBy": "waiter",
+      "createdAt": "2026-07-18T18:15:00",
+      "history": [
+        {
+          "status": "new",
+          "changedAt": "2026-07-18T18:15:00"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-18T18:18:00"
+        },
+        {
+          "status": "completed",
+          "changedAt": "2026-07-21T18:29:39.766Z"
+        },
+        {
+          "status": "completed",
+          "changedAt": "2026-07-23T19:18:31.632Z"
+        }
+      ],
+      "items": [
+        {
+          "product": {
+            "id": 2,
+            "nameKey": "MENU.KOTLET_DRWALA.NAME",
+            "shortInfoKey": "MENU.KOTLET_DRWALA.SHORT",
+            "infoKey": "MENU.KOTLET_DRWALA.INFO",
+            "price": 44,
+            "image": "images/food/kotlet-drwala.webp",
+            "category": "food",
+            "subcategory": "main-dishes",
+            "badge": "favourite",
+            "isPopular": true,
+            "forcePopup": false,
+            "isHidden": false,
+            "choices": [
+              {
+                "labelKey": "MENU.KOTLET_DRWALA.CHOICE_A",
+                "price": 44
+              },
+              {
+                "labelKey": "MENU.KOTLET_DRWALA.CHOICE_B",
+                "price": 44
+              },
+              {
+                "labelKey": "MENU.KOTLET_DRWALA.CHOICE_C",
+                "price": 44
+              }
+            ]
+          },
+          "quantity": 1,
+          "selectedChoice": {
+            "labelKey": "MENU.KOTLET_DRWALA.CHOICE_C",
+            "price": 44
+          }
+        },
+        {
+          "product": {
+            "id": 19,
+            "nameKey": "MENU.ZUREK.NAME",
+            "shortInfoKey": "MENU.ZUREK.SHORT",
+            "infoKey": "MENU.ZUREK.INFO",
+            "price": 20,
+            "image": "images/food/zurek.webp",
+            "category": "food",
+            "subcategory": "soups",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": false
+          },
+          "quantity": 2
+        },
+        {
+          "product": {
+            "id": 33,
+            "nameKey": "MENU.COLA.NAME",
+            "shortInfoKey": "MENU.COLA.SHORT",
+            "price": 9,
+            "image": "images/drink/coca-cola.webp",
+            "category": "drink",
+            "subcategory": "cold-drinks",
+            "isPopular": true,
+            "forcePopup": false,
+            "showInfoInMenu": false,
+            "choices": [
+              {
+                "labelKey": "MENU.COLA.CHOICE_A",
+                "price": 9
+              },
+              {
+                "labelKey": "MENU.COLA.CHOICE_B",
+                "price": 16
+              }
+            ]
+          },
+          "quantity": 2,
+          "selectedChoice": {
+            "labelKey": "MENU.COLA.CHOICE_B",
+            "price": 16
+          }
+        },
+        {
+          "product": {
+            "id": 30,
+            "nameKey": "MENU.SOSY.NAME",
+            "infoKey": "MENU.SOSY.INFO",
+            "price": 2,
+            "category": "food",
+            "subcategory": "sides",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": true,
+            "choices": [
+              {
+                "labelKey": "MENU.SOSY.CHOICE_A",
+                "price": 2
+              },
+              {
+                "labelKey": "MENU.SOSY.CHOICE_B",
+                "price": 2
+              },
+              {
+                "labelKey": "MENU.SOSY.CHOICE_C",
+                "price": 2
+              },
+              {
+                "labelKey": "MENU.SOSY.CHOICE_D",
+                "price": 2
+              },
+              {
+                "labelKey": "MENU.SOSY.CHOICE_E",
+                "price": 2
+              }
+            ]
+          },
+          "quantity": 1,
+          "selectedChoice": {
+            "labelKey": "MENU.SOSY.CHOICE_B",
+            "price": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "status": "new",
+      "waiterReady": true,
+      "chefReady": false,
+      "tableNumber": 3,
+      "note": "Bez cebuli proszę.",
+      "waiterNote": "Notatka Kelnera",
+      "createdBy": "guest",
+      "createdAt": "2026-07-18T17:05:00",
+      "history": [
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-23T19:18:04.283Z"
+        },
+        {
+          "status": "completed",
+          "changedAt": "2026-07-23T19:18:10.291Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-23T19:19:08.506Z"
+        },
+        {
+          "status": "completed",
+          "changedAt": "2026-07-23T19:19:10.863Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-23T19:20:00.482Z"
+        },
+        {
+          "status": "completed",
+          "changedAt": "2026-07-23T19:20:11.334Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-23T19:20:24.273Z"
+        },
+        {
+          "status": "completed",
+          "changedAt": "2026-07-23T19:20:26.662Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-24T16:42:22.755Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-24T16:48:40.297Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-24T16:49:09.024Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-24T16:53:37.899Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-24T16:57:55.536Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-24T17:11:59.235Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-25T16:33:27.575Z"
+        }
+      ],
+      "items": [
+        {
+          "product": {
+            "id": 122,
+            "nameKey": "MENU.ROLADKA_SCHABOWA.NAME",
+            "shortInfoKey": "MENU.ROLADKA_SCHABOWA.SHORT",
+            "infoKey": "MENU.ROLADKA_SCHABOWA.INFO",
+            "price": 44,
+            "image": "images/food/roladka-schabowa.webp",
+            "category": "food",
+            "subcategory": "main-dishes",
+            "badge": "hot",
+            "isPopular": true,
+            "forcePopup": false,
+            "showInfoInMenu": false,
+            "isHidden": false,
+            "adminName": {
+              "pl": "Roladka Schabowa edytowana",
+              "en": "Pork Loin Roll",
+              "ger": "zmiana",
+              "jpn": "豚ロースロール",
+              "ukr": "Рулет зі свинячої корейки"
+            },
+            "adminInfo": {
+              "pl": "Roladka schabowa z pieczarkami i cebulą. Do wyboru frytki lub ziemniaczki ze skórką, podawana z bukietem surówek.",
+              "en": "Pork loin roll stuffed with mushrooms and onion. Served with a choice of French fries or skin-on potatoes, accompanied by a selection of fresh salads.",
+              "ger": "zmiana",
+              "jpn": "マッシュルームと玉ねぎを包んだ豚ロースロール。フライドポテトまたは皮付きポテトからお選びいただけます。サラダの盛り合わせ付き。",
+              "ukr": "Рулет зі свинячої корейки з печерицями та цибулею. Подається на вибір із картоплею фрі або картоплею в шкірці та асорті зі свіжих салатів."
+            },
+            "adminShortInfo": {
+              "pl": "( 1,3 )",
+              "en": "( 1,3 )",
+              "ger": "zmiana",
+              "jpn": "( 1,3 )",
+              "ukr": "( 1,3 )"
+            },
+            "choices": [
+              {
+                "labelKey": "MENU.ROLADKA_SCHABOWA.CHOICE_A",
+                "adminLabel": {
+                  "pl": "Frytki",
+                  "en": "French fries",
+                  "ger": "zmiana",
+                  "jpn": "フライドポテト",
+                  "ukr": "Картопля фрі"
+                },
+                "price": 47
+              },
+              {
+                "labelKey": "MENU.ROLADKA_SCHABOWA.CHOICE_B",
+                "adminLabel": {
+                  "pl": "Ziemniaczki ze skórką",
+                  "en": "Skin-on potatoes",
+                  "ger": "Kartoffeln mit Schale",
+                  "jpn": "皮付きポテト",
+                  "ukr": "Картопля в шкірці"
+                },
+                "price": 47
+              },
+              {
+                "labelKey": "MENU.ROLADKA_SCHABOWA.CHOICE_C",
+                "adminLabel": {
+                  "pl": "Ziemniaki gotowane",
+                  "en": "Boiled potatoes",
+                  "ger": "Salzkartoffeln",
+                  "jpn": "茹でじゃがいも",
+                  "ukr": "Варена картопля"
+                },
+                "price": 54
+              }
+            ]
+          },
+          "quantity": 2,
+          "selectedChoice": {
+            "labelKey": "MENU.ROLADKA_SCHABOWA.CHOICE_B",
+            "adminLabel": {
+              "pl": "Ziemniaczki ze skórką",
+              "en": "Skin-on potatoes",
+              "ger": "Kartoffeln mit Schale",
+              "jpn": "皮付きポテト",
+              "ukr": "Картопля в шкірці"
+            },
+            "price": 47
+          }
+        },
+        {
+          "product": {
+            "id": 33,
+            "nameKey": "MENU.COLA.NAME",
+            "shortInfoKey": "MENU.COLA.SHORT",
+            "price": 9,
+            "image": "images/drink/coca-cola.webp",
+            "category": "drink",
+            "subcategory": "cold-drinks",
+            "isPopular": true,
+            "forcePopup": false,
+            "showInfoInMenu": false,
+            "choices": [
+              {
+                "labelKey": "MENU.COLA.CHOICE_A",
+                "price": 9
+              },
+              {
+                "labelKey": "MENU.COLA.CHOICE_B",
+                "price": 16
+              }
+            ]
+          },
+          "quantity": 2,
+          "selectedChoice": {
+            "labelKey": "MENU.COLA.CHOICE_A",
+            "price": 9
+          }
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "status": "preparing",
+      "waiterReady": false,
+      "chefReady": false,
+      "tableNumber": 7,
+      "waiterNote": "Jakieś bardzo długie informacje od kelnera, dotyczace szczególów zamówienia, moze wazni goscie, albo prosba o dopieszczenie szczegółów, albo przykładowo informacja o uroczystosci jak urodziny, zareczyny lub imieniny",
+      "note": "Prosze z ketchupem",
+      "createdBy": "waiter",
+      "createdAt": "2026-07-18T18:15:00",
+      "history": [
+        {
+          "status": "new",
+          "changedAt": "2026-07-18T18:15:00"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-18T18:18:00"
+        },
+        {
+          "status": "completed",
+          "changedAt": "2026-07-21T18:29:39.766Z"
+        },
+        {
+          "status": "completed",
+          "changedAt": "2026-07-23T19:18:31.632Z"
+        }
+      ],
+      "items": [
+        {
+          "product": {
+            "id": 2,
+            "nameKey": "MENU.KOTLET_DRWALA.NAME",
+            "shortInfoKey": "MENU.KOTLET_DRWALA.SHORT",
+            "infoKey": "MENU.KOTLET_DRWALA.INFO",
+            "price": 44,
+            "image": "images/food/kotlet-drwala.webp",
+            "category": "food",
+            "subcategory": "main-dishes",
+            "badge": "favourite",
+            "isPopular": true,
+            "forcePopup": false,
+            "isHidden": false,
+            "choices": [
+              {
+                "labelKey": "MENU.KOTLET_DRWALA.CHOICE_A",
+                "price": 44
+              },
+              {
+                "labelKey": "MENU.KOTLET_DRWALA.CHOICE_B",
+                "price": 44
+              },
+              {
+                "labelKey": "MENU.KOTLET_DRWALA.CHOICE_C",
+                "price": 44
+              }
+            ]
+          },
+          "quantity": 1,
+          "selectedChoice": {
+            "labelKey": "MENU.KOTLET_DRWALA.CHOICE_C",
+            "price": 44
+          }
+        },
+        {
+          "product": {
+            "id": 19,
+            "nameKey": "MENU.ZUREK.NAME",
+            "shortInfoKey": "MENU.ZUREK.SHORT",
+            "infoKey": "MENU.ZUREK.INFO",
+            "price": 20,
+            "image": "images/food/zurek.webp",
+            "category": "food",
+            "subcategory": "soups",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": false
+          },
+          "quantity": 2
+        },
+        {
+          "product": {
+            "id": 33,
+            "nameKey": "MENU.COLA.NAME",
+            "shortInfoKey": "MENU.COLA.SHORT",
+            "price": 9,
+            "image": "images/drink/coca-cola.webp",
+            "category": "drink",
+            "subcategory": "cold-drinks",
+            "isPopular": true,
+            "forcePopup": false,
+            "showInfoInMenu": false,
+            "choices": [
+              {
+                "labelKey": "MENU.COLA.CHOICE_A",
+                "price": 9
+              },
+              {
+                "labelKey": "MENU.COLA.CHOICE_B",
+                "price": 16
+              }
+            ]
+          },
+          "quantity": 2,
+          "selectedChoice": {
+            "labelKey": "MENU.COLA.CHOICE_B",
+            "price": 16
+          }
+        },
+        {
+          "product": {
+            "id": 30,
+            "nameKey": "MENU.SOSY.NAME",
+            "infoKey": "MENU.SOSY.INFO",
+            "price": 2,
+            "category": "food",
+            "subcategory": "sides",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": true,
+            "choices": [
+              {
+                "labelKey": "MENU.SOSY.CHOICE_A",
+                "price": 2
+              },
+              {
+                "labelKey": "MENU.SOSY.CHOICE_B",
+                "price": 2
+              },
+              {
+                "labelKey": "MENU.SOSY.CHOICE_C",
+                "price": 2
+              },
+              {
+                "labelKey": "MENU.SOSY.CHOICE_D",
+                "price": 2
+              },
+              {
+                "labelKey": "MENU.SOSY.CHOICE_E",
+                "price": 2
+              }
+            ]
+          },
+          "quantity": 1,
+          "selectedChoice": {
+            "labelKey": "MENU.SOSY.CHOICE_B",
+            "price": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "status": "preparing",
+      "waiterReady": false,
+      "chefReady": true,
+      "tableNumber": 12,
+      "createdBy": "guest",
+      "createdAt": "2026-07-20T20:10:00",
+      "history": [
+        {
+          "status": "new",
+          "changedAt": "2026-07-20T20:10:00"
+        },
+        {
+          "status": "completed",
+          "changedAt": "2026-07-21T18:38:53.573Z"
+        }
+      ],
+      "items": [
+        {
+          "product": {
+            "id": 33,
+            "nameKey": "MENU.COLA.NAME",
+            "shortInfoKey": "MENU.COLA.SHORT",
+            "price": 9,
+            "image": "images/drink/coca-cola.webp",
+            "category": "drink",
+            "subcategory": "cold-drinks",
+            "isPopular": true,
+            "forcePopup": false,
+            "showInfoInMenu": false,
+            "choices": [
+              {
+                "labelKey": "MENU.COLA.CHOICE_B",
+                "price": 16
+              }
+            ]
+          },
+          "quantity": 2,
+          "selectedChoice": {
+            "labelKey": "MENU.COLA.CHOICE_B",
+            "price": 16
+          }
+        },
+        {
+          "product": {
+            "id": 42,
+            "nameKey": "MENU.ESPRESSO.NAME",
+            "price": 10,
+            "image": "images/drink/espresso.webp",
+            "category": "drink",
+            "subcategory": "hot-drinks",
+            "isPopular": true,
+            "forcePopup": false,
+            "showInfoInMenu": false,
+            "choices": [
+              {
+                "labelKey": "MENU.ESPRESSO.CHOICE_A",
+                "price": 10
+              }
+            ]
+          },
+          "quantity": 2,
+          "selectedChoice": {
+            "labelKey": "MENU.ESPRESSO.CHOICE_A",
+            "price": 10
+          }
+        },
+        {
+          "product": {
+            "id": 49,
+            "nameKey": "MENU.APEROL_SPRITZ.NAME",
+            "infoKey": "MENU.APEROL_SPRITZ.INFO",
+            "price": 32,
+            "image": "images/alcohol/aperol-spritz.webp",
+            "category": "alcohol",
+            "subcategory": "cocktails",
+            "isPopular": true,
+            "forcePopup": true,
+            "showInfoInMenu": true,
+            "choices": [
+              {
+                "labelKey": "",
+                "price": 32
+              }
+            ]
+          },
+          "quantity": 1,
+          "selectedChoice": {
+            "labelKey": "",
+            "price": 32
+          }
+        }
+      ],
+      "waiterNote": ""
+    },
+    {
+      "id": 11,
+      "status": "new",
+      "waiterReady": false,
+      "chefReady": false,
+      "tableNumber": 5,
+      "note": "Zupa dla dziecka najpierw.",
+      "createdBy": "waiter",
+      "createdAt": "2026-07-20T20:25:00",
+      "history": [
+        {
+          "status": "new",
+          "changedAt": "2026-07-20T20:25:00"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-20T20:27:00"
+        }
+      ],
+      "items": [
+        {
+          "product": {
+            "id": 17,
+            "nameKey": "MENU.PIEROGI_RUSKIE.NAME",
+            "shortInfoKey": "MENU.PIEROGI_RUSKIE.SHORT",
+            "infoKey": "MENU.PIEROGI_RUSKIE.INFO",
+            "price": 24,
+            "image": "images/food/pierogi-ruskie.webp",
+            "category": "food",
+            "subcategory": "dumplings",
+            "badge": "vegetarian",
+            "isPopular": true,
+            "forcePopup": false,
+            "showInfoInMenu": false
+          },
+          "quantity": 2
+        },
+        {
+          "product": {
+            "id": 20,
+            "nameKey": "MENU.POMIDOROWA.NAME",
+            "shortInfoKey": "MENU.POMIDOROWA.SHORT",
+            "infoKey": "MENU.POMIDOROWA.INFO",
+            "price": 18,
+            "category": "food",
+            "subcategory": "soups",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": false
+          },
+          "quantity": 1
+        },
+        {
+          "product": {
+            "id": 30,
+            "nameKey": "MENU.SOSY.NAME",
+            "infoKey": "MENU.SOSY.INFO",
+            "price": 2,
+            "category": "food",
+            "subcategory": "sides",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": true,
+            "choices": [
+              {
+                "labelKey": "MENU.SOSY.CHOICE_D",
+                "price": 2
+              }
+            ]
+          },
+          "quantity": 2,
+          "selectedChoice": {
+            "labelKey": "MENU.SOSY.CHOICE_D",
+            "price": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "status": "preparing",
+      "waiterReady": false,
+      "chefReady": false,
+      "tableNumber": 9,
+      "note": "Najpierw podać napoje. Bez lodu do coli i sos czosnkowy osobno.",
+      "createdBy": "guest",
+      "createdAt": "2026-07-20T20:42:00",
+      "history": [
+        {
+          "status": "new",
+          "changedAt": "2026-07-20T20:42:00"
+        }
+      ],
+      "items": [
+        {
+          "product": {
+            "id": 2,
+            "nameKey": "MENU.KOTLET_DRWALA.NAME",
+            "shortInfoKey": "MENU.KOTLET_DRWALA.SHORT",
+            "infoKey": "MENU.KOTLET_DRWALA.INFO",
+            "price": 44,
+            "image": "images/food/kotlet-drwala.webp",
+            "category": "food",
+            "subcategory": "main-dishes",
+            "badge": "beer",
+            "isPopular": true,
+            "forcePopup": false,
+            "choices": [
+              {
+                "labelKey": "MENU.KOTLET_DRWALA.CHOICE_A",
+                "price": 44
+              }
+            ]
+          },
+          "quantity": 1,
+          "selectedChoice": {
+            "labelKey": "MENU.KOTLET_DRWALA.CHOICE_A",
+            "price": 44
+          }
+        },
+        {
+          "product": {
+            "id": 30,
+            "nameKey": "MENU.SOSY.NAME",
+            "infoKey": "MENU.SOSY.INFO",
+            "price": 2,
+            "category": "food",
+            "subcategory": "sides",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": true,
+            "choices": [
+              {
+                "labelKey": "MENU.SOSY.CHOICE_A",
+                "price": 2
+              }
+            ]
+          },
+          "quantity": 1,
+          "selectedChoice": {
+            "labelKey": "MENU.SOSY.CHOICE_A",
+            "price": 2
+          }
+        },
+        {
+          "product": {
+            "id": 33,
+            "nameKey": "MENU.COLA.NAME",
+            "shortInfoKey": "MENU.COLA.SHORT",
+            "price": 9,
+            "image": "images/drink/coca-cola.webp",
+            "category": "drink",
+            "subcategory": "cold-drinks",
+            "isPopular": true,
+            "forcePopup": false,
+            "showInfoInMenu": false,
+            "choices": [
+              {
+                "labelKey": "MENU.COLA.CHOICE_B",
+                "price": 16
+              }
+            ]
+          },
+          "quantity": 2,
+          "selectedChoice": {
+            "labelKey": "MENU.COLA.CHOICE_B",
+            "price": 16
+          }
+        },
+        {
+          "product": {
+            "id": 50,
+            "nameKey": "MENU.HUGO.NAME",
+            "infoKey": "MENU.HUGO.INFO",
+            "price": 30,
+            "image": "images/alcohol/hugo.webp",
+            "category": "alcohol",
+            "subcategory": "cocktails",
+            "isPopular": true,
+            "forcePopup": false,
+            "showInfoInMenu": true
+          },
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "status": "new",
+      "waiterReady": true,
+      "chefReady": false,
+      "tableNumber": 14,
+      "createdBy": "waiter",
+      "createdAt": "2026-07-20T21:05:00",
+      "history": [
+        {
+          "status": "new",
+          "changedAt": "2026-07-20T21:05:00"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-07-20T21:08:00"
+        }
+      ],
+      "items": [
+        {
+          "product": {
+            "id": 19,
+            "nameKey": "MENU.ZUREK.NAME",
+            "shortInfoKey": "MENU.ZUREK.SHORT",
+            "infoKey": "MENU.ZUREK.INFO",
+            "price": 20,
+            "image": "images/food/zurek.webp",
+            "category": "food",
+            "subcategory": "soups",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": false
+          },
+          "quantity": 2
+        },
+        {
+          "product": {
+            "id": 31,
+            "nameKey": "MENU.MALINY_NA_GORACO.NAME",
+            "infoKey": "MENU.MALINY_NA_GORACO.INFO",
+            "price": 26,
+            "image": "images/food/maliny-na-goraco.webp",
+            "category": "food",
+            "subcategory": "desserts",
+            "isPopular": true,
+            "forcePopup": false,
+            "showInfoInMenu": false
+          },
+          "quantity": 1
+        },
+        {
+          "product": {
+            "id": 41,
+            "nameKey": "MENU.SOK.NAME",
+            "shortInfoKey": "MENU.SOK.SHORT",
+            "price": 8,
+            "image": "images/drink/sok.webp",
+            "category": "drink",
+            "subcategory": "drinks",
+            "isPopular": true,
+            "forcePopup": false,
+            "showInfoInMenu": false,
+            "choices": [
+              {
+                "labelKey": "MENU.SOK.CHOICE_B",
+                "price": 8
+              }
+            ]
+          },
+          "quantity": 2,
+          "selectedChoice": {
+            "labelKey": "MENU.SOK.CHOICE_B",
+            "price": 8
+          }
+        },
+        {
+          "product": {
+            "id": 84,
+            "nameKey": "MENU.TYSKIE_GRONIE_LANE.NAME",
+            "shortInfoKey": "MENU.TYSKIE_GRONIE_LANE.SHORT",
+            "price": 9,
+            "category": "alcohol",
+            "subcategory": "draft-beer",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": false,
+            "choices": [
+              {
+                "labelKey": "MENU.TYSKIE_GRONIE_LANE.CHOICE_B",
+                "price": 14
+              }
+            ]
+          },
+          "quantity": 3,
+          "selectedChoice": {
+            "labelKey": "MENU.TYSKIE_GRONIE_LANE.CHOICE_B",
+            "price": 14
+          }
+        }
+      ]
+    },
+    {
+      "id": 14,
       "status": "ready",
       "waiterReady": true,
       "chefReady": true,

@@ -3,7 +3,9 @@
   <button class="btn my-account" (click)="goToMyAccountPanel()">
     <span><i class="fa-solid fa-user-gear"></i></span> Moje Konto
   </button>
-  <button class="btn order-history">Historia Zamówień</button>
+  <button class="btn order-history" (click)="goToOrderHistory()">
+    <span><i class="fa-regular fa-clock"></i></span>Historia Zamówień
+  </button>
   <button class="btn edit-product" (click)="goToMenu()">
     <span><i class="fa-solid fa-pen-to-square"></i></span> Edytuj Menu
   </button>

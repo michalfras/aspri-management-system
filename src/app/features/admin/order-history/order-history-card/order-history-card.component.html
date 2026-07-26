@@ -1,0 +1,59 @@
+<div class="order-card-container" [ngClass]="order.status">
+  <div class="section1">
+    <div class="status-n-table">
+      <span class="status" [class]="order.status">
+        {{ orderService.getStatusLabel(order.status) }}
+      </span>
+      <p class="table-number">Stolik {{ order.tableNumber }}</p>
+    </div>
+    <div class="date-n-time">
+      <div class="create-date">
+        {{ orderService.getOrderDate(order.createdAt) }}
+      </div>
+      <div class="create-time">
+        {{ orderService.getOrderTime(order.createdAt) }}
+      </div>
+    </div>
+  </div>
+  <div class="section2">
+    <app-order-list
+      [order]="order"
+      [title]="'Bar'"
+      [usedBy]="'waiter'"
+    ></app-order-list>
+    <app-order-list
+      [order]="order"
+      [title]="'Kuchnia'"
+      [usedBy]="'waiter'"
+    ></app-order-list>
+  </div>
+
+  <div class="section3">
+    <h3>Szczegóły</h3>
+    @for(status of ORDER_STATUSES; track status.value) { @let statusHistory =
+    isStatusInHistory(status.value); @if(statusHistory) {
+    <div class="status-row">
+      <div class="status-name" [class]="status.value">
+        <span class="dot"></span>{{ status.label }}
+      </div>
+      <div class="status-time">
+        godz {{ orderService.getOrderTime(statusHistory.changedAt) }}
+      </div>
+    </div>
+    }}
+  </div>
+
+  <div class="notes-container">
+    @if(order.note){
+    <div class="notes guest">
+      <h4>Uwagi:</h4>
+      <p>"{{ order.note }}"</p>
+    </div>
+    } @if( order.waiterNote){
+    <div class="notes waiter">
+      <h4>Notatka:</h4>
+      <p>{{ order.waiterNote }}</p>
+    </div>
+    }
+  </div>
+</div>
