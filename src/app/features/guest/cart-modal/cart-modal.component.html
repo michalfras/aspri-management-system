@@ -1,5 +1,5 @@
 @if(UiService.isCartModalOpen()){
-<div class="bcg-wrapper" (click)="closeModal()"></div>
+<div class="bgc-wrapper" (click)="closeModal()"></div>
 }
 
 <div
@@ -140,21 +140,26 @@
   </div>
   @if (cartService.cartItems().length >= 1 ){
   <div class="order-info-container">
-    <div
-      class="order-info"
-      [class.disabled]="translateService.lang() === 'pl'"
-      [class.visible]="
-        UiService.isPolishTranslationVisible() &&
-        translateService.lang() !== 'pl'
-      "
-      [class.clicked]="clicked"
-      (click)="showPlTranslation(); onClick()"
+    <button
+      class="place-order"
+      [class.clicked]="placeOrderButtonClicked"
+      (click)="UiService.isPlaceOrderConfirmOpen.set(true); onPlaceOrderClick()"
     >
-      <p class="show-order">{{ "GENERAL.SHOW-TO-WAITER" | translate }}</p>
-      @if(translateService.lang()!== "pl"){
-      <p class="translate-info">({{ "GENERAL.ADD-TRANSLATE" | translate }})</p>
-      }
+      <p>{{ "GENERAL.PLACE-ORDER" | translate }}</p>
+    </button>
+
+    @if(translateService.lang() !== 'pl'){
+    <div
+      class="translate-order"
+      [class.visible]="UiService.isPolishTranslationVisible()"
+      [class.clicked]="translateButtonClicked"
+      (click)="showPlTranslation(); onTranslateClick()"
+    >
+      <p>
+        <i class="fa-solid fa-language"></i>
+      </p>
     </div>
+    }
     <div class="total-price">
       <span>{{ cartService.cartTotalPrice() | number : "1.0-2" }}</span
       >,-
@@ -164,3 +169,4 @@
 </div>
 
 <app-qty-popup></app-qty-popup>
+<app-confirm-order-popup></app-confirm-order-popup>

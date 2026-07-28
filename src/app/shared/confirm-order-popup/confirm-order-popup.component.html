@@ -1,0 +1,36 @@
+<div
+  class="blur-wrapper"
+  (click)="closePopup()"
+  [class.active]="UiService.isPlaceOrderConfirmOpen()"
+>
+  <div
+    class="popup-window"
+    (click)="$event.stopPropagation()"
+    [class.active]="UiService.isPlaceOrderConfirmOpen()"
+  >
+    @if(!isConfirmed){
+    <p class="confirm-question">
+      {{ "GENERAL.CONFIRM-ORDER-QUESTION" | translate }}
+    </p>
+    <p class="confirm-info">{{ "GENERAL.CONFIRM-ORDER-INFO" | translate }}</p>
+    <textarea
+      [placeholder]="'GENERAL.NOTE' | translate"
+      [formControl]="note"
+    ></textarea>
+    <div class="confirmation-btns-wrapper">
+      <button class="confirm-btn no" (click)="closePopup()">
+        {{ "GENERAL.CANCEL" | translate }}
+      </button>
+      <button class="confirm-btn yes" (click)="placeOrder()">
+        {{ "GENERAL.PLACE-ORDER" | translate }}
+      </button>
+    </div>
+    } @else {
+    <p class="thanks">{{ "GENERAL.THANK-YOU" | translate }} !</p>
+    <p class="order-confirmed">{{ "GENERAL.ORDER-CONFIRMED" | translate }} !</p>
+    <button class="confirm-btn yes" (click)="closePopup()">
+      {{ "GENERAL.BACK-TO-MENU" | translate }}
+    </button>
+    }
+  </div>
+</div>

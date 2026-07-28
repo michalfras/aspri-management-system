@@ -9,10 +9,16 @@ export class AccessService {
 
   private readonly guestToken = 'N7vQ2xLp8MzK4RwHc9';
   private readonly ownerToken = 'Xp84LmQvR2Nz7KtHy5';
-  private readonly guestAccessTime = 12 * 60 * 60 * 1000;
+
+  private _table = 0;
   private installMode = false;
+  private readonly guestAccessTime = 12 * 60 * 60 * 1000;
 
   private timeout: any;
+
+  get table() {
+    return this._table;
+  }
 
   isOwnerToken(token: string | null): boolean {
     return this.ownerToken === token;
@@ -27,6 +33,11 @@ export class AccessService {
 
   getTokenFromUrl() {
     const params = new URLSearchParams(window.location.search);
+    const table = params.get('table');
+    if (table !== null) {
+      console.log(table);
+      this._table = Number(table);
+    }
     this.installMode = params.get('install') === 'true';
 
     return params.get('access');
@@ -38,6 +49,7 @@ export class AccessService {
     if (token === this.guestToken) {
       localStorage.setItem('accessType', 'guest');
       localStorage.setItem('accessTime', Date.now().toString());
+      localStorage.setItem('table', this._table.toString());
       this.router.navigate(['/home'], { replaceUrl: true });
       this.startGuestAccessTime();
       return;
@@ -45,6 +57,7 @@ export class AccessService {
     if (token === this.ownerToken) {
       localStorage.setItem('accessType', 'owner');
       localStorage.removeItem('accessTime');
+      localStorage.setItem('table', '0');
       if (this.installMode) {
         localStorage.setItem('visited', 'true');
         this.router.navigate(['/home'], {
@@ -63,6 +76,7 @@ export class AccessService {
     if (activeAccess === 'guest') {
       const qrScanTime = Number(localStorage.getItem('accessTime'));
       if (Date.now() - qrScanTime < this.guestAccessTime) {
+        this._table = Number(localStorage.getItem('table'));
         this.startGuestAccessTime();
         return;
       }

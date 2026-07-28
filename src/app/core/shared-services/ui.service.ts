@@ -17,6 +17,7 @@ export class UiService {
   isQtyPopupOpen = signal<boolean>(false);
   isSearchBarOpen = signal<boolean>(false);
   isAccountMenuOpen = signal<boolean>(false);
+  isPlaceOrderConfirmOpen = signal<boolean>(false);
 
   isRemoveAllConfirmationVisible = signal<boolean>(false);
   isRemoveConfirmationVisible = signal<boolean>(false);
@@ -64,6 +65,11 @@ export class UiService {
     this.isQtyPopupOpen.set(false);
     this.isRemoveConfirmationVisible.set(false);
   }
+
+  closeConfirmPlaceOrderPopup() {
+    this.isPlaceOrderConfirmOpen.set(false);
+  }
+
   askToRemoveFromCart() {
     this.isRemoveConfirmationVisible.set(true);
   }

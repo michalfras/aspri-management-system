@@ -1,8 +1,17 @@
-@if (allOrders){
+@if (filteredOrders && filteredOrders.length > 0){
 <div class="order-cards-content-wrapper">
   @for(order of filteredOrders; track order.id){
   <app-chef-order-card [order]="order"></app-chef-order-card>
   }
 </div>
-<div class="prep-order-counter">{{ preparingOrdersCount }}</div>
+}@else{
+<p class="clean"><i class="fa-solid fa-hand-sparkles"></i> Czysto !</p>
 }
+
+<div
+  class="prep-order-counter"
+  [class.show-preparing]="filter === 'preparing'"
+  (click)="toggleFilter()"
+>
+  {{ preparingOrdersCount }}
+</div>

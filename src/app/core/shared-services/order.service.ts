@@ -1,11 +1,13 @@
 import { HttpClient } from '@angular/common/http';
 import { inject, Injectable } from '@angular/core';
 import {
+  NewOrderData,
   ORDER_STATUSES,
   OrderData,
   OrderStatus,
   OrderStatusHistory,
 } from '@models/order-model';
+import { CartItem } from '@models/product-model';
 import { environment } from 'environments/environment';
 import { BehaviorSubject, interval, of, Subscription, switchMap } from 'rxjs';
 
@@ -32,25 +34,20 @@ export class OrderService {
   stopPollingOrdersForStaff() {
     this.sub?.unsubscribe();
   }
-  startPollingOrderForClient() {
-    if (this.sub) {
-      this.sub.unsubscribe();
-    }
-    this.loadAllProducts();
-    this.sub1 = interval(3000).subscribe(() => {
-      this.loadAllProducts();
-    });
-  }
-  stopPollingOrderForClient() {
-    this.sub1?.unsubscribe();
-  }
 
   loadAllProducts() {
     this.http
       .get<OrderData[]>(`${environment.apiUrl}/orders`)
       .subscribe((orders) => {
+        orders.sort((a, b) => {
+          return b.id - a.id;
+        });
         this.allOrdersSubject.next(orders);
       });
+  }
+
+  placeOrder(order: NewOrderData) {
+    return this.http.post<OrderData>(`${environment.apiUrl}/orders/`, order);
   }
 
   changeOrderStatus(
@@ -66,6 +63,7 @@ export class OrderService {
       }
     );
   }
+
   markOrderReady(id: number, role: 'waiter' | 'chef') {
     return this.http
       .patch<OrderData>(

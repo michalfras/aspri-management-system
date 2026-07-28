@@ -24,11 +24,33 @@ export class WaiterOrderCardComponent {
   text!: ElementRef;
   waiterNote = false;
   isOptionMenuOpen = false;
+  isKitchenProduct = true;
 
   statusFilters = [
     { value: 'all', label: 'Wszystkie', className: 'all' },
     ...ORDER_STATUSES,
   ];
+
+  ngOnInit() {
+    const kitchenProducts = this.order.items.some((product) => {
+      return product.product.category === 'food';
+    });
+    if (!kitchenProducts) {
+      this.orderService.markOrderReady(this.order.id, 'chef').subscribe(() => {
+        this.isKitchenProduct = false;
+      });
+    }
+
+    const barProducts = this.order.items.some((product) => {
+      return (
+        product.product.category === 'drink' ||
+        product.product.category === 'alcohol'
+      );
+    });
+    if (!barProducts) {
+      this.orderService.markOrderReady(this.order.id, 'waiter').subscribe();
+    }
+  }
 
   ngOnChanges() {
     this.waiterNote = !!this.order.waiterNote;
@@ -112,6 +134,7 @@ export class WaiterOrderCardComponent {
       if (this.waiterNote) {
         this.isOptionMenuOpen = false;
         this.text.nativeElement.focus();
+        this.orderService.stopPollingOrdersForStaff();
       }
       if (!this.waiterNote) {
         this.isOptionMenuOpen = false;
@@ -121,11 +144,13 @@ export class WaiterOrderCardComponent {
       }
     }, 0);
   }
+
   addWaiterNote() {
     this.orderService
       .addWaiterNoteToOrder(this.order, this.text.nativeElement.value)
       .subscribe(() => {
         this.orderService.loadAllProducts();
+        this.orderService.startPollingOrdersForStaff();
       });
   }
 

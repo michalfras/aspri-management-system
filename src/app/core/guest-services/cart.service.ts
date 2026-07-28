@@ -124,11 +124,13 @@ export class CartService {
     this.alertService.showAlert('GENERAL.DELETED', 'red');
   }
 
-  removeAllFromCart() {
+  removeAllFromCart(showAlert = true) {
     this.cartItems.set([]);
     this.UiService.isRemoveAllConfirmationVisible.set(false);
-    this.alertService.showAlert('GENERAL.ALL-DELETED', 'red');
     localStorage.setItem('aspri-cart', JSON.stringify(this.cartItems()));
+    if (showAlert) {
+      this.alertService.showAlert('GENERAL.ALL-DELETED', 'red');
+    }
   }
 
   increaseQtyOfItem() {

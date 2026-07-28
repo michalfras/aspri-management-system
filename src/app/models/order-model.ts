@@ -14,6 +14,8 @@ export type OrderData = {
   createdAt: string;
 };
 
+export type NewOrderData = Omit<OrderData, 'id'>;
+
 export type OrderStatusHistory = {
   status: OrderStatus;
   changedAt: string;

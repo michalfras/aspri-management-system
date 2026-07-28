@@ -4,7 +4,9 @@
       <span class="status" [class]="order.status">
         {{ orderService.getStatusLabel(order.status) }}
       </span>
-      <p class="table-number">Stolik {{ order.tableNumber }}</p>
+      <p class="table-number">
+        {{ order.tableNumber=== 0? 'Obsługa': `Stolik ${order.tableNumber}` }}
+      </p>
     </div>
     <div class="time-n-menu">
       <div class="create-time">
@@ -77,6 +79,7 @@
         ></span>
         }
       </button>
+      @if(isKitchenProduct){
       <div class="chef-status" [class.ready]="order.chefReady">
         <i class="fa-solid fa-utensils"></i>@if(order.chefReady){
         <span class="is-ready-info"
@@ -84,6 +87,7 @@
         ></span>
         }
       </div>
+      }
     </div>
     <button class="status-btn complete" (click)="changeStatus('completed')">
       Wydano
