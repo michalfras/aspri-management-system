@@ -3,7 +3,7 @@ import { inject, Injectable } from '@angular/core';
 import { AbstractControl, ValidationErrors } from '@angular/forms';
 import { AuthUser, User } from '@models/auth-models';
 import { environment } from 'environments/environment';
-import { BehaviorSubject, map, Observable, take } from 'rxjs';
+import { BehaviorSubject, map, Observable } from 'rxjs';
 
 @Injectable({
   providedIn: 'root',
@@ -48,20 +48,38 @@ export class UserService {
     };
   }
 
-  updateUser(user: User) {
-    return this.http.patch<AuthUser>(`${environment.apiUrl}/users/${user.id}`, {
-      name: user.name,
-      username: user.username,
-      role: user.role,
-    });
+  updateUser(user: User): Observable<User> {
+    return this.http
+      .patch<AuthUser>(`${environment.apiUrl}/users/${user.id}`, {
+        name: user.name,
+        username: user.username,
+        role: user.role,
+      })
+      .pipe(
+        map((user) => ({
+          id: user.id,
+          username: user.username,
+          name: user.name,
+          role: user.role,
+        }))
+      );
   }
-  updateAuthUser(user: AuthUser) {
-    return this.http.patch<AuthUser>(`${environment.apiUrl}/users/${user.id}`, {
-      name: user.name,
-      username: user.username,
-      password: user.password,
-      mustChangePassword: user.mustChangePassword,
-    });
+  updateAuthUser(user: AuthUser): Observable<User> {
+    return this.http
+      .patch<AuthUser>(`${environment.apiUrl}/users/${user.id}`, {
+        name: user.name,
+        username: user.username,
+        password: user.password,
+        mustChangePassword: user.mustChangePassword,
+      })
+      .pipe(
+        map((user) => ({
+          id: user.id,
+          username: user.username,
+          name: user.name,
+          role: user.role,
+        }))
+      );
   }
 
   deleteUser(userId: number) {

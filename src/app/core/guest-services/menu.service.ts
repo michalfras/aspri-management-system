@@ -4,7 +4,6 @@ import { TranslateService } from '@ngx-translate/core';
 import { MenuApiService } from './menu-api.service';
 import { LanguageService } from '@core/shared-services/language.service';
 import { AuthService } from '@core/admin-services/auth.service';
-import { map, switchMap, tap } from 'rxjs';
 
 @Injectable({
   providedIn: 'root',

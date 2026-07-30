@@ -36,19 +36,7 @@ export class WaiterOrderCardComponent {
       return product.product.category === 'food';
     });
     if (!kitchenProducts) {
-      this.orderService.markOrderReady(this.order.id, 'chef').subscribe(() => {
-        this.isKitchenProduct = false;
-      });
-    }
-
-    const barProducts = this.order.items.some((product) => {
-      return (
-        product.product.category === 'drink' ||
-        product.product.category === 'alcohol'
-      );
-    });
-    if (!barProducts) {
-      this.orderService.markOrderReady(this.order.id, 'waiter').subscribe();
+      this.isKitchenProduct = false;
     }
   }
 
@@ -124,10 +112,16 @@ export class WaiterOrderCardComponent {
   }
 
   waiterReadyStatus() {
-    this.orderService.markOrderReady(this.order.id, 'waiter').subscribe(() => {
-      this.orderService.loadAllProducts();
+    this.orderService.markOrderReady(this.order.id, 'waiter').subscribe({
+      next: () => {
+        this.orderService.loadAllProducts();
+      },
+      error: (err) => {
+        console.error('markOrderReady waiter error', err);
+      },
     });
   }
+
   toggleWaiterNote() {
     this.waiterNote = !this.waiterNote;
     setTimeout(() => {
@@ -142,7 +136,7 @@ export class WaiterOrderCardComponent {
           this.orderService.loadAllProducts();
         });
       }
-    }, 0);
+    }, 10);
   }
 
   addWaiterNote() {

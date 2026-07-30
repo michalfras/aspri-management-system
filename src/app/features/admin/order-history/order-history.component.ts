@@ -1,4 +1,4 @@
-import { Component, inject, Input } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { OrderService } from '@core/shared-services/order.service';
 import { OrderData } from '@models/order-model';
 import { OrderHistoryCardComponent } from './order-history-card/order-history-card.component';

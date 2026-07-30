@@ -1,4 +1,4 @@
-import { Component, inject, Input, signal, ViewChild } from '@angular/core';
+import { Component, inject, Input, ViewChild } from '@angular/core';
 import { UiService } from '../../../core/shared-services/ui.service';
 import { AuthService } from '../../../core/admin-services/auth.service';
 import { AsyncPipe } from '@angular/common';
@@ -18,7 +18,6 @@ export class StaffMenuComponent {
   @Input() isHome!: boolean;
   @ViewChild(LoginPanelComponent) loginPanel!: LoginPanelComponent;
   user$ = this.authService.user$;
-  // isAccountMenuOpen = false;
 
   toggleMenu() {
     this.uiService.isAccountMenuOpen.set(!this.uiService.isAccountMenuOpen());
@@ -29,5 +28,14 @@ export class StaffMenuComponent {
       document.body.classList.remove('no-scroll');
       this.loginPanel?.resetControls();
     }
+  }
+  showRoleName(role: 'waiter' | 'chef' | 'admin') {
+    if (role === 'waiter') {
+      return 'kelner';
+    }
+    if (role === 'chef') {
+      return 'kucharz';
+    }
+    return 'admin';
   }
 }

@@ -52,9 +52,11 @@
 textarea {
   width: 80%;
   font-family: sans-serif;
+  font-size: 16px;
   padding: 10px;
   color: var(--main-font-color);
   background-color: var(--choice-qty-modal-bgc);
+  border: 1px solid var(--accent-color);
   border-radius: 10px;
 }
 

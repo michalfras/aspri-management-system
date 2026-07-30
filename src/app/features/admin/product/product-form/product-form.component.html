@@ -10,7 +10,7 @@
 
   <mat-form-field appearance="outline">
     <mat-label>Nazwa polska</mat-label>
-    <input [formControlName]="'plName'" matInput placeholder="Placeholder" />
+    <input [formControlName]="'plName'" matInput placeholder="np. Pierogi" />
     <mat-hint>*To pole jest wymagane</mat-hint>
     @if (form.controls.plName.hasError('required') &&
     !form.controls.plName.hasError('minlength')) {
@@ -24,26 +24,22 @@
     @if(form.controls.enableEnLang.value){
     <mat-form-field appearance="outline">
       <mat-label> Nazwa angielska</mat-label>
-      <input [formControlName]="'enName'" matInput placeholder="Placeholder" />
+      <input [formControlName]="'enName'" matInput />
     </mat-form-field>
     } @if(form.controls.enableGerLang.value){
     <mat-form-field appearance="outline">
       <mat-label> Nazwa niemiecka</mat-label>
-      <input [formControlName]="'gerName'" matInput placeholder="Placeholder" />
+      <input [formControlName]="'gerName'" matInput />
     </mat-form-field>
     } @if(form.controls.enableJpnLang.value){
     <mat-form-field appearance="outline">
       <mat-label> Nazwa japońska</mat-label>
-      <input [formControlName]="'jpnName'" matInput placeholder="Placeholder" />
+      <input [formControlName]="'jpnName'" matInput />
     </mat-form-field>
     } @if(form.controls.enableUkrLang.value){
     <mat-form-field appearance="outline">
       <mat-label>Nazwa ukraińska</mat-label>
-      <input
-        [formControlName]="'ukrName'"
-        matInput
-        placeholder="Placeholder"
-      /> </mat-form-field
+      <input [formControlName]="'ukrName'" matInput /> </mat-form-field
     >}
   </div>
 
@@ -53,7 +49,7 @@
       <textarea
         [formControlName]="'plInfo'"
         matInput
-        placeholder="Placeholder"
+        placeholder="np. Klasyczne polskie danie podawane z..."
       ></textarea>
     </mat-form-field>
 
@@ -63,7 +59,6 @@
       <textarea
         [formControlName]="'enInfo'"
         matInput
-        placeholder="Placeholder"
       ></textarea></mat-form-field
     >} @if(form.controls.enableGerLang.value){
     <mat-form-field appearance="outline">
@@ -71,7 +66,6 @@
       <textarea
         [formControlName]="'gerInfo'"
         matInput
-        placeholder="Placeholder"
       ></textarea></mat-form-field
     >} @if(form.controls.enableJpnLang.value){
     <mat-form-field appearance="outline">
@@ -79,7 +73,6 @@
       <textarea
         [formControlName]="'jpnInfo'"
         matInput
-        placeholder="Placeholder"
       ></textarea></mat-form-field
     >} @if(form.controls.enableUkrLang.value){
     <mat-form-field appearance="outline">
@@ -87,7 +80,6 @@
       <textarea
         [formControlName]="'ukrInfo'"
         matInput
-        placeholder="Placeholder"
       ></textarea></mat-form-field
     >}
   </div>
@@ -105,35 +97,19 @@
     @if(form.controls.enableEnLang.value){
     <mat-form-field appearance="outline">
       <mat-label> Krótka informacja po angielsku</mat-label>
-      <input
-        [formControlName]="'enShortInfo'"
-        matInput
-        placeholder="Placeholder"
-      /> </mat-form-field
+      <input [formControlName]="'enShortInfo'" matInput /> </mat-form-field
     >} @if(form.controls.enableGerLang.value){
     <mat-form-field appearance="outline">
       <mat-label> Krótka informacja po niemiecku </mat-label>
-      <input
-        [formControlName]="'gerShortInfo'"
-        matInput
-        placeholder="Placeholder"
-      /> </mat-form-field
+      <input [formControlName]="'gerShortInfo'" matInput /> </mat-form-field
     >} @if(form.controls.enableJpnLang.value){
     <mat-form-field appearance="outline">
       <mat-label> Krótka informacja po japońsku</mat-label>
-      <input
-        [formControlName]="'jpnShortInfo'"
-        matInput
-        placeholder="Placeholder"
-      /> </mat-form-field
+      <input [formControlName]="'jpnShortInfo'" matInput /> </mat-form-field
     >} @if(form.controls.enableUkrLang.value){
     <mat-form-field appearance="outline">
       <mat-label>Krótka informacja po ukraińsku </mat-label>
-      <input
-        [formControlName]="'ukrShortInfo'"
-        matInput
-        placeholder="Placeholder"
-      /> </mat-form-field
+      <input [formControlName]="'ukrShortInfo'" matInput /> </mat-form-field
     >}
   </div>
 
@@ -182,7 +158,12 @@
       <mat-form-field class="spacer" appearance="outline">
         <mat-label>Opcja {{ i + 1 }} po polsku</mat-label>
 
-        <input formControlName="optionTextPl" matInput type="text" />
+        <input
+          formControlName="optionTextPl"
+          matInput
+          type="text"
+          placeholder="np. Frytki / Ziemniaki"
+        />
         <mat-hint>*To pole jest wymagane</mat-hint>
         @if ( option.get('optionTextPl')?.hasError('required') &&
         !option.get('optionTextPl')?.hasError('minlength') ) {

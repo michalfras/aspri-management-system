@@ -91,8 +91,10 @@ export class ProductFormComponent {
     ukrInfo: new FormControl<string>('', { nonNullable: true }),
 
     price: new FormControl<number>(0, { nonNullable: true }),
-    category: new FormControl<Category | ''>(''),
-    subcategory: new FormControl<Subcategories | ''>(''),
+    category: new FormControl<Category>('food', { nonNullable: true }),
+    subcategory: new FormControl<Subcategories>('main-dishes', {
+      nonNullable: true,
+    }),
 
     hasOptions: new FormControl<boolean>(false, { nonNullable: true }),
     optionsContainer: new FormArray<FormGroup>([]),
@@ -106,8 +108,7 @@ export class ProductFormComponent {
   });
 
   ngOnInit() {
-    this.form.controls.plName.valueChanges.subscribe(() => {});
-
+    window.scrollTo(0, 0);
     this.init();
   }
 
@@ -336,6 +337,7 @@ export class ProductFormComponent {
         })
       )
       .subscribe(() => {
+        window.scrollTo(0, 0);
         this.menuService.loadAllMenuProducts();
         this.notificationService.openSnackBar('Dodano nowy Produkt', 'X');
         this.router.navigate(['/home']);
@@ -343,7 +345,7 @@ export class ProductFormComponent {
   }
 
   updateProduct() {
-    if (this.form.invalid || this.form.pristine) {
+    if (this.form.invalid) {
       window.scrollTo({
         top: 0,
         behavior: 'smooth',
@@ -375,6 +377,7 @@ export class ProductFormComponent {
         })
       )
       .subscribe(() => {
+        window.scrollTo(0, 0);
         this.menuService.loadAllMenuProducts();
         this.notificationService.openSnackBar('Zapisano zmiany', 'X');
         this.router.navigate(['/home']);
@@ -399,6 +402,7 @@ export class ProductFormComponent {
       .afterClosed()
       .subscribe((confirm) => {
         if (confirm) {
+          window.scrollTo(0, 0);
           this.notificationService.openSnackBar(
             `Anulowano ${
               this.mode === 'editMode'
@@ -436,6 +440,7 @@ export class ProductFormComponent {
         })
       )
       .subscribe(() => {
+        window.scrollTo(0, 0);
         this.menuService.loadAllMenuProducts();
         this.notificationService.openSnackBar('Usunięto Produkt', 'X');
         this.router.navigate(['/home']);
@@ -472,8 +477,8 @@ export class ProductFormComponent {
         ukr: this.form.controls.ukrShortInfo.value,
       },
 
-      category: this.product.category,
-      subcategory: this.product.subcategory,
+      category: this.form.controls.category.value,
+      subcategory: this.form.controls.subcategory.value,
       badge: this.form.controls.selectedBadge.value as BadgeOptions,
       isPopular: this.form.controls.isPopular.value,
       forcePopup: this.form.controls.forcePopup.value,

@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component, inject, Input, Output } from '@angular/core';
+import { Component, inject, Input } from '@angular/core';
 import { ProductData } from '../../../models/product-model';
 import { TranslateModule } from '@ngx-translate/core';
 import { CartService } from '../../../core/guest-services/cart.service';

@@ -16,8 +16,13 @@ export class ChefOrderCardComponent {
   @Input() order!: OrderData;
 
   chefReadyStatus() {
-    this.orderService.markOrderReady(this.order.id, 'chef').subscribe(() => {
-      this.orderService.loadAllProducts();
+    this.orderService.markOrderReady(this.order.id, 'chef').subscribe({
+      next: () => {
+        this.orderService.loadAllProducts();
+      },
+      error: (err) => {
+        console.error('markOrderReady chef error', err);
+      },
     });
   }
 }

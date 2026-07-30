@@ -1,7 +1,7 @@
 import { Component, inject, Input } from '@angular/core';
 import { LanguageService } from '@core/shared-services/language.service';
 import { OrderData } from '@models/order-model';
-import { CartItem, ProductData } from '@models/product-model';
+import { CartItem } from '@models/product-model';
 
 @Component({
   selector: 'app-order-list',

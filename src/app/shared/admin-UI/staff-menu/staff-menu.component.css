@@ -14,8 +14,11 @@
 
   z-index: 14;
 }
+.account-menu-icon.under {
+  z-index: 0;
+}
 
-.role {
+.account-menu-icon .role {
   font-size: 0.9em;
   margin-right: 4px;
   text-shadow: 0 0 1px black, 0 0 1px black, 0 0 1px black, 0 0 1px black;
@@ -37,9 +40,6 @@
   color: var(--main-color);
 }
 .account-menu-content {
-  /* height: 400px;
-  width: 250px; */
-
   position: fixed;
   top: 0;
   right: 0;

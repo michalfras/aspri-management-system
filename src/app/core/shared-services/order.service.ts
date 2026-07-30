@@ -7,7 +7,6 @@ import {
   OrderStatus,
   OrderStatusHistory,
 } from '@models/order-model';
-import { CartItem } from '@models/product-model';
 import { environment } from 'environments/environment';
 import { BehaviorSubject, interval, of, Subscription, switchMap } from 'rxjs';
 
@@ -20,7 +19,6 @@ export class OrderService {
   private allOrdersSubject = new BehaviorSubject<OrderData[]>([]);
   allOrders$ = this.allOrdersSubject.asObservable();
   private sub?: Subscription;
-  private sub1?: Subscription;
 
   startPollingOrdersForStaff() {
     if (this.sub) {
@@ -82,6 +80,7 @@ export class OrderService {
         })
       );
   }
+
   addWaiterNoteToOrder(order: OrderData, note: string) {
     return this.http.patch<OrderData>(
       `${environment.apiUrl}/orders/${order.id}`,

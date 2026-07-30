@@ -54,14 +54,13 @@
   color: red;
   font-size: 30px;
   font-weight: bold;
-  opacity: 1;
 }
 .btn.selected {
   opacity: 1;
-  transform: scale(1.07);
+  transform: scale(1.1);
 }
 .btn.all {
-  background-color: rgba(0, 0, 0, 0.7);
+  background-color: rgba(0, 0, 0, 0.9);
 }
 .btn.new {
   background-color: var(--order-status-new);

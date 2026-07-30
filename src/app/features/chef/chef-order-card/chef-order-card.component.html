@@ -12,7 +12,9 @@
         {{ orderService.getStatusLabel(order.status) }}
       </span>
       } @else {<span class="status completed"> Gotowe </span>}
-      <p class="table-number">Stolik {{ order.tableNumber }}</p>
+      <p class="table-number">
+        {{ order.tableNumber=== 0? 'Obsługa': `Stolik ${order.tableNumber}` }}
+      </p>
     </div>
     <div class="time">
       <div class="create-time">

@@ -1,13 +1,11 @@
 import { HttpClient } from '@angular/common/http';
-import { inject, Injectable, signal } from '@angular/core';
+import { inject, Injectable } from '@angular/core';
 import { AuthUser, LoginRequest, User } from '@models/auth-models';
 import { environment } from 'environments/environment';
-import { BehaviorSubject, map, Subject } from 'rxjs';
+import { BehaviorSubject, map } from 'rxjs';
 import { AlertService } from '../guest-services/alert.service';
 import { UiService } from '../shared-services/ui.service';
 import { Router } from '@angular/router';
-import { query } from '@angular/animations';
-import { MenuService } from '@core/guest-services/menu.service';
 
 @Injectable({
   providedIn: 'root',
@@ -72,8 +70,14 @@ export class AuthService {
     this.userSubject.next(null);
     localStorage.removeItem('user');
     this.UiService.isAccountMenuOpen.set(false);
+    document.body.classList.remove('no-scroll');
     this.router.navigate(['/home']);
     this.alertService.showAlert('Wylogowano');
+  }
+
+  updateCurrentUser(user: User) {
+    this.userSubject.next(user);
+    localStorage.setItem('user', JSON.stringify(user));
   }
 
   checkOldPassword(id: number, password: string) {

@@ -90,7 +90,12 @@ export class MyAccountComponent {
         }
       ),
     },
-    { validators: [this.newPasswordValidator] }
+    {
+      validators: [
+        this.newPasswordValidator,
+        this.isNewPasswordDifferentValidator,
+      ],
+    }
   );
 
   ngOnInit() {
@@ -110,6 +115,7 @@ export class MyAccountComponent {
         this.accountForm.controls.login.addAsyncValidators(
           this.userService.isUsernameTaken(user.id)
         );
+
         this.accountForm.patchValue({ name: user.name, login: user.username });
       });
 
@@ -142,6 +148,15 @@ export class MyAccountComponent {
         'Nieprawidłowo powtórzone hasło',
         'X'
       );
+      this.accountForm.controls.repeatedPassword.reset();
+      return;
+    }
+    if (this.accountForm.hasError('newPasswordSameAsOld')) {
+      this.notificationService.openSnackBar(
+        'Nowe hasło nie może być takie samo jak obecne.',
+        'X'
+      );
+      this.accountForm.controls.newPassword.reset();
       this.accountForm.controls.repeatedPassword.reset();
       return;
     }
@@ -216,9 +231,9 @@ export class MyAccountComponent {
           return this.userService.updateUser(user);
         })
       )
-      .subscribe(() => {
+      .subscribe((user) => {
         this.notificationService.openSnackBar('Zapisano zmiany', 'X');
-
+        this.authService.updateCurrentUser(user);
         this.router.navigate(['/home']);
       });
   }
@@ -268,5 +283,14 @@ export class MyAccountComponent {
     const repeatedPassword = form.get('repeatedPassword')?.value;
     if (!newPassword || !repeatedPassword) return null;
     return newPassword === repeatedPassword ? null : { passwordMismatch: true };
+  }
+
+  private isNewPasswordDifferentValidator(
+    form: AbstractControl
+  ): ValidationErrors | null {
+    const newPassword = form.get('newPassword')?.value;
+    const oldPassword = form.get('oldPassword')?.value;
+    if (!newPassword || !oldPassword) return null;
+    return newPassword === oldPassword ? { newPasswordSameAsOld: true } : null;
   }
 }

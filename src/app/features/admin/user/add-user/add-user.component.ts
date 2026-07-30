@@ -15,7 +15,7 @@ import { MatSelectModule } from '@angular/material/select';
 import { Router } from '@angular/router';
 import { AdminNotificationService } from '@core/admin-services/admin-notification.service';
 import { UserService } from '@core/admin-services/user.service';
-import { AuthUser, UserRole } from '@models/auth-models';
+import { UserRole } from '@models/auth-models';
 import { ConfirmDialogComponent } from '@shared/admin-UI/confirm-dialog/confirm-dialog.component';
 import { filter, switchMap } from 'rxjs';
 

@@ -119,8 +119,12 @@
 }
 
 .notes.waiter {
+  display: none;
   color: green;
   padding-bottom: 1px;
+}
+.notes.visible {
+  display: block;
 }
 .notes textarea {
   font-family: "Inter", sans-serif;

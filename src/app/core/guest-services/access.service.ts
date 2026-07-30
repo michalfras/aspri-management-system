@@ -35,7 +35,6 @@ export class AccessService {
     const params = new URLSearchParams(window.location.search);
     const table = params.get('table');
     if (table !== null) {
-      console.log(table);
       this._table = Number(table);
     }
     this.installMode = params.get('install') === 'true';

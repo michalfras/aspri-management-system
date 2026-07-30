@@ -6,7 +6,7 @@ import { LanguageService } from '@core/shared-services/language.service';
 import { OrderService } from '@core/shared-services/order.service';
 import { UiService } from '@core/shared-services/ui.service';
 import { NewOrderData } from '@models/order-model';
-import { TranslateModule, TranslateService } from '@ngx-translate/core';
+import { TranslateModule } from '@ngx-translate/core';
 import {
   FormControl,
   ReactiveFormsModule,
@@ -30,7 +30,6 @@ export class ConfirmOrderPopupComponent {
   alertService = inject(AlertService);
   readonly languageService = inject(LanguageService);
 
-  staffUser = this.authService.currentUser;
   isConfirmed = false;
 
   note = new FormControl<string>('', {
@@ -40,16 +39,18 @@ export class ConfirmOrderPopupComponent {
 
   placeOrder() {
     const createdAt = new Date().toISOString();
+    const staffUser = this.authService.currentUser;
+    const isOwnerToken = localStorage.getItem('accessType') === 'owner';
 
     const order: NewOrderData = {
       status: 'new',
-      waiterReady: false,
-      chefReady: false,
+      waiterReady: !this.isOrderForRole('waiter'),
+      chefReady: !this.isOrderForRole('chef'),
       items: this.cartService.cartItems(),
-      tableNumber: this.accessService.table,
-      note: this.staffUser ? '' : this.note.value,
-      waiterNote: this.staffUser ? this.note.value : '',
-      createdBy: this.staffUser ? 'waiter' : 'guest',
+      tableNumber: staffUser ? 0 : this.accessService.table,
+      note: staffUser || isOwnerToken ? '' : this.note.value,
+      waiterNote: staffUser || isOwnerToken ? this.note.value : '',
+      createdBy: staffUser ? 'waiter' : 'guest',
       history: [{ status: 'new', changedAt: createdAt }],
       createdAt,
     };
@@ -57,6 +58,16 @@ export class ConfirmOrderPopupComponent {
       this.isConfirmed = true;
       this.UiService.closeCartModal();
       this.cartService.removeAllFromCart(false);
+    });
+  }
+
+  isOrderForRole(role: 'waiter' | 'chef') {
+    return this.cartService.cartItems().some((item) => {
+      const isForKitchen = item.product.category === 'food';
+      const isForBar =
+        item.product.category === 'drink' ||
+        item.product.category === 'alcohol';
+      return role === 'chef' ? isForKitchen : isForBar;
     });
   }
 

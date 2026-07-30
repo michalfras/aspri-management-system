@@ -3,7 +3,7 @@ import { UiService } from '../../../core/shared-services/ui.service';
 import { FormControl, ReactiveFormsModule } from '@angular/forms';
 import { MenuService } from '../../../core/guest-services/menu.service';
 import { debounceTime, distinctUntilChanged, Subscription } from 'rxjs';
-import { TranslateDirective, TranslateModule } from '@ngx-translate/core';
+import { TranslateModule } from '@ngx-translate/core';
 
 @Component({
   selector: 'app-search-bar',

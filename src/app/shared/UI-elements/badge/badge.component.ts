@@ -1,4 +1,4 @@
-import { Component, Input, SimpleChange, SimpleChanges } from '@angular/core';
+import { Component, Input, SimpleChanges } from '@angular/core';
 import { ProductData } from '../../../models/product-model';
 import { TranslateModule } from '@ngx-translate/core';
 

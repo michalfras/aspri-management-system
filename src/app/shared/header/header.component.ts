@@ -16,8 +16,6 @@ export class HeaderComponent {
   apiService = inject(MenuApiService);
 
   getProducts() {
-    this.apiService.getProducts().subscribe((products) => {
-      console.log(products);
-    });
+    this.apiService.getProducts().subscribe((products) => {});
   }
 }

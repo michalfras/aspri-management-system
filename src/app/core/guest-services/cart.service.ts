@@ -1,6 +1,5 @@
 import { computed, inject, Injectable, signal } from '@angular/core';
 import {
-  AdminTranslation,
   CartItem,
   ProductChoice,
   ProductData,

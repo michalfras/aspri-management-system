@@ -3,9 +3,11 @@
 @if(uiService.isAccountMenuOpen()){
 <div class="blur-wrapper" (click)="toggleMenu()"></div>
 }
-<div class="account-menu-icon">
+<div class="account-menu-icon" [class.under]="uiService.isCartModalOpen()">
   @if(!uiService.isAccountMenuOpen()){
-  <span class="role" [class.home]="!isHome">{{ user ? user.role : "" }}</span
+  <span class="role" [class.home]="!isHome">{{
+    user ? showRoleName(user.role) : ""
+  }}</span
   >}@else{
   <p class="user-name">
     {{ user ? user.name : "Zaloguj się" }}

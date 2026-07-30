@@ -1,4 +1,4 @@
 export const environment = {
   production: true,
-  apiUrl: 'http://kiedyś-dodam-backend.pl',
+  apiUrl: 'http://przykladowa-strona.pl',
 };
