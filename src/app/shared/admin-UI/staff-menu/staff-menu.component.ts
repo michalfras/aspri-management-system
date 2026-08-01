@@ -22,6 +22,7 @@ export class StaffMenuComponent {
   toggleMenu() {
     this.uiService.isAccountMenuOpen.set(!this.uiService.isAccountMenuOpen());
     if (this.uiService.isAccountMenuOpen()) {
+      window.scrollBy(0, -1);
       document.body.classList.add('no-scroll');
     }
     if (!this.uiService.isAccountMenuOpen()) {

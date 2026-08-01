@@ -1,10 +1,12 @@
 <div class="welcome" [class.close]="closeWelcomeScreen">
-  <img
-    src="images/general/aspri-logo-biale.webp"
-    [alt]="'GENERAL.IMG.ASPRI-LOGO' | translate"
-    class="aspri-logo"
-    (animationend)="nextStep()"
-  />
+  <div class="logo-wrapper">
+    <img
+      src="images/general/aspri-logo-biale.webp"
+      [alt]="'GENERAL.IMG.ASPRI-LOGO' | translate"
+      class="aspri-logo"
+      (animationend)="nextStep()"
+    />
+  </div>
   <div class="wheel" [class.visible]="isWheelVisible">
     <div class="track">
       <div class="item1" #slot1>

@@ -51,6 +51,7 @@ export class WelcomeScreenComponent {
 
   ngOnInit() {
     this.startWheel();
+    document.body.style.backgroundColor = 'black';
   }
 
   startWheel() {
@@ -119,5 +120,8 @@ export class WelcomeScreenComponent {
         });
       }, 800);
     }, 500);
+  }
+  ngOnDestroy() {
+    document.body.style.backgroundColor = '';
   }
 }

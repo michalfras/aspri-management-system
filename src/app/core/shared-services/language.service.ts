@@ -32,7 +32,7 @@ export class LanguageService {
     } else {
       this.translate.use('pl');
       document.documentElement.lang = 'pl';
-      this.lang.set('pl');
+      this.lang.set('');
     }
   }
   setLang(lang: string) {

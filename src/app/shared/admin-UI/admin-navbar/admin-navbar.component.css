@@ -24,3 +24,12 @@
   margin: 10px;
   box-shadow: 0 0 2px 1px white;
 }
+@media (min-width: 768px) {
+  .navbar-content {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+}
+@media (min-width: 1024px) {
+}

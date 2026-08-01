@@ -5,3 +5,10 @@
   padding-top: env(safe-area-inset-top);
   padding-bottom: env(safe-area-inset-bottom);
 }
+
+@media (min-width: 768px) {
+  .app {
+    border-right: 1px solid var(--separator-text);
+    border-left: 1px solid var(--separator-text);
+  }
+}

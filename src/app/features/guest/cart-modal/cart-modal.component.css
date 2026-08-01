@@ -324,6 +324,7 @@ li {
 .confirm-button svg:active {
   stroke: rgb(11, 130, 0);
 }
+
 @media (min-width: 768px) {
   .modal-window {
     width: 87dvw;
@@ -346,6 +347,15 @@ li {
     right: 0;
     margin: 0 auto;
     width: 650px;
+  }
+  .order-button-wrapper {
+    margin: 0;
+    padding-right: 15px;
+    flex: 1;
+    transform: translateY(-20px) translateX(-20px);
+  }
+  .delete-button {
+    transform: translateX(50px);
   }
 }
 

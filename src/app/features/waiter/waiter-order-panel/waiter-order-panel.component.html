@@ -1,26 +1,31 @@
-<div class="order-status-navbar">
-  @for(filter of statusFilters; track filter.value){
-  <div class="btn-container">
-    <button
-      class="btn"
-      [class.selected]="selectedFilter === filter.value"
-      [class]="filter.value"
-      (click)="setFilter(filter.value)"
-    >
-      {{ filter.label }}
-      <span class="order-count">{{ getOrdersCount(filter.value) }}</span>
-    </button>
-    @if(filter.value === 'new' && getOrdersCount("new")>0){<span class="warning"
-      ><i class="fa-solid fa-exclamation"></i></span
-    >}
+<div class="order-navbar-wrapper">
+  <div class="order-status-navbar">
+    @for(filter of statusFilters; track filter.value){
+    <div class="btn-container">
+      <button
+        class="btn"
+        [class.selected]="selectedFilter === filter.value"
+        [class]="filter.value"
+        (click)="setFilter(filter.value)"
+      >
+        {{ filter.label }}
+        <span class="order-count">{{ getOrdersCount(filter.value) }}</span>
+      </button>
+      @if(filter.value === 'new' && getOrdersCount("new")>0){<span
+        class="warning"
+        ><i class="fa-solid fa-exclamation"></i></span
+      >}
+    </div>
+    }
   </div>
-  }
 </div>
 
 @if (filteredOrders?.length){
 <div class="order-cards-content-wrapper">
   @for(order of filteredOrders; track order.id){
-  <app-waiter-order-card [order]="order"></app-waiter-order-card>
+  <div class="single-card-wrapper">
+    <app-waiter-order-card [order]="order"></app-waiter-order-card>
+  </div>
   }
 </div>
 } @else{

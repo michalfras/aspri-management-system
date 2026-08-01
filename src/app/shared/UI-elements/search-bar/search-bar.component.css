@@ -77,6 +77,10 @@
   .button {
     height: 50px;
   }
+  .search-bar-container {
+    height: 50px;
+    max-width: 50px;
+  }
 }
 @media (min-width: 1024px) {
   .button {

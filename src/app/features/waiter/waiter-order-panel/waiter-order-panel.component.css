@@ -1,11 +1,19 @@
-.order-status-navbar {
+.order-navbar-wrapper {
   position: fixed;
   top: 54px;
   left: 0;
   right: 0;
-  padding: 5px 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
   background-color: var(--main-color);
   border-bottom: 1px solid var(--separator-text);
+  z-index: 2;
+}
+.order-status-navbar {
+  position: relative;
+  padding: 5px 0;
 
   display: flex;
   overflow-x: auto;
@@ -14,7 +22,6 @@
   &::-webkit-scrollbar {
     display: none;
   }
-  z-index: 2;
 }
 .btn-container {
   scroll-snap-align: start;
@@ -88,4 +95,16 @@
 }
 .clean i {
   color: green;
+}
+@media (min-width: 768px) {
+  .order-status-navbar {
+    max-width: 750px;
+  }
+  .order-cards-content-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .single-card-wrapper {
+    flex-basis: 50%;
+  }
 }

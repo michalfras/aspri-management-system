@@ -97,6 +97,7 @@
 .select-style-wrapper {
   display: flex;
   justify-content: space-around;
+  padding-bottom: 30px;
 }
 .style-auto {
   opacity: 0;
@@ -144,6 +145,11 @@
 @media (min-width: 768px) {
   .aspri-logo {
     margin-top: 30px;
+    width: 70%;
+  }
+
+  .logo-wrapper {
+    text-align: center;
   }
   .style img {
     width: 20vw;
@@ -157,4 +163,13 @@
   }
 }
 @media (min-width: 1024px) {
+  .aspri-logo {
+    width: 70%;
+  }
+  .logo-wrapper {
+    text-align: center;
+  }
+  .dark {
+    margin-right: 30px;
+  }
 }

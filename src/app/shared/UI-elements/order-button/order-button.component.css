@@ -81,31 +81,34 @@
 
 @media (min-width: 768px) {
   .order-container {
-    margin: 0 auto;
-    max-width: 800px;
-    padding: 3vh 4vw;
+    margin: 10px auto;
+    max-width: 700px;
+    padding: 20px 50px;
   }
   .order-button {
     height: 50px;
   }
   .button-text {
-    margin-left: 5vw;
-    font-size: 1.5rem;
+    margin-left: 20px;
+    font-size: 18px;
+  }
+  .in-menu.order-container {
+    max-width: unset;
+    margin: 0;
+    padding: 0;
   }
 }
 
 @media (min-width: 1024px) {
-  .order-container {
-    margin: 0 auto;
-    max-width: 800px;
-    padding: 20px 50px;
-  }
   .order-button {
     min-height: 50px;
   }
+  .arrow-icon {
+    margin-right: 15px;
+  }
   .button-text {
     margin-left: 20px;
-    font-size: 1.5rem;
+    font-size: 18px;
   }
   .cart-qty {
     margin-right: 20px;

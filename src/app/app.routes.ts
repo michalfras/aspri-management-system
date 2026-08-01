@@ -2,20 +2,7 @@ import { Routes } from '@angular/router';
 import { MenuComponent } from './features/guest/menu/menu.component';
 import { HomeComponent } from './features/guest/home/home.component';
 import { firstVisitGuard } from './core/guards/first-visit.guard';
-import { WelcomeScreenComponent } from './features/guest/welcome-screen/welcome-screen.component';
-import { AccessComponent } from './features/guest/access/access.component';
 import { accessGuard } from './core/guards/access.guard';
-import { EditUserComponent } from '@features/admin/user/edit-user/edit-user.component';
-import { AddUserComponent } from '@features/admin/user/add-user/add-user.component';
-import { AdminComponent } from '@features/admin/admin.component';
-import { OrderHistoryComponent } from '@features/admin/order-history/order-history.component';
-import { EditProductComponent } from '@features/admin/product/edit-product/edit-product.component';
-import { AddProductComponent } from '@features/admin/product/add-product/add-product.component';
-import { MyAccountComponent } from '@features/admin/user/my-account/my-account.component';
-import { WaiterComponent } from '@features/waiter/waiter.component';
-import { WaiterOrderPanelComponent } from '@features/waiter/waiter-order-panel/waiter-order-panel.component';
-import { ChefComponent } from '@features/chef/chef.component';
-import { ChefOrderPanelComponent } from '@features/chef/chef-order-panel/chef-order-panel.component';
 
 export const routes: Routes = [
   {
@@ -36,29 +23,100 @@ export const routes: Routes = [
   {
     path: 'welcome',
     canActivate: [accessGuard],
-    component: WelcomeScreenComponent,
+    loadComponent: () =>
+      import('./features/guest/welcome-screen/welcome-screen.component').then(
+        (resp) => resp.WelcomeScreenComponent
+      ),
   },
-  { path: 'access', component: AccessComponent },
+  {
+    path: 'access',
+    loadComponent: () =>
+      import('./features/guest/access/access.component').then(
+        (resp) => resp.AccessComponent
+      ),
+  },
   {
     path: 'admin',
-    component: AdminComponent,
+    loadComponent: () =>
+      import('@features/admin/admin.component').then(
+        (resp) => resp.AdminComponent
+      ),
+
     children: [
-      { path: 'user/:id/edit', component: EditUserComponent },
-      { path: 'user/add', component: AddUserComponent },
-      { path: 'user/my-account/:id', component: MyAccountComponent },
-      { path: 'order_history', component: OrderHistoryComponent },
-      { path: 'product/edit/:id', component: EditProductComponent },
-      { path: 'product/add', component: AddProductComponent },
+      {
+        path: 'user/:id/edit',
+        loadComponent: () =>
+          import('@features/admin/user/edit-user/edit-user.component').then(
+            (resp) => resp.EditUserComponent
+          ),
+      },
+      {
+        path: 'user/add',
+        loadComponent: () =>
+          import('@features/admin/user/add-user/add-user.component').then(
+            (resp) => resp.AddUserComponent
+          ),
+      },
+      {
+        path: 'user/my-account/:id',
+        loadComponent: () =>
+          import('@features/admin/user/my-account/my-account.component').then(
+            (resp) => resp.MyAccountComponent
+          ),
+      },
+      {
+        path: 'order_history',
+        loadComponent: () =>
+          import('@features/admin/order-history/order-history.component').then(
+            (resp) => resp.OrderHistoryComponent
+          ),
+      },
+      {
+        path: 'product/edit/:id',
+        loadComponent: () =>
+          import(
+            '@features/admin/product/edit-product/edit-product.component'
+          ).then((resp) => resp.EditProductComponent),
+      },
+      {
+        path: 'product/add',
+        loadComponent: () =>
+          import(
+            '@features/admin/product/add-product/add-product.component'
+          ).then((resp) => resp.AddProductComponent),
+      },
     ],
   },
   {
     path: 'waiter',
-    component: WaiterComponent,
-    children: [{ path: 'order_panel', component: WaiterOrderPanelComponent }],
+    loadComponent: () =>
+      import('@features/waiter/waiter.component').then(
+        (resp) => resp.WaiterComponent
+      ),
+    children: [
+      {
+        path: 'order_panel',
+        loadComponent: () =>
+          import(
+            '@features/waiter/waiter-order-panel/waiter-order-panel.component'
+          ).then((resp) => resp.WaiterOrderPanelComponent),
+      },
+    ],
   },
   {
     path: 'chef',
-    component: ChefComponent,
-    children: [{ path: 'order_panel', component: ChefOrderPanelComponent }],
+    loadComponent: () =>
+      import('@features/chef/chef.component').then(
+        (resp) => resp.ChefComponent
+      ),
+    children: [
+      {
+        path: 'order_panel',
+        loadComponent: () =>
+          import(
+            '@features/chef/chef-order-panel/chef-order-panel.component'
+          ).then((resp) => resp.ChefOrderPanelComponent),
+      },
+    ],
   },
 ];

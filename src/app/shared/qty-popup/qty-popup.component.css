@@ -27,6 +27,7 @@
   align-items: center;
   background-color: var(--choice-qty-modal-bgc);
   width: 86dvw;
+  max-width: 400px;
   aspect-ratio: 3/2;
   border: 1px solid rgb(35, 35, 35);
   border-radius: 35px;

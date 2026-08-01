@@ -28,27 +28,33 @@ export class AccountMenuComponent {
     this.usersVisible = !this.usersVisible;
   }
   openEditUser(userId: number) {
+    document.body.classList.remove('no-scroll');
     this.UiService.isAccountMenuOpen.set(false);
     this.router.navigate(['/admin/user', userId, 'edit']);
   }
   goToMyAccountPanel() {
+    document.body.classList.remove('no-scroll');
     this.UiService.isAccountMenuOpen.set(false);
     this.router.navigate(['/admin/user', 'my-account', this.user.id]);
   }
 
   goToAddUserPanel() {
+    document.body.classList.remove('no-scroll');
     this.UiService.isAccountMenuOpen.set(false);
     this.router.navigate(['/admin/user', 'add']);
   }
   goToMenu() {
+    document.body.classList.remove('no-scroll');
     this.UiService.isAccountMenuOpen.set(false);
     this.router.navigate(['/menu']);
   }
   goToOrderPanel(user: UserRole) {
+    document.body.classList.remove('no-scroll');
     this.UiService.isAccountMenuOpen.set(false);
     this.router.navigate([user, 'order_panel']);
   }
   goToOrderHistory() {
+    document.body.classList.remove('no-scroll');
     this.UiService.isAccountMenuOpen.set(false);
     this.router.navigate(['admin', 'order_history']);
   }
