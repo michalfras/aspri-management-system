@@ -3,8 +3,9 @@
 A full-featured restaurant management system that combines a multilingual customer ordering application with role-based staff management, real-time order processing, and menu administration.
 
 <p align="center">
-  <img src="docs/waiter-panel.gif" alt="Waiter Order Management" width="320">
-  <img src="docs/admin-panel.gif" alt="Product Management" width="320">
+  <img src="docs/waiter-panel.gif" alt="Waiter Order Management" width="280">
+  &nbsp;&nbsp;&nbsp;
+  <img src="docs/admin-panel.gif" alt="Product Management" width="280">
 </p>
 
 ## About
@@ -62,7 +63,7 @@ Orders are stored on a JSON Server backend and automatically synchronized across
 ### Login
 
 <p align="center">
-  <img src="docs/login.jpeg" alt="Staff login screen" width="280">
+  <img src="docs/screenshots/login.jpeg" alt="Staff login screen" width="280">
 </p>
 
 Staff login screen.
@@ -70,7 +71,7 @@ Staff login screen.
 ### Administrator Dashboard
 
 <p align="center">
-  <img src="docs/admin-menu.jpeg" alt="Administrator dashboard" width="280">
+  <img src="docs/screenshots/admin-menu.jpeg" alt="Administrator dashboard" width="280">
 </p>
 
 Central panel for managing products and users.
@@ -78,7 +79,7 @@ Central panel for managing products and users.
 ### Product Management
 
 <p align="center">
-  <img src="docs/product-edit.jpeg" alt="Product management" width="280">
+  <img src="docs/screenshots/product-edit.jpeg" alt="Product management" width="280">
 </p>
 
 Edit multilingual products, translations, options and visibility.
@@ -86,7 +87,7 @@ Edit multilingual products, translations, options and visibility.
 ### Waiter Panel
 
 <p align="center">
-  <img src="docs/waiter-panel-tablet.jpeg" alt="Waiter panel" width="900">
+  <img src="docs/screenshots/waiter-panel-tablet.jpeg" alt="Waiter panel" width="800">
 </p>
 
 Monitor incoming orders, update statuses and communicate with the kitchen.
@@ -94,7 +95,7 @@ Monitor incoming orders, update statuses and communicate with the kitchen.
 ### Kitchen Panel
 
 <p align="center">
-  <img src="docs/chef-panel.jpeg" alt="Kitchen panel" width="280">
+  <img src="docs/screenshots/chef-panel.jpeg" alt="Kitchen panel" width="280">
 </p>
 
 Simplified interface focused on food preparation.
@@ -102,7 +103,7 @@ Simplified interface focused on food preparation.
 ### Order History
 
 <p align="center">
-  <img src="docs/order-history.jpeg" alt="Order history" width="280">
+  <img src="docs/screenshots/order-history.jpeg" alt="Order history" width="280">
 </p>
 
 Complete timeline of status changes for every order.
