@@ -234,12 +234,14 @@ export class MyAccountComponent {
       .subscribe((user) => {
         this.notificationService.openSnackBar('Zapisano zmiany', 'X');
         this.authService.updateCurrentUser(user);
+        window.scrollTo(0, 0);
         this.router.navigate(['/home']);
       });
   }
 
   cancel() {
     if (this.accountForm.pristine) {
+      window.scrollTo(0, 0);
       this.router.navigate(['/home']);
       return;
     }
@@ -259,6 +261,7 @@ export class MyAccountComponent {
       .afterClosed()
       .subscribe((confirmed) => {
         if (confirmed) {
+          window.scrollTo(0, 0);
           this.router.navigate(['/home']);
           this.notificationService.openSnackBar(
             'Nie zapisano żadnych zmian',

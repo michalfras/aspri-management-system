@@ -14,62 +14,17 @@
       "choices": [
         {
           "labelKey": "MENU.KOTLET_SCHABOWY.CHOICE_A",
-          "adminLabel": {
-            "pl": "Frytki",
-            "en": "French fries",
-            "ger": "Pommes frites",
-            "jpn": "フライドポテト",
-            "ukr": "Картопля фрі"
-          },
           "price": 42
         },
         {
           "labelKey": "MENU.KOTLET_SCHABOWY.CHOICE_B",
-          "adminLabel": {
-            "pl": "Ziemniaczki ze skórką",
-            "en": "Skin-on potatoes",
-            "ger": "Kartoffeln mit Schale",
-            "jpn": "皮付きポテト",
-            "ukr": "Картопля в шкірці"
-          },
           "price": 42
         },
         {
           "labelKey": "MENU.KOTLET_SCHABOWY.CHOICE_C",
-          "adminLabel": {
-            "pl": "Ziemniaki gotowane",
-            "en": "Boiled potatoes",
-            "ger": "Salzkartoffeln",
-            "jpn": "茹でじゃがいも",
-            "ukr": "Варена картопля"
-          },
           "price": 42
         }
-      ],
-      "isHidden": true,
-      "adminName": {
-        "pl": "Kotlet Schabowy",
-        "en": "Breaded Pork Cutlet",
-        "ger": "Schweineschnitzel",
-        "jpn": "豚ロースカツ",
-        "ukr": "Відбивна зі свинини"
-      },
-      "adminInfo": {
-        "pl": "Tradycyjny panierowany kotlet schabowy smażony na złoty kolor. Do wyboru frytki lub ziemniaczki ze skórką, podawany z bukietem surówek.",
-        "en": "Traditional breaded pork cutlet, fried until golden and crispy. Served with a choice of French fries or skin-on potatoes, accompanied by a selection of fresh salads.",
-        "ger": "Traditionelles paniertes Schweineschnitzel, goldbraun und knusprig gebraten. Serviert mit Pommes frites oder Kartoffeln mit Schale nach Wahl sowie einem Salatbouquet.",
-        "jpn": "伝統的な豚ロースカツを香ばしく黄金色に揚げました。フライドポテトまたは皮付きポテトからお選びいただけます。サラダの盛り合わせ付き。",
-        "ukr": "Відбивна зі свинини"
-      },
-      "adminShortInfo": {
-        "pl": "( 1,3 )",
-        "en": "( 1,3 )",
-        "ger": "( 1,3 )",
-        "jpn": "( 1,3 )",
-        "ukr": "( 1,3 )"
-      },
-      "badge": "",
-      "showInfoInMenu": false
+      ]
     },
     {
       "id": 2,
@@ -86,50 +41,18 @@
       "choices": [
         {
           "labelKey": "MENU.KOTLET_DRWALA.CHOICE_A",
-          "adminLabel": {
-            "pl": "Frytki",
-            "en": "French fries",
-            "ger": "Pommes frites",
-            "jpn": "フライドポテト",
-            "ukr": "Картопля фрі"
-          },
           "price": 44
         },
         {
           "labelKey": "MENU.KOTLET_DRWALA.CHOICE_B",
-          "adminLabel": {
-            "pl": "Ziemniaczki ze skórką",
-            "en": "Skin-on potatoes",
-            "ger": "Kartoffeln mit Schale",
-            "jpn": "皮付きポテト",
-            "ukr": "Картопля в шкірці"
-          },
+          "price": 44
+        },
+        {
+          "labelKey": "MENU.KOTLET_DRWALA.CHOICE_C",
           "price": 44
         }
       ],
-      "adminName": {
-        "pl": "Kotlet Drwalaaaaaa",
-        "en": "Lumberjack Cutlet",
-        "ger": "Holzfäller-Schnitzel",
-        "jpn": "木こり風ポークカツ",
-        "ukr": "Відбивна «Дроворуб»"
-      },
-      "adminInfo": {
-        "pl": "Klasyczny kotlet schabowy zapiekany z grillowanym boczkiem, papryką, cebulą i serem. Do wyboru frytki lub ziemniaczki ze skórką, podawany z bukietem surówek.",
-        "en": "Classic breaded pork cutlet baked with grilled bacon, bell pepper, onion and cheese. Served with a choice of French fries or skin-on potatoes, accompanied by a selection of fresh salads.",
-        "ger": "Klassisches Schweineschnitzel, überbacken mit gegrilltem Speck, Paprika, Zwiebeln und Käse. Serviert mit Pommes frites oder Kartoffeln mit Schale nach Wahl sowie einem Salatbouquet",
-        "jpn": "定番のポークカツに、グリルしたベーコン、パプリカ、玉ねぎ、チーズをのせて焼き上げました。フライドポテトまたは皮付きポテトからお選びいただけます。サラダの盛り合わせ付き。",
-        "ukr": "Класична свиняча відбивна, запечена з обсмаженим беконом, солодким перцем, цибулею та сиром. Подається на вибір із картоплею фрі або картоплею в шкірці та асорті зі свіжих салатів."
-      },
-      "adminShortInfo": {
-        "pl": "( 1,3 )",
-        "en": "( 1,3 )",
-        "ger": "( 1,3 )",
-        "jpn": "( 1,3 )",
-        "ukr": "( 1,3 )"
-      },
-      "showInfoInMenu": false,
-      "isHidden": false
+      "isHidden": true
     },
     {
       "id": 3,
@@ -198,17 +121,61 @@
       "choices": [
         {
           "labelKey": "MENU.SCHAB_NA_TRZY.CHOICE_A",
+          "adminLabel": {
+            "pl": "Frytki",
+            "en": "French fries",
+            "ger": "Pommes frites",
+            "jpn": "フライドポテト",
+            "ukr": "Картопля фрі"
+          },
           "price": 50
         },
         {
           "labelKey": "MENU.SCHAB_NA_TRZY.CHOICE_B",
+          "adminLabel": {
+            "pl": "Ziemniaczki ze skórką",
+            "en": "Skin-on potatoes",
+            "ger": "Kartoffeln mit Schale",
+            "jpn": "皮付きポテト",
+            "ukr": "Картопля в шкірці"
+          },
           "price": 50
         },
         {
           "labelKey": "MENU.SCHAB_NA_TRZY.CHOICE_C",
+          "adminLabel": {
+            "pl": "Ziemniaki gotowane",
+            "en": "Boiled potatoes",
+            "ger": "Salzkartoffeln",
+            "jpn": "茹でじゃがいも",
+            "ukr": "Варена картопля"
+          },
           "price": 50
         }
-      ]
+      ],
+      "adminName": {
+        "pl": "Schab na Trzy Sposoby",
+        "en": " Three-Way Pork Loin",
+        "ger": "  Schweinelachs auf drei Arten",
+        "jpn": "三種のポークロイン",
+        "ukr": "Свиняча корейка трьома способами"
+      },
+      "adminInfo": {
+        "pl": "Trzy małe kotlety schabowe: klasyczny, z kapustą zasmażaną oraz z boczkiem i serem. Do wyboru frytki lub ziemniaczki ze skórką, podawane z bukietem surówek.",
+        "en": "Three small pork loin cutlets: classic, topped with braised cabbage, and topped with bacon and cheese. Served with a choice of French fries or skin-on potatoes, accompanied by a selection of fresh salads.",
+        "ger": "Drei kleine Schweinelachsschnitzel: klassisch, mit geschmortem Weißkohl sowie mit Speck und Käse überbacken. Dazu wahlweise Pommes frites oder Kartoffeln mit Schale, serviert mit einem Salatbouquet.",
+        "jpn": "ポークロインを使用した3種類の小さなカツレツ（定番、炒め煮キャベツ添え、ベーコンとチーズのせ）。フライドポテトまたは皮付きポテトからお選びいただけます。新鮮なサラダの盛り合わせ付き。",
+        "ukr": "Три невеликі відбивні зі свинячої корейки: класична, з тушкованою капустою та з беконом і сиром. Подається на вибір із картоплею фрі або картоплею в шкірці та асорті зі свіжих салатів."
+      },
+      "adminShortInfo": {
+        "pl": "( 1,3 )",
+        "en": "( 1,3 )",
+        "ger": "( 1,3 )",
+        "jpn": "( 1,3 )",
+        "ukr": "( 1,3 )"
+      },
+      "showInfoInMenu": false,
+      "isHidden": false
     },
     {
       "id": 6,
@@ -346,8 +313,7 @@
       "subcategory": "dishes",
       "isPopular": false,
       "badge": "kids",
-      "forcePopup": false,
-      "isHidden": false
+      "forcePopup": false
     },
     {
       "id": 13,
@@ -616,17 +582,54 @@
       "subcategory": "cold-drinks",
       "isPopular": true,
       "forcePopup": false,
-      "showInfoInMenu": false,
+      "showInfoInMenu": true,
       "choices": [
         {
           "labelKey": "MENU.COLA.CHOICE_A",
+          "adminLabel": {
+            "pl": "Coca-Cola 250ml",
+            "en": "Coca-Cola 250ml",
+            "ger": "Coca-Cola 250ml",
+            "jpn": "コカ・コーラ 250ml",
+            "ukr": "Кока-Кола 250ml"
+          },
           "price": 9
         },
         {
           "labelKey": "MENU.COLA.CHOICE_B",
+          "adminLabel": {
+            "pl": "Coca-Cola 1L",
+            "en": "Coca-Cola 1L",
+            "ger": "Coca-Cola 1L",
+            "jpn": "コカ・コーラ 1L",
+            "ukr": "Кока-Кола 1L"
+          },
           "price": 16
         }
-      ]
+      ],
+      "adminName": {
+        "pl": "Coca-Cola",
+        "en": "Coca-Cola",
+        "ger": "Coca-Cola",
+        "jpn": "コカ・コーラ",
+        "ukr": "Кока-Кола"
+      },
+      "adminInfo": {
+        "pl": "",
+        "en": "",
+        "ger": "",
+        "jpn": "",
+        "ukr": ""
+      },
+      "adminShortInfo": {
+        "pl": "250ml /1L",
+        "en": "250ml /1L",
+        "ger": "250ml /1L",
+        "jpn": "250ml /1L",
+        "ukr": "250ml /1L"
+      },
+      "badge": "",
+      "isHidden": false
     },
     {
       "id": 34,
@@ -1779,1071 +1782,43 @@
       "isPopular": true,
       "forcePopup": true,
       "showInfoInMenu": false
-    },
-    {
-      "nameKey": "ADMIN_DATA",
-      "price": 0,
-      "adminName": {
-        "pl": "tak",
-        "en": "",
-        "ger": "",
-        "jpn": "",
-        "ukr": ""
-      },
-      "adminInfo": {
-        "pl": "",
-        "en": "",
-        "ger": "",
-        "jpn": "",
-        "ukr": ""
-      },
-      "adminShortInfo": {
-        "pl": "",
-        "en": "",
-        "ger": "",
-        "jpn": "",
-        "ukr": ""
-      },
-      "category": "food",
-      "subcategory": "main-dishes",
-      "badge": "",
-      "isPopular": false,
-      "forcePopup": false,
-      "showInfoInMenu": false,
-      "isHidden": false,
-      "id": 111
-    },
-    {
-      "nameKey": "ADMIN_DATA",
-      "price": 799207730,
-      "adminName": {
-        "pl": "Pierogi ",
-        "en": "",
-        "ger": "",
-        "jpn": "",
-        "ukr": ""
-      },
-      "adminInfo": {
-        "pl": "pierogi ",
-        "en": "",
-        "ger": "",
-        "jpn": "",
-        "ukr": ""
-      },
-      "adminShortInfo": {
-        "pl": "tak",
-        "en": "",
-        "ger": "",
-        "jpn": "",
-        "ukr": ""
-      },
-      "category": "food",
-      "subcategory": "main-dishes",
-      "badge": "beer",
-      "isPopular": true,
-      "forcePopup": true,
-      "showInfoInMenu": false,
-      "isHidden": false,
-      "choices": [
-        {
-          "labelKey": "",
-          "adminLabel": {
-            "pl": "tak",
-            "en": "",
-            "ger": "",
-            "jpn": "",
-            "ukr": ""
-          },
-          "price": 66660
-        },
-        {
-          "labelKey": "",
-          "adminLabel": {
-            "pl": "tak",
-            "en": "",
-            "ger": "",
-            "jpn": "",
-            "ukr": ""
-          },
-          "price": 6890000
-        }
-      ],
-      "id": 112
-    },
-    {
-      "nameKey": "ADMIN_DATA",
-      "price": 1,
-      "adminName": {
-        "pl": "sss",
-        "en": "sss",
-        "ger": "sss",
-        "jpn": "sss",
-        "ukr": "sss"
-      },
-      "adminInfo": {
-        "pl": "",
-        "en": "",
-        "ger": "",
-        "jpn": "",
-        "ukr": ""
-      },
-      "adminShortInfo": {
-        "pl": "",
-        "en": "",
-        "ger": "",
-        "jpn": "",
-        "ukr": ""
-      },
-      "category": "drink",
-      "subcategory": "drinks",
-      "badge": "",
-      "isPopular": false,
-      "forcePopup": false,
-      "showInfoInMenu": false,
-      "isHidden": false,
-      "id": 113
     }
   ],
   "users": [
     {
       "id": 1,
       "username": "admin",
-      "password": "admin1",
-      "name": "Paulina",
+      "password": "admin",
+      "name": "Michał",
       "role": "admin",
       "isProtected": true,
       "mustChangePassword": false
     },
     {
-      "name": "ktg",
-      "username": "zosia",
+      "name": "Jan",
+      "username": "waiter",
       "role": "waiter",
-      "password": "zosia",
+      "password": "waiter123",
       "isProtected": false,
       "mustChangePassword": false,
       "id": 2
     },
     {
-      "name": "Basia",
-      "username": "basia",
+      "name": "Anna",
+      "username": "chef",
       "role": "chef",
-      "password": "basia",
+      "password": "chef123",
       "isProtected": false,
       "mustChangePassword": false,
       "id": 3
-    },
-    {
-      "name": "Paulina",
-      "username": "Paulina",
-      "role": "waiter",
-      "password": "wumBSb",
-      "isProtected": false,
-      "mustChangePassword": true,
-      "id": 4
     }
   ],
   "orders": [
     {
       "status": "completed",
-      "waiterReady": false,
-      "chefReady": false,
-      "items": [
-        {
-          "product": {
-            "id": 1,
-            "nameKey": "MENU.KOTLET_SCHABOWY.NAME",
-            "shortInfoKey": "MENU.KOTLET_SCHABOWY.SHORT",
-            "infoKey": "MENU.KOTLET_SCHABOWY.INFO",
-            "price": 42,
-            "image": "images/food/kotlet-schabowy.webp",
-            "category": "food",
-            "subcategory": "main-dishes",
-            "isPopular": false,
-            "forcePopup": false,
-            "choices": [
-              {
-                "labelKey": "MENU.KOTLET_SCHABOWY.CHOICE_A",
-                "price": 42
-              },
-              {
-                "labelKey": "MENU.KOTLET_SCHABOWY.CHOICE_B",
-                "price": 42
-              },
-              {
-                "labelKey": "MENU.KOTLET_SCHABOWY.CHOICE_C",
-                "price": 42
-              }
-            ]
-          },
-          "quantity": 1,
-          "selectedChoice": {
-            "labelKey": "MENU.KOTLET_SCHABOWY.CHOICE_A",
-            "price": 42
-          }
-        },
-        {
-          "product": {
-            "id": 4,
-            "nameKey": "MENU.CORDON_BLEU.NAME",
-            "shortInfoKey": "MENU.CORDON_BLEU.SHORT",
-            "infoKey": "MENU.CORDON_BLEU.INFO",
-            "price": 46,
-            "image": "images/food/cordon-bleu.webp",
-            "category": "food",
-            "subcategory": "main-dishes",
-            "isPopular": false,
-            "forcePopup": false,
-            "choices": [
-              {
-                "labelKey": "MENU.ROLADKA_SCHABOWA.CHOICE_A",
-                "price": 46
-              },
-              {
-                "labelKey": "MENU.ROLADKA_SCHABOWA.CHOICE_B",
-                "price": 46
-              },
-              {
-                "labelKey": "MENU.ROLADKA_SCHABOWA.CHOICE_C",
-                "price": 46
-              }
-            ]
-          },
-          "quantity": 1,
-          "selectedChoice": {
-            "labelKey": "MENU.ROLADKA_SCHABOWA.CHOICE_B",
-            "price": 46
-          }
-        },
-        {
-          "product": {
-            "id": 12,
-            "nameKey": "MENU.NUGGETSY.NAME",
-            "shortInfoKey": "MENU.NUGGETSY.SHORT",
-            "infoKey": "MENU.NUGGETSY.INFO",
-            "price": 18,
-            "image": "images/food/nuggetsy-z-kurczat.webp",
-            "category": "food",
-            "subcategory": "dishes",
-            "isPopular": false,
-            "badge": "kids",
-            "forcePopup": false
-          },
-          "quantity": 1
-        },
-        {
-          "product": {
-            "id": 19,
-            "nameKey": "MENU.ZUREK.NAME",
-            "shortInfoKey": "MENU.ZUREK.SHORT",
-            "infoKey": "MENU.ZUREK.INFO",
-            "price": 20,
-            "image": "images/food/zurek.webp",
-            "category": "food",
-            "subcategory": "soups",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": false
-          },
-          "quantity": 1
-        },
-        {
-          "product": {
-            "id": 29,
-            "nameKey": "MENU.PIECZYWO.NAME",
-            "price": 2,
-            "category": "food",
-            "subcategory": "sides",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": false
-          },
-          "quantity": 1
-        },
-        {
-          "product": {
-            "id": 30,
-            "nameKey": "MENU.SOSY.NAME",
-            "infoKey": "MENU.SOSY.INFO",
-            "price": 2,
-            "category": "food",
-            "subcategory": "sides",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": true,
-            "choices": [
-              {
-                "labelKey": "MENU.SOSY.CHOICE_A",
-                "price": 2
-              },
-              {
-                "labelKey": "MENU.SOSY.CHOICE_B",
-                "price": 2
-              },
-              {
-                "labelKey": "MENU.SOSY.CHOICE_C",
-                "price": 2
-              },
-              {
-                "labelKey": "MENU.SOSY.CHOICE_D",
-                "price": 2
-              },
-              {
-                "labelKey": "MENU.SOSY.CHOICE_E",
-                "price": 2
-              }
-            ]
-          },
-          "quantity": 1,
-          "selectedChoice": {
-            "labelKey": "MENU.SOSY.CHOICE_D",
-            "price": 2
-          }
-        },
-        {
-          "product": {
-            "id": 30,
-            "nameKey": "MENU.SOSY.NAME",
-            "infoKey": "MENU.SOSY.INFO",
-            "price": 2,
-            "category": "food",
-            "subcategory": "sides",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": true,
-            "choices": [
-              {
-                "labelKey": "MENU.SOSY.CHOICE_A",
-                "price": 2
-              },
-              {
-                "labelKey": "MENU.SOSY.CHOICE_B",
-                "price": 2
-              },
-              {
-                "labelKey": "MENU.SOSY.CHOICE_C",
-                "price": 2
-              },
-              {
-                "labelKey": "MENU.SOSY.CHOICE_D",
-                "price": 2
-              },
-              {
-                "labelKey": "MENU.SOSY.CHOICE_E",
-                "price": 2
-              }
-            ]
-          },
-          "quantity": 1,
-          "selectedChoice": {
-            "labelKey": "MENU.SOSY.CHOICE_B",
-            "price": 2
-          }
-        },
-        {
-          "product": {
-            "id": 31,
-            "nameKey": "MENU.MALINY_NA_GORACO.NAME",
-            "infoKey": "MENU.MALINY_NA_GORACO.INFO",
-            "price": 26,
-            "image": "images/food/maliny-na-goraco.webp",
-            "category": "food",
-            "subcategory": "desserts",
-            "isPopular": true,
-            "forcePopup": false,
-            "showInfoInMenu": false
-          },
-          "quantity": 1
-        },
-        {
-          "product": {
-            "id": 33,
-            "nameKey": "MENU.COLA.NAME",
-            "shortInfoKey": "MENU.COLA.SHORT",
-            "price": 9,
-            "image": "images/drink/coca-cola.webp",
-            "category": "drink",
-            "subcategory": "cold-drinks",
-            "isPopular": true,
-            "forcePopup": false,
-            "showInfoInMenu": false,
-            "choices": [
-              {
-                "labelKey": "MENU.COLA.CHOICE_A",
-                "price": 9
-              },
-              {
-                "labelKey": "MENU.COLA.CHOICE_B",
-                "price": 16
-              }
-            ]
-          },
-          "quantity": 2,
-          "selectedChoice": {
-            "labelKey": "MENU.COLA.CHOICE_A",
-            "price": 9
-          }
-        },
-        {
-          "product": {
-            "id": 35,
-            "nameKey": "MENU.SPRITE.NAME",
-            "shortInfoKey": "MENU.SPRITE.SHORT",
-            "price": 9,
-            "image": "images/drink/sprite.webp",
-            "category": "drink",
-            "subcategory": "cold-drinks",
-            "isPopular": true,
-            "forcePopup": false,
-            "showInfoInMenu": false
-          },
-          "quantity": 1
-        },
-        {
-          "product": {
-            "id": 85,
-            "nameKey": "MENU.KSIAZECE_PSZENICZNE_LANE.NAME",
-            "shortInfoKey": "MENU.KSIAZECE_PSZENICZNE_LANE.SHORT",
-            "price": 11,
-            "category": "alcohol",
-            "subcategory": "draft-beer",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": false,
-            "choices": [
-              {
-                "labelKey": "MENU.KSIAZECE_PSZENICZNE_LANE.CHOICE_A",
-                "price": 11
-              },
-              {
-                "labelKey": "MENU.KSIAZECE_PSZENICZNE_LANE.CHOICE_B",
-                "price": 15
-              }
-            ]
-          },
-          "quantity": 1,
-          "selectedChoice": {
-            "labelKey": "MENU.KSIAZECE_PSZENICZNE_LANE.CHOICE_A",
-            "price": 11
-          }
-        }
-      ],
-      "tableNumber": 9,
-      "note": "Proszę najpierw zupę i napoje",
-      "waiterNote": "Znajomi szefa",
-      "createdBy": "guest",
-      "history": [
-        {
-          "status": "new",
-          "changedAt": "2026-07-30T20:23:03.431Z"
-        },
-        {
-          "status": "preparing",
-          "changedAt": "2026-07-31T18:08:50.343Z"
-        },
-        {
-          "status": "completed",
-          "changedAt": "2026-07-31T18:10:07.626Z"
-        }
-      ],
-      "createdAt": "2026-07-30T20:23:03.431Z",
-      "id": 1
-    },
-    {
-      "status": "cancelled",
       "waiterReady": true,
       "chefReady": true,
       "items": [
-        {
-          "product": {
-            "id": 34,
-            "nameKey": "MENU.FANTA.NAME",
-            "shortInfoKey": "MENU.FANTA.SHORT",
-            "price": 9,
-            "image": "images/drink/fanta.webp",
-            "category": "drink",
-            "subcategory": "cold-drinks",
-            "isPopular": true,
-            "forcePopup": false,
-            "showInfoInMenu": false
-          },
-          "quantity": 1
-        },
-        {
-          "product": {
-            "id": 10,
-            "nameKey": "MENU.PLACEK_WEGIERSKI.NAME",
-            "shortInfoKey": "MENU.PLACEK_WEGIERSKI.SHORT",
-            "infoKey": "MENU.PLACEK_WEGIERSKI.INFO",
-            "price": 40,
-            "image": "images/food/placek-po-wegiersku.webp",
-            "category": "food",
-            "subcategory": "dishes",
-            "isPopular": true,
-            "badge": "hot",
-            "forcePopup": false
-          },
-          "quantity": 1
-        }
-      ],
-      "tableNumber": 13,
-      "note": "Pozdrawiam",
-      "waiterNote": "ttttgggvvvggggvvvvvgh",
-      "createdBy": "guest",
-      "history": [
-        {
-          "status": "new",
-          "changedAt": "2026-07-31T18:00:15.184Z"
-        },
-        {
-          "status": "preparing",
-          "changedAt": "2026-07-31T18:08:02.527Z"
-        },
-        {
-          "status": "ready",
-          "changedAt": "2026-08-01T17:03:15.065Z"
-        },
-        {
-          "status": "cancelled",
-          "changedAt": "2026-08-01T17:03:44.632Z"
-        }
-      ],
-      "createdAt": "2026-07-31T18:00:15.184Z",
-      "id": 2
-    },
-    {
-      "status": "cancelled",
-      "waiterReady": false,
-      "chefReady": false,
-      "items": [
-        {
-          "product": {
-            "id": 33,
-            "nameKey": "MENU.COLA.NAME",
-            "shortInfoKey": "MENU.COLA.SHORT",
-            "price": 9,
-            "image": "images/drink/coca-cola.webp",
-            "category": "drink",
-            "subcategory": "cold-drinks",
-            "isPopular": true,
-            "forcePopup": false,
-            "showInfoInMenu": false,
-            "choices": [
-              {
-                "labelKey": "MENU.COLA.CHOICE_A",
-                "price": 9
-              },
-              {
-                "labelKey": "MENU.COLA.CHOICE_B",
-                "price": 16
-              }
-            ]
-          },
-          "quantity": 1,
-          "selectedChoice": {
-            "labelKey": "MENU.COLA.CHOICE_A",
-            "price": 9
-          }
-        },
-        {
-          "product": {
-            "id": 34,
-            "nameKey": "MENU.FANTA.NAME",
-            "shortInfoKey": "MENU.FANTA.SHORT",
-            "price": 9,
-            "image": "images/drink/fanta.webp",
-            "category": "drink",
-            "subcategory": "cold-drinks",
-            "isPopular": true,
-            "forcePopup": false,
-            "showInfoInMenu": false
-          },
-          "quantity": 1
-        },
-        {
-          "product": {
-            "id": 35,
-            "nameKey": "MENU.SPRITE.NAME",
-            "shortInfoKey": "MENU.SPRITE.SHORT",
-            "price": 9,
-            "image": "images/drink/sprite.webp",
-            "category": "drink",
-            "subcategory": "cold-drinks",
-            "isPopular": true,
-            "forcePopup": false,
-            "showInfoInMenu": false
-          },
-          "quantity": 1
-        },
-        {
-          "product": {
-            "id": 23,
-            "nameKey": "MENU.FRYTKI_Z_BATATOW.NAME",
-            "infoKey": "MENU.FRYTKI_Z_BATATOW.INFO",
-            "price": 14,
-            "image": "images/food/frytki-z-batatow.webp",
-            "category": "food",
-            "subcategory": "sides",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": false
-          },
-          "quantity": 1
-        }
-      ],
-      "tableNumber": 0,
-      "note": "",
-      "waiterNote": "",
-      "createdBy": "waiter",
-      "history": [
-        {
-          "status": "new",
-          "changedAt": "2026-07-31T18:00:56.698Z"
-        },
-        {
-          "status": "cancelled",
-          "changedAt": "2026-07-31T18:07:38.466Z"
-        }
-      ],
-      "createdAt": "2026-07-31T18:00:56.698Z",
-      "id": 3
-    },
-    {
-      "status": "completed",
-      "waiterReady": true,
-      "chefReady": false,
-      "items": [
-        {
-          "product": {
-            "id": 13,
-            "nameKey": "MENU.PLACKI_ZIEMNIACZANE.NAME",
-            "shortInfoKey": "MENU.PLACKI_ZIEMNIACZANE.SHORT",
-            "infoKey": "MENU.PLACKI_ZIEMNIACZANE.INFO",
-            "price": 18,
-            "image": "images/food/placki-ziemniaczane.webp",
-            "category": "food",
-            "subcategory": "dishes",
-            "isPopular": false,
-            "forcePopup": false
-          },
-          "quantity": 1
-        },
-        {
-          "product": {
-            "id": 23,
-            "nameKey": "MENU.FRYTKI_Z_BATATOW.NAME",
-            "infoKey": "MENU.FRYTKI_Z_BATATOW.INFO",
-            "price": 14,
-            "image": "images/food/frytki-z-batatow.webp",
-            "category": "food",
-            "subcategory": "sides",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": false
-          },
-          "quantity": 1
-        },
-        {
-          "product": {
-            "id": 51,
-            "nameKey": "MENU.MIRABELKA.NAME",
-            "infoKey": "MENU.MIRABELKA.INFO",
-            "price": 30,
-            "category": "alcohol",
-            "subcategory": "cocktails",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": true
-          },
-          "quantity": 1
-        }
-      ],
-      "tableNumber": 13,
-      "note": "Pozdrowienia od beatki",
-      "waiterNote": "",
-      "createdBy": "guest",
-      "history": [
-        {
-          "status": "new",
-          "changedAt": "2026-07-31T18:12:10.051Z"
-        },
-        {
-          "status": "preparing",
-          "changedAt": "2026-07-31T18:12:58.950Z"
-        },
-        {
-          "status": "completed",
-          "changedAt": "2026-07-31T18:13:48.051Z"
-        }
-      ],
-      "createdAt": "2026-07-31T18:12:10.051Z",
-      "id": 4
-    },
-    {
-      "status": "completed",
-      "waiterReady": true,
-      "chefReady": true,
-      "items": [
-        {
-          "product": {
-            "id": 33,
-            "nameKey": "MENU.COLA.NAME",
-            "shortInfoKey": "MENU.COLA.SHORT",
-            "price": 9,
-            "image": "images/drink/coca-cola.webp",
-            "category": "drink",
-            "subcategory": "cold-drinks",
-            "isPopular": true,
-            "forcePopup": false,
-            "showInfoInMenu": false,
-            "choices": [
-              {
-                "labelKey": "MENU.COLA.CHOICE_A",
-                "price": 9
-              },
-              {
-                "labelKey": "MENU.COLA.CHOICE_B",
-                "price": 16
-              }
-            ]
-          },
-          "quantity": 1,
-          "selectedChoice": {
-            "labelKey": "MENU.COLA.CHOICE_A",
-            "price": 9
-          }
-        },
-        {
-          "product": {
-            "id": 33,
-            "nameKey": "MENU.COLA.NAME",
-            "shortInfoKey": "MENU.COLA.SHORT",
-            "price": 9,
-            "image": "images/drink/coca-cola.webp",
-            "category": "drink",
-            "subcategory": "cold-drinks",
-            "isPopular": true,
-            "forcePopup": false,
-            "showInfoInMenu": false,
-            "choices": [
-              {
-                "labelKey": "MENU.COLA.CHOICE_A",
-                "price": 9
-              },
-              {
-                "labelKey": "MENU.COLA.CHOICE_B",
-                "price": 16
-              }
-            ]
-          },
-          "quantity": 1,
-          "selectedChoice": {
-            "labelKey": "MENU.COLA.CHOICE_B",
-            "price": 16
-          }
-        },
-        {
-          "product": {
-            "id": 36,
-            "nameKey": "MENU.TONIC.NAME",
-            "shortInfoKey": "MENU.TONIC.SHORT",
-            "price": 9,
-            "image": "images/drink/tonic.webp",
-            "category": "drink",
-            "subcategory": "cold-drinks",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": false
-          },
-          "quantity": 1
-        }
-      ],
-      "tableNumber": 0,
-      "note": "",
-      "waiterNote": "",
-      "createdBy": "waiter",
-      "history": [
-        {
-          "status": "new",
-          "changedAt": "2026-07-31T18:14:50.497Z"
-        },
-        {
-          "status": "preparing",
-          "changedAt": "2026-07-31T18:15:01.757Z"
-        },
-        {
-          "status": "ready",
-          "changedAt": "2026-07-31T18:15:11.651Z"
-        },
-        {
-          "status": "completed",
-          "changedAt": "2026-07-31T18:15:17.870Z"
-        }
-      ],
-      "createdAt": "2026-07-31T18:14:50.497Z",
-      "id": 5
-    },
-    {
-      "status": "completed",
-      "waiterReady": true,
-      "chefReady": true,
-      "items": [
-        {
-          "product": {
-            "id": 36,
-            "nameKey": "MENU.TONIC.NAME",
-            "shortInfoKey": "MENU.TONIC.SHORT",
-            "price": 9,
-            "image": "images/drink/tonic.webp",
-            "category": "drink",
-            "subcategory": "cold-drinks",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": false
-          },
-          "quantity": 1
-        },
-        {
-          "product": {
-            "id": 37,
-            "nameKey": "MENU.RED_BULL.NAME",
-            "shortInfoKey": "MENU.RED_BULL.SHORT",
-            "price": 14,
-            "image": "images/drink/red-bull.webp",
-            "category": "drink",
-            "subcategory": "cold-drinks",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": false
-          },
-          "quantity": 1
-        },
-        {
-          "product": {
-            "id": 26,
-            "nameKey": "MENU.KAPUSTA_ZASMAZANA.NAME",
-            "infoKey": "MENU.KAPUSTA_ZASMAZANA.INFO",
-            "price": 12,
-            "category": "food",
-            "subcategory": "sides",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": false
-          },
-          "quantity": 1
-        },
-        {
-          "product": {
-            "id": 27,
-            "nameKey": "MENU.BUKIET_SUROWEK.NAME",
-            "infoKey": "MENU.BUKIET_SUROWEK.INFO",
-            "price": 12,
-            "category": "food",
-            "subcategory": "sides",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": false
-          },
-          "quantity": 1
-        }
-      ],
-      "tableNumber": 0,
-      "note": "",
-      "waiterNote": "",
-      "createdBy": "waiter",
-      "history": [
-        {
-          "status": "new",
-          "changedAt": "2026-07-31T18:16:11.664Z"
-        },
-        {
-          "status": "preparing",
-          "changedAt": "2026-07-31T18:16:20.497Z"
-        },
-        {
-          "status": "ready",
-          "changedAt": "2026-07-31T18:16:35.459Z"
-        },
-        {
-          "status": "completed",
-          "changedAt": "2026-07-31T18:16:49.895Z"
-        }
-      ],
-      "createdAt": "2026-07-31T18:16:11.664Z",
-      "id": 6
-    },
-    {
-      "status": "completed",
-      "waiterReady": true,
-      "chefReady": false,
-      "items": [
-        {
-          "product": {
-            "nameKey": "ADMIN_DATA",
-            "price": 799207730,
-            "adminName": {
-              "pl": "Pierogi ",
-              "en": "",
-              "ger": "",
-              "jpn": "",
-              "ukr": ""
-            },
-            "adminInfo": {
-              "pl": "pierogi ",
-              "en": "",
-              "ger": "",
-              "jpn": "",
-              "ukr": ""
-            },
-            "adminShortInfo": {
-              "pl": "tak",
-              "en": "",
-              "ger": "",
-              "jpn": "",
-              "ukr": ""
-            },
-            "category": "food",
-            "subcategory": "main-dishes",
-            "badge": "beer",
-            "isPopular": true,
-            "forcePopup": true,
-            "showInfoInMenu": false,
-            "isHidden": false,
-            "choices": [
-              {
-                "labelKey": "",
-                "adminLabel": {
-                  "pl": "tak",
-                  "en": "",
-                  "ger": "",
-                  "jpn": "",
-                  "ukr": ""
-                },
-                "price": 66660
-              },
-              {
-                "labelKey": "",
-                "adminLabel": {
-                  "pl": "tak",
-                  "en": "",
-                  "ger": "",
-                  "jpn": "",
-                  "ukr": ""
-                },
-                "price": 6890000
-              }
-            ],
-            "id": 112
-          },
-          "quantity": 2,
-          "selectedChoice": {
-            "labelKey": "",
-            "adminLabel": {
-              "pl": "tak",
-              "en": "",
-              "ger": "",
-              "jpn": "",
-              "ukr": ""
-            },
-            "price": 6890000
-          }
-        }
-      ],
-      "tableNumber": 0,
-      "note": "",
-      "waiterNote": " zamawiam",
-      "createdBy": "waiter",
-      "history": [
-        {
-          "status": "new",
-          "changedAt": "2026-08-01T16:45:23.238Z"
-        },
-        {
-          "status": "preparing",
-          "changedAt": "2026-08-01T17:02:16.727Z"
-        },
-        {
-          "status": "completed",
-          "changedAt": "2026-08-01T17:03:13.277Z"
-        }
-      ],
-      "createdAt": "2026-08-01T16:45:23.238Z",
-      "id": 7
-    },
-    {
-      "status": "cancelled",
-      "waiterReady": false,
-      "chefReady": true,
-      "items": [
-        {
-          "product": {
-            "nameKey": "ADMIN_DATA",
-            "price": 1,
-            "adminName": {
-              "pl": "sss",
-              "en": "",
-              "ger": "",
-              "jpn": "",
-              "ukr": ""
-            },
-            "adminInfo": {
-              "pl": "",
-              "en": "",
-              "ger": "",
-              "jpn": "",
-              "ukr": ""
-            },
-            "adminShortInfo": {
-              "pl": "",
-              "en": "",
-              "ger": "",
-              "jpn": "",
-              "ukr": ""
-            },
-            "category": "drink",
-            "subcategory": "drinks",
-            "badge": "",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": false,
-            "isHidden": false,
-            "id": 113
-          },
-          "quantity": 3
-        },
-        {
-          "product": {
-            "id": 2,
-            "nameKey": "MENU.KOTLET_DRWALA.NAME",
-            "shortInfoKey": "MENU.KOTLET_DRWALA.SHORT",
-            "infoKey": "MENU.KOTLET_DRWALA.INFO",
-            "price": 44,
-            "image": "images/food/kotlet-drwala.webp",
-            "category": "food",
-            "subcategory": "main-dishes",
-            "isPopular": true,
-            "badge": "favourite",
-            "forcePopup": false,
-            "choices": [
-              {
-                "labelKey": "MENU.KOTLET_DRWALA.CHOICE_A",
-                "price": 44
-              },
-              {
-                "labelKey": "MENU.KOTLET_DRWALA.CHOICE_B",
-                "price": 44
-              },
-              {
-                "labelKey": "MENU.KOTLET_DRWALA.CHOICE_C",
-                "price": 44
-              }
-            ]
-          },
-          "quantity": 1,
-          "selectedChoice": {
-            "labelKey": "MENU.KOTLET_DRWALA.CHOICE_B",
-            "price": 44
-          }
-        },
         {
           "product": {
             "id": 3,
@@ -2873,672 +1848,25 @@
           },
           "quantity": 1,
           "selectedChoice": {
-            "labelKey": "MENU.ROLADKA_SCHABOWA.CHOICE_B",
+            "labelKey": "MENU.ROLADKA_SCHABOWA.CHOICE_A",
             "price": 44
           }
-        }
-      ],
-      "tableNumber": 0,
-      "note": "",
-      "waiterNote": "",
-      "createdBy": "waiter",
-      "history": [
-        {
-          "status": "new",
-          "changedAt": "2026-08-01T17:12:09.765Z"
         },
-        {
-          "status": "preparing",
-          "changedAt": "2026-08-01T17:31:38.289Z"
-        },
-        {
-          "status": "cancelled",
-          "changedAt": "2026-08-01T17:58:10.554Z"
-        }
-      ],
-      "createdAt": "2026-08-01T17:12:09.765Z",
-      "id": 8
-    },
-    {
-      "status": "ready",
-      "waiterReady": true,
-      "chefReady": true,
-      "items": [
         {
           "product": {
-            "id": 2,
-            "nameKey": "MENU.KOTLET_DRWALA.NAME",
-            "shortInfoKey": "MENU.KOTLET_DRWALA.SHORT",
-            "infoKey": "MENU.KOTLET_DRWALA.INFO",
-            "price": 44,
-            "image": "images/food/kotlet-drwala.webp",
+            "id": 12,
+            "nameKey": "MENU.NUGGETSY.NAME",
+            "shortInfoKey": "MENU.NUGGETSY.SHORT",
+            "infoKey": "MENU.NUGGETSY.INFO",
+            "price": 18,
+            "image": "images/food/nuggetsy-z-kurczat.webp",
             "category": "food",
-            "subcategory": "main-dishes",
-            "isPopular": true,
-            "badge": "favourite",
-            "forcePopup": false,
-            "choices": [
-              {
-                "labelKey": "MENU.KOTLET_DRWALA.CHOICE_A",
-                "price": 44
-              },
-              {
-                "labelKey": "MENU.KOTLET_DRWALA.CHOICE_B",
-                "price": 44
-              },
-              {
-                "labelKey": "MENU.KOTLET_DRWALA.CHOICE_C",
-                "price": 44
-              }
-            ]
-          },
-          "quantity": 1,
-          "selectedChoice": {
-            "labelKey": "MENU.KOTLET_DRWALA.CHOICE_A",
-            "price": 44
-          }
-        }
-      ],
-      "tableNumber": 0,
-      "note": "",
-      "waiterNote": "hxuaiowjdjb j u usieje. fifi je ej je. ej je. ej koska c. klejeń c. jęków c kosi n hejke d kisi the ci usnę i ie e. judjene f cjuej",
-      "createdBy": "waiter",
-      "history": [
-        {
-          "status": "new",
-          "changedAt": "2026-08-01T17:12:31.014Z"
-        },
-        {
-          "status": "preparing",
-          "changedAt": "2026-08-01T17:31:37.539Z"
-        },
-        {
-          "status": "ready",
-          "changedAt": "2026-08-01T17:48:32.938Z"
-        }
-      ],
-      "createdAt": "2026-08-01T17:12:31.014Z",
-      "id": 9
-    },
-    {
-      "status": "ready",
-      "waiterReady": true,
-      "chefReady": true,
-      "items": [
-        {
-          "product": {
-            "id": 16,
-            "nameKey": "MENU.ASPRI_SALAD.NAME",
-            "shortInfoKey": "MENU.ASPRI_SALAD.SHORT",
-            "infoKey": "MENU.ASPRI_SALAD.INFO",
-            "price": 36,
-            "image": "images/food/salatka-aspri.webp",
-            "category": "food",
-            "subcategory": "salads",
-            "isPopular": true,
-            "forcePopup": true
-          },
-          "quantity": 2
-        }
-      ],
-      "tableNumber": 0,
-      "note": "",
-      "waiterNote": "",
-      "createdBy": "waiter",
-      "history": [
-        {
-          "status": "new",
-          "changedAt": "2026-08-01T17:19:32.900Z"
-        },
-        {
-          "status": "preparing",
-          "changedAt": "2026-08-01T17:31:36.405Z"
-        },
-        {
-          "status": "ready",
-          "changedAt": "2026-08-01T17:48:28.305Z"
-        }
-      ],
-      "createdAt": "2026-08-01T17:19:32.900Z",
-      "id": 10
-    },
-    {
-      "status": "cancelled",
-      "waiterReady": false,
-      "chefReady": true,
-      "items": [
-        {
-          "product": {
-            "id": 48,
-            "nameKey": "MENU.HERBATA_OWOCOWA.NAME",
-            "price": 16,
-            "image": "images/drink/herbata-jablko.webp",
-            "category": "drink",
-            "subcategory": "hot-drinks",
-            "isPopular": true,
-            "forcePopup": false,
-            "showInfoInMenu": false,
-            "choices": [
-              {
-                "labelKey": "MENU.HERBATA_OWOCOWA.CHOICE_A",
-                "price": 16
-              },
-              {
-                "labelKey": "MENU.HERBATA_OWOCOWA.CHOICE_B",
-                "price": 16
-              },
-              {
-                "labelKey": "MENU.HERBATA_OWOCOWA.CHOICE_C",
-                "price": 16
-              }
-            ]
-          },
-          "quantity": 1,
-          "selectedChoice": {
-            "labelKey": "MENU.HERBATA_OWOCOWA.CHOICE_A",
-            "price": 16
-          }
-        },
-        {
-          "product": {
-            "id": 49,
-            "nameKey": "MENU.APEROL_SPRITZ.NAME",
-            "infoKey": "MENU.APEROL_SPRITZ.INFO",
-            "price": 32,
-            "image": "images/alcohol/aperol-spritz.webp",
-            "category": "alcohol",
-            "subcategory": "cocktails",
+            "subcategory": "dishes",
             "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": true
-          },
-          "quantity": 3
-        }
-      ],
-      "tableNumber": 0,
-      "note": "",
-      "waiterNote": "gb ujhvv. nnk",
-      "createdBy": "waiter",
-      "history": [
-        {
-          "status": "new",
-          "changedAt": "2026-08-01T17:19:46.372Z"
-        },
-        {
-          "status": "cancelled",
-          "changedAt": "2026-08-01T17:31:35.138Z"
-        }
-      ],
-      "createdAt": "2026-08-01T17:19:46.372Z",
-      "id": 11
-    },
-    {
-      "status": "cancelled",
-      "waiterReady": false,
-      "chefReady": true,
-      "items": [
-        {
-          "product": {
-            "id": 50,
-            "nameKey": "MENU.HUGO.NAME",
-            "infoKey": "MENU.HUGO.INFO",
-            "price": 30,
-            "image": "images/alcohol/hugo.webp",
-            "category": "alcohol",
-            "subcategory": "cocktails",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": true
-          },
-          "quantity": 3
-        },
-        {
-          "product": {
-            "id": 29,
-            "nameKey": "MENU.PIECZYWO.NAME",
-            "price": 2,
-            "category": "food",
-            "subcategory": "sides",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": false
+            "badge": "kids",
+            "forcePopup": false
           },
           "quantity": 1
-        },
-        {
-          "product": {
-            "id": 22,
-            "nameKey": "MENU.KSIEZYCE.NAME",
-            "price": 12,
-            "image": "images/food/ziemniaczki-ze-skorka.webp",
-            "category": "food",
-            "subcategory": "sides",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": false
-          },
-          "quantity": 2
-        }
-      ],
-      "tableNumber": 0,
-      "note": "",
-      "waiterNote": "",
-      "createdBy": "waiter",
-      "history": [
-        {
-          "status": "new",
-          "changedAt": "2026-08-01T17:19:55.643Z"
-        },
-        {
-          "status": "preparing",
-          "changedAt": "2026-08-01T17:31:31.981Z"
-        },
-        {
-          "status": "cancelled",
-          "changedAt": "2026-08-01T17:58:01.754Z"
-        }
-      ],
-      "createdAt": "2026-08-01T17:19:55.643Z",
-      "id": 12
-    },
-    {
-      "status": "completed",
-      "waiterReady": false,
-      "chefReady": true,
-      "items": [
-        {
-          "product": {
-            "id": 40,
-            "nameKey": "MENU.LEMONIADA.NAME",
-            "shortInfoKey": "MENU.LEMONIADA.SHORT",
-            "infoKey": "MENU.LEMONIADA.INFO",
-            "price": 14,
-            "image": "images/drink/lemoniada.webp",
-            "category": "drink",
-            "subcategory": "drinks",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": false,
-            "choices": [
-              {
-                "labelKey": "MENU.LEMONIADA.CHOICE_A",
-                "price": 14
-              },
-              {
-                "labelKey": "MENU.LEMONIADA.CHOICE_B",
-                "price": 26
-              }
-            ]
-          },
-          "quantity": 1,
-          "selectedChoice": {
-            "labelKey": "MENU.LEMONIADA.CHOICE_A",
-            "price": 14
-          }
-        },
-        {
-          "product": {
-            "id": 62,
-            "nameKey": "MENU.MANGO_TANGO.NAME",
-            "infoKey": "MENU.MANGO_TANGO.INFO",
-            "price": 32,
-            "category": "alcohol",
-            "subcategory": "shots",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": true
-          },
-          "quantity": 2
-        },
-        {
-          "product": {
-            "id": 61,
-            "nameKey": "MENU.BLUE_FLAME.NAME",
-            "infoKey": "MENU.BLUE_FLAME.INFO",
-            "price": 32,
-            "category": "alcohol",
-            "subcategory": "shots",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": true
-          },
-          "quantity": 1
-        },
-        {
-          "product": {
-            "id": 64,
-            "nameKey": "MENU.FINLANDIA.NAME",
-            "shortInfoKey": "MENU.FINLANDIA.SHORT",
-            "price": 11,
-            "image": "images/alcohol/finlandia.webp",
-            "category": "alcohol",
-            "subcategory": "vodka",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": false,
-            "choices": [
-              {
-                "labelKey": "MENU.FINLANDIA.CHOICE_A",
-                "price": 11
-              },
-              {
-                "labelKey": "MENU.FINLANDIA.CHOICE_B",
-                "price": 90
-              }
-            ]
-          },
-          "quantity": 1,
-          "selectedChoice": {
-            "labelKey": "MENU.FINLANDIA.CHOICE_A",
-            "price": 11
-          }
-        }
-      ],
-      "tableNumber": 0,
-      "note": "",
-      "waiterNote": "gdy iisheb s. jxjsiisi k jk jsknsndbd d d. dbdbdhhxkzkxjxnnshxhxjjenebsbbsnsnsnnsjxu u ufunduje udjenj is. jasne. d. idi en jesień d ci je d zijwnsurijend. ",
-      "createdBy": "waiter",
-      "history": [
-        {
-          "status": "new",
-          "changedAt": "2026-08-01T17:20:21.043Z"
-        },
-        {
-          "status": "preparing",
-          "changedAt": "2026-08-01T17:31:31.265Z"
-        },
-        {
-          "status": "completed",
-          "changedAt": "2026-08-01T17:58:33.829Z"
-        }
-      ],
-      "createdAt": "2026-08-01T17:20:21.043Z",
-      "id": 13
-    },
-    {
-      "status": "cancelled",
-      "waiterReady": false,
-      "chefReady": true,
-      "items": [
-        {
-          "product": {
-            "id": 60,
-            "nameKey": "MENU.KAMIKAZE.NAME",
-            "infoKey": "MENU.KAMIKAZE.INFO",
-            "price": 32,
-            "category": "alcohol",
-            "subcategory": "shots",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": true
-          },
-          "quantity": 1
-        },
-        {
-          "product": {
-            "id": 61,
-            "nameKey": "MENU.BLUE_FLAME.NAME",
-            "infoKey": "MENU.BLUE_FLAME.INFO",
-            "price": 32,
-            "category": "alcohol",
-            "subcategory": "shots",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": true
-          },
-          "quantity": 1
-        },
-        {
-          "product": {
-            "id": 62,
-            "nameKey": "MENU.MANGO_TANGO.NAME",
-            "infoKey": "MENU.MANGO_TANGO.INFO",
-            "price": 32,
-            "category": "alcohol",
-            "subcategory": "shots",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": true
-          },
-          "quantity": 1
-        },
-        {
-          "product": {
-            "id": 63,
-            "nameKey": "MENU.WSCIEKLY_PIES.NAME",
-            "infoKey": "MENU.WSCIEKLY_PIES.INFO",
-            "price": 10,
-            "category": "alcohol",
-            "subcategory": "shots",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": true
-          },
-          "quantity": 1
-        },
-        {
-          "product": {
-            "id": 59,
-            "nameKey": "MENU.MOJITO_0%.NAME",
-            "price": 25,
-            "image": "images/alcohol/mohito.webp",
-            "category": "alcohol",
-            "subcategory": "mocktails",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": false
-          },
-          "quantity": 1
-        }
-      ],
-      "tableNumber": 0,
-      "note": "",
-      "waiterNote": "tak",
-      "createdBy": "waiter",
-      "history": [
-        {
-          "status": "new",
-          "changedAt": "2026-08-01T17:21:27.119Z"
-        },
-        {
-          "status": "preparing",
-          "changedAt": "2026-08-01T17:31:30.513Z"
-        },
-        {
-          "status": "cancelled",
-          "changedAt": "2026-08-01T17:59:42.816Z"
-        }
-      ],
-      "createdAt": "2026-08-01T17:21:27.119Z",
-      "id": 14
-    },
-    {
-      "status": "ready",
-      "waiterReady": true,
-      "chefReady": true,
-      "items": [
-        {
-          "product": {
-            "id": 46,
-            "nameKey": "MENU.KAWA_MROZONA.NAME",
-            "price": 16,
-            "image": "images/drink/kawa-mrozona.webp",
-            "category": "drink",
-            "subcategory": "hot-drinks",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": false
-          },
-          "quantity": 1
-        },
-        {
-          "product": {
-            "nameKey": "ADMIN_DATA",
-            "price": 799207730,
-            "adminName": {
-              "pl": "Pierogi ",
-              "en": "",
-              "ger": "",
-              "jpn": "",
-              "ukr": ""
-            },
-            "adminInfo": {
-              "pl": "pierogi ",
-              "en": "",
-              "ger": "",
-              "jpn": "",
-              "ukr": ""
-            },
-            "adminShortInfo": {
-              "pl": "tak",
-              "en": "",
-              "ger": "",
-              "jpn": "",
-              "ukr": ""
-            },
-            "category": "food",
-            "subcategory": "main-dishes",
-            "badge": "beer",
-            "isPopular": true,
-            "forcePopup": true,
-            "showInfoInMenu": false,
-            "isHidden": false,
-            "choices": [
-              {
-                "labelKey": "",
-                "adminLabel": {
-                  "pl": "tak",
-                  "en": "",
-                  "ger": "",
-                  "jpn": "",
-                  "ukr": ""
-                },
-                "price": 66660
-              },
-              {
-                "labelKey": "",
-                "adminLabel": {
-                  "pl": "tak",
-                  "en": "",
-                  "ger": "",
-                  "jpn": "",
-                  "ukr": ""
-                },
-                "price": 6890000
-              }
-            ],
-            "id": 112
-          },
-          "quantity": 1,
-          "selectedChoice": {
-            "labelKey": "",
-            "adminLabel": {
-              "pl": "tak",
-              "en": "",
-              "ger": "",
-              "jpn": "",
-              "ukr": ""
-            },
-            "price": 66660
-          }
-        }
-      ],
-      "tableNumber": 0,
-      "note": "",
-      "waiterNote": "r",
-      "createdBy": "waiter",
-      "history": [
-        {
-          "status": "new",
-          "changedAt": "2026-08-01T17:29:55.646Z"
-        },
-        {
-          "status": "preparing",
-          "changedAt": "2026-08-01T17:31:29.872Z"
-        },
-        {
-          "status": "ready",
-          "changedAt": "2026-08-01T17:56:15.364Z"
-        }
-      ],
-      "createdAt": "2026-08-01T17:29:55.646Z",
-      "id": 15
-    },
-    {
-      "status": "ready",
-      "waiterReady": true,
-      "chefReady": true,
-      "items": [
-        {
-          "product": {
-            "nameKey": "ADMIN_DATA",
-            "price": 799207730,
-            "adminName": {
-              "pl": "Pierogi ",
-              "en": "",
-              "ger": "",
-              "jpn": "",
-              "ukr": ""
-            },
-            "adminInfo": {
-              "pl": "pierogi ",
-              "en": "",
-              "ger": "",
-              "jpn": "",
-              "ukr": ""
-            },
-            "adminShortInfo": {
-              "pl": "tak",
-              "en": "",
-              "ger": "",
-              "jpn": "",
-              "ukr": ""
-            },
-            "category": "food",
-            "subcategory": "main-dishes",
-            "badge": "beer",
-            "isPopular": true,
-            "forcePopup": true,
-            "showInfoInMenu": false,
-            "isHidden": false,
-            "choices": [
-              {
-                "labelKey": "",
-                "adminLabel": {
-                  "pl": "tak",
-                  "en": "",
-                  "ger": "",
-                  "jpn": "",
-                  "ukr": ""
-                },
-                "price": 66660
-              },
-              {
-                "labelKey": "",
-                "adminLabel": {
-                  "pl": "tak",
-                  "en": "",
-                  "ger": "",
-                  "jpn": "",
-                  "ukr": ""
-                },
-                "price": 6890000
-              }
-            ],
-            "id": 112
-          },
-          "quantity": 2,
-          "selectedChoice": {
-            "labelKey": "",
-            "adminLabel": {
-              "pl": "tak",
-              "en": "",
-              "ger": "",
-              "jpn": "",
-              "ukr": ""
-            },
-            "price": 66660
-          }
         },
         {
           "product": {
@@ -3553,94 +1881,7 @@
             "forcePopup": false,
             "showInfoInMenu": false
           },
-          "quantity": 1
-        },
-        {
-          "product": {
-            "id": 34,
-            "nameKey": "MENU.FANTA.NAME",
-            "shortInfoKey": "MENU.FANTA.SHORT",
-            "price": 9,
-            "image": "images/drink/fanta.webp",
-            "category": "drink",
-            "subcategory": "cold-drinks",
-            "isPopular": true,
-            "forcePopup": false,
-            "showInfoInMenu": false
-          },
-          "quantity": 1
-        }
-      ],
-      "tableNumber": 0,
-      "note": "",
-      "waiterNote": "",
-      "createdBy": "waiter",
-      "history": [
-        {
-          "status": "new",
-          "changedAt": "2026-08-01T17:30:07.983Z"
-        },
-        {
-          "status": "preparing",
-          "changedAt": "2026-08-01T17:31:29.352Z"
-        },
-        {
-          "status": "ready",
-          "changedAt": "2026-08-01T17:55:59.896Z"
-        }
-      ],
-      "createdAt": "2026-08-01T17:30:07.983Z",
-      "id": 16
-    },
-    {
-      "status": "ready",
-      "waiterReady": true,
-      "chefReady": true,
-      "items": [
-        {
-          "product": {
-            "id": 36,
-            "nameKey": "MENU.TONIC.NAME",
-            "shortInfoKey": "MENU.TONIC.SHORT",
-            "price": 9,
-            "image": "images/drink/tonic.webp",
-            "category": "drink",
-            "subcategory": "cold-drinks",
-            "isPopular": false,
-            "forcePopup": false,
-            "showInfoInMenu": false
-          },
           "quantity": 2
-        },
-        {
-          "product": {
-            "id": 35,
-            "nameKey": "MENU.SPRITE.NAME",
-            "shortInfoKey": "MENU.SPRITE.SHORT",
-            "price": 9,
-            "image": "images/drink/sprite.webp",
-            "category": "drink",
-            "subcategory": "cold-drinks",
-            "isPopular": true,
-            "forcePopup": false,
-            "showInfoInMenu": false
-          },
-          "quantity": 1
-        },
-        {
-          "product": {
-            "id": 34,
-            "nameKey": "MENU.FANTA.NAME",
-            "shortInfoKey": "MENU.FANTA.SHORT",
-            "price": 9,
-            "image": "images/drink/fanta.webp",
-            "category": "drink",
-            "subcategory": "cold-drinks",
-            "isPopular": true,
-            "forcePopup": false,
-            "showInfoInMenu": false
-          },
-          "quantity": 1
         },
         {
           "product": {
@@ -3670,132 +1911,384 @@
             "labelKey": "MENU.COLA.CHOICE_A",
             "price": 9
           }
+        },
+        {
+          "product": {
+            "id": 38,
+            "nameKey": "MENU.WODA.NAME",
+            "shortInfoKey": "MENU.WODA.SHORT",
+            "price": 7,
+            "category": "drink",
+            "subcategory": "drinks",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": false,
+            "choices": [
+              {
+                "labelKey": "MENU.WODA.CHOICE_A",
+                "price": 7
+              },
+              {
+                "labelKey": "MENU.WODA.CHOICE_B",
+                "price": 12
+              }
+            ]
+          },
+          "quantity": 1,
+          "selectedChoice": {
+            "labelKey": "MENU.WODA.CHOICE_A",
+            "price": 7
+          }
         }
       ],
-      "tableNumber": 0,
-      "note": "",
-      "waiterNote": "uchfjc chciej gogot",
-      "createdBy": "waiter",
+      "tableNumber": 1,
+      "note": "Wszystkie dania razem",
+      "waiterNote": "",
+      "createdBy": "guest",
       "history": [
         {
           "status": "new",
-          "changedAt": "2026-08-01T17:30:20.283Z"
+          "changedAt": "2026-08-02T15:41:01.938Z"
         },
         {
           "status": "preparing",
-          "changedAt": "2026-08-01T17:31:28.649Z"
+          "changedAt": "2026-08-03T17:24:59.311Z"
         },
         {
           "status": "ready",
-          "changedAt": "2026-08-01T17:41:03.775Z"
+          "changedAt": "2026-08-03T17:25:29.157Z"
+        },
+        {
+          "status": "completed",
+          "changedAt": "2026-08-03T17:25:35.934Z"
         }
       ],
-      "createdAt": "2026-08-01T17:30:20.283Z",
-      "id": 17
+      "createdAt": "2026-08-02T15:41:01.938Z",
+      "id": 1
     },
     {
       "status": "new",
+      "waiterReady": false,
+      "chefReady": false,
+      "items": [
+        {
+          "product": {
+            "id": 19,
+            "nameKey": "MENU.ZUREK.NAME",
+            "shortInfoKey": "MENU.ZUREK.SHORT",
+            "infoKey": "MENU.ZUREK.INFO",
+            "price": 20,
+            "image": "images/food/zurek.webp",
+            "category": "food",
+            "subcategory": "soups",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": false
+          },
+          "quantity": 1
+        },
+        {
+          "product": {
+            "id": 20,
+            "nameKey": "MENU.POMIDOROWA.NAME",
+            "shortInfoKey": "MENU.POMIDOROWA.SHORT",
+            "infoKey": "MENU.POMIDOROWA.INFO",
+            "price": 18,
+            "category": "food",
+            "subcategory": "soups",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": false
+          },
+          "quantity": 1
+        },
+        {
+          "product": {
+            "id": 42,
+            "nameKey": "MENU.ESPRESSO.NAME",
+            "price": 10,
+            "image": "images/drink/espresso.webp",
+            "category": "drink",
+            "subcategory": "hot-drinks",
+            "isPopular": true,
+            "forcePopup": false,
+            "showInfoInMenu": false,
+            "choices": [
+              {
+                "labelKey": "MENU.ESPRESSO.CHOICE_A",
+                "price": 10
+              },
+              {
+                "labelKey": "MENU.ESPRESSO.CHOICE_B",
+                "price": 13
+              }
+            ]
+          },
+          "quantity": 2,
+          "selectedChoice": {
+            "labelKey": "MENU.ESPRESSO.CHOICE_A",
+            "price": 10
+          }
+        }
+      ],
+      "tableNumber": 3,
+      "note": "Proszę bardzo gorące",
+      "waiterNote": "Klient się spieszy ",
+      "createdBy": "guest",
+      "history": [
+        {
+          "status": "new",
+          "changedAt": "2026-08-02T15:42:11.446Z"
+        }
+      ],
+      "createdAt": "2026-08-02T15:42:11.446Z",
+      "id": 2
+    },
+    {
+      "status": "new",
+      "waiterReady": false,
+      "chefReady": false,
+      "items": [
+        {
+          "product": {
+            "id": 110,
+            "nameKey": "MENU.TALERZ_ROZMAITOSCI.NAME",
+            "infoKey": "MENU.TALERZ_ROZMAITOSCI.INFO",
+            "price": 80,
+            "image": "images/food/talerz-rozmaitosci.webp",
+            "category": "food",
+            "subcategory": "dishes",
+            "badge": "beer",
+            "isPopular": true,
+            "forcePopup": true,
+            "showInfoInMenu": false
+          },
+          "quantity": 1
+        },
+        {
+          "product": {
+            "id": 58,
+            "nameKey": "MENU.APEROL_0%.NAME",
+            "price": 25,
+            "image": "images/alcohol/aperol-spritz.webp",
+            "category": "alcohol",
+            "subcategory": "mocktails",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": false
+          },
+          "quantity": 1
+        },
+        {
+          "product": {
+            "id": 59,
+            "nameKey": "MENU.MOJITO_0%.NAME",
+            "price": 25,
+            "image": "images/alcohol/mohito.webp",
+            "category": "alcohol",
+            "subcategory": "mocktails",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": false
+          },
+          "quantity": 1
+        }
+      ],
+      "tableNumber": 4,
+      "note": "",
+      "waiterNote": "",
+      "createdBy": "guest",
+      "history": [
+        {
+          "status": "new",
+          "changedAt": "2026-08-02T15:42:49.286Z"
+        }
+      ],
+      "createdAt": "2026-08-02T15:42:49.286Z",
+      "id": 3
+    },
+    {
+      "status": "new",
+      "waiterReady": false,
+      "chefReady": true,
+      "items": [
+        {
+          "product": {
+            "id": 39,
+            "nameKey": "MENU.WODA_GAZOWANA.NAME",
+            "shortInfoKey": "MENU.WODA.SHORT",
+            "price": 7,
+            "category": "drink",
+            "subcategory": "drinks",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": false
+          },
+          "quantity": 1
+        },
+        {
+          "product": {
+            "id": 38,
+            "nameKey": "MENU.WODA.NAME",
+            "shortInfoKey": "MENU.WODA.SHORT",
+            "price": 7,
+            "category": "drink",
+            "subcategory": "drinks",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": false,
+            "choices": [
+              {
+                "labelKey": "MENU.WODA.CHOICE_A",
+                "price": 7
+              },
+              {
+                "labelKey": "MENU.WODA.CHOICE_B",
+                "price": 12
+              }
+            ]
+          },
+          "quantity": 1,
+          "selectedChoice": {
+            "labelKey": "MENU.WODA.CHOICE_A",
+            "price": 7
+          }
+        }
+      ],
+      "tableNumber": 2,
+      "note": "",
+      "waiterNote": "",
+      "createdBy": "guest",
+      "history": [
+        {
+          "status": "new",
+          "changedAt": "2026-08-02T15:43:27.263Z"
+        }
+      ],
+      "createdAt": "2026-08-02T15:43:27.263Z",
+      "id": 4
+    },
+    {
+      "status": "preparing",
       "waiterReady": true,
       "chefReady": false,
       "items": [
         {
           "product": {
-            "id": 1,
-            "nameKey": "MENU.KOTLET_SCHABOWY.NAME",
-            "shortInfoKey": "MENU.KOTLET_SCHABOWY.SHORT",
-            "infoKey": "MENU.KOTLET_SCHABOWY.INFO",
+            "id": 8,
+            "nameKey": "MENU.PIERS_W_SEZAMIE.NAME",
+            "infoKey": "MENU.PIERS_W_SEZAMIE.INFO",
+            "shortInfoKey": "MENU.PIERS_W_SEZAMIE.SHORT",
             "price": 42,
-            "image": "images/food/kotlet-schabowy.webp",
+            "image": "images/food/piers-sezam.webp",
             "category": "food",
             "subcategory": "main-dishes",
             "isPopular": false,
             "forcePopup": false,
             "choices": [
               {
-                "labelKey": "MENU.KOTLET_SCHABOWY.CHOICE_A",
-                "adminLabel": {
-                  "pl": "Frytki",
-                  "en": "French fries",
-                  "ger": "Pommes frites",
-                  "jpn": "フライドポテト",
-                  "ukr": "Картопля фрі"
-                },
+                "labelKey": "MENU.PIERS_W_SEZAMIE.CHOICE_A",
                 "price": 42
               },
               {
-                "labelKey": "MENU.KOTLET_SCHABOWY.CHOICE_B",
-                "adminLabel": {
-                  "pl": "Ziemniaczki ze skórką",
-                  "en": "Skin-on potatoes",
-                  "ger": "Kartoffeln mit Schale",
-                  "jpn": "皮付きポテト",
-                  "ukr": "Картопля в шкірці"
-                },
+                "labelKey": "MENU.PIERS_W_SEZAMIE.CHOICE_B",
                 "price": 42
               },
               {
-                "labelKey": "MENU.KOTLET_SCHABOWY.CHOICE_C",
-                "adminLabel": {
-                  "pl": "Ziemniaki gotowane",
-                  "en": "Boiled potatoes",
-                  "ger": "Salzkartoffeln",
-                  "jpn": "茹でじゃがいも",
-                  "ukr": "Варена картопля"
-                },
+                "labelKey": "MENU.PIERS_W_SEZAMIE.CHOICE_C",
                 "price": 42
               }
-            ],
-            "isHidden": true,
-            "adminName": {
-              "pl": "Kotlet Schabowy",
-              "en": "Breaded Pork Cutlet",
-              "ger": "Schweineschnitzel",
-              "jpn": "豚ロースカツ",
-              "ukr": "Відбивна зі свинини"
-            },
-            "adminInfo": {
-              "pl": "Tradycyjny panierowany kotlet schabowy smażony na złoty kolor. Do wyboru frytki lub ziemniaczki ze skórką, podawany z bukietem surówek.",
-              "en": "Traditional breaded pork cutlet, fried until golden and crispy. Served with a choice of French fries or skin-on potatoes, accompanied by a selection of fresh salads.",
-              "ger": "Traditionelles paniertes Schweineschnitzel, goldbraun und knusprig gebraten. Serviert mit Pommes frites oder Kartoffeln mit Schale nach Wahl sowie einem Salatbouquet.",
-              "jpn": "伝統的な豚ロースカツを香ばしく黄金色に揚げました。フライドポテトまたは皮付きポテトからお選びいただけます。サラダの盛り合わせ付き。",
-              "ukr": "Відбивна зі свинини"
-            },
-            "adminShortInfo": {
-              "pl": "( 1,3 )",
-              "en": "( 1,3 )",
-              "ger": "( 1,3 )",
-              "jpn": "( 1,3 )",
-              "ukr": "( 1,3 )"
-            },
-            "badge": "",
-            "showInfoInMenu": false
+            ]
           },
-          "quantity": 2,
+          "quantity": 1,
           "selectedChoice": {
-            "labelKey": "MENU.KOTLET_SCHABOWY.CHOICE_B",
-            "adminLabel": {
-              "pl": "Ziemniaczki ze skórką",
-              "en": "Skin-on potatoes",
-              "ger": "Kartoffeln mit Schale",
-              "jpn": "皮付きポテト",
-              "ukr": "Картопля в шкірці"
-            },
+            "labelKey": "MENU.PIERS_W_SEZAMIE.CHOICE_B",
             "price": 42
           }
+        },
+        {
+          "product": {
+            "id": 8,
+            "nameKey": "MENU.PIERS_W_SEZAMIE.NAME",
+            "infoKey": "MENU.PIERS_W_SEZAMIE.INFO",
+            "shortInfoKey": "MENU.PIERS_W_SEZAMIE.SHORT",
+            "price": 42,
+            "image": "images/food/piers-sezam.webp",
+            "category": "food",
+            "subcategory": "main-dishes",
+            "isPopular": false,
+            "forcePopup": false,
+            "choices": [
+              {
+                "labelKey": "MENU.PIERS_W_SEZAMIE.CHOICE_A",
+                "price": 42
+              },
+              {
+                "labelKey": "MENU.PIERS_W_SEZAMIE.CHOICE_B",
+                "price": 42
+              },
+              {
+                "labelKey": "MENU.PIERS_W_SEZAMIE.CHOICE_C",
+                "price": 42
+              }
+            ]
+          },
+          "quantity": 1,
+          "selectedChoice": {
+            "labelKey": "MENU.PIERS_W_SEZAMIE.CHOICE_A",
+            "price": 42
+          }
+        },
+        {
+          "product": {
+            "id": 20,
+            "nameKey": "MENU.POMIDOROWA.NAME",
+            "shortInfoKey": "MENU.POMIDOROWA.SHORT",
+            "infoKey": "MENU.POMIDOROWA.INFO",
+            "price": 18,
+            "category": "food",
+            "subcategory": "soups",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": false
+          },
+          "quantity": 2
+        },
+        {
+          "product": {
+            "id": 32,
+            "nameKey": "MENU.PUCHAR_LODOWY.NAME",
+            "infoKey": "MENU.PUCHAR_LODOWY.INFO",
+            "price": 24,
+            "category": "food",
+            "subcategory": "desserts",
+            "isPopular": false,
+            "forcePopup": false,
+            "showInfoInMenu": false
+          },
+          "quantity": 2
         }
       ],
-      "tableNumber": 0,
+      "tableNumber": 5,
       "note": "",
-      "waiterNote": "sos",
-      "createdBy": "waiter",
+      "waiterNote": "",
+      "createdBy": "guest",
       "history": [
         {
           "status": "new",
-          "changedAt": "2026-08-01T18:20:50.102Z"
+          "changedAt": "2026-08-02T15:47:02.548Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-08-02T16:34:44.514Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-08-03T17:26:01.219Z"
         }
       ],
-      "createdAt": "2026-08-01T18:20:50.102Z",
-      "id": 18
+      "createdAt": "2026-08-02T15:47:02.548Z",
+      "id": 5
     }
   ]
 }
