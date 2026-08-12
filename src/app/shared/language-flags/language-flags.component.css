@@ -26,12 +26,11 @@
 
 @media (min-width: 768px) {
   .btns-container {
-    padding: 0 17dvw;
+    padding: 0 0;
+    margin: 0 auto;
+    width: 520px;
   }
 }
 
 @media (min-width: 1024px) {
-  .btns-container {
-    padding: 0 200px;
-  }
 }

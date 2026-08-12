@@ -1,0 +1,9 @@
+@media (min-width: 768px) {
+  .order-cards-content-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .single-card-wrapper {
+    flex-basis: 50%;
+  }
+}

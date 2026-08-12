@@ -1,3 +1,9 @@
-@if(allOrders){ @for(order of filteredOrders; track order.id){
-<app-order-history-card [order]="order"></app-order-history-card>
-}}
+@if(allOrders){
+<div class="order-cards-content-wrapper">
+  @for(order of filteredOrders; track order.id){
+  <div class="single-card-wrapper">
+    <app-order-history-card [order]="order"></app-order-history-card>
+  </div>
+  }
+</div>
+}

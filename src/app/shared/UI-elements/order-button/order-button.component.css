@@ -14,6 +14,7 @@
 .order-button {
   width: 100%;
   height: 7vh;
+  max-height: 65px;
   min-height: 40px;
   background-color: var(--main-color);
   color: var(--main-font-color);
@@ -81,12 +82,17 @@
 
 @media (min-width: 768px) {
   .order-container {
-    margin: 10px auto;
-    max-width: 700px;
-    padding: 20px 50px;
+    margin: 0 auto;
+    padding-top: 30px;
   }
   .order-button {
+    margin: 0 auto;
     height: 50px;
+
+    min-height: 50px;
+  }
+  .arrow-icon {
+    margin-right: 15px;
   }
   .button-text {
     margin-left: 20px;
@@ -97,19 +103,13 @@
     margin: 0;
     padding: 0;
   }
+  .in-menu.order-container,
+  .active {
+    padding: 0;
+  }
 }
 
 @media (min-width: 1024px) {
-  .order-button {
-    min-height: 50px;
-  }
-  .arrow-icon {
-    margin-right: 15px;
-  }
-  .button-text {
-    margin-left: 20px;
-    font-size: 18px;
-  }
   .cart-qty {
     margin-right: 20px;
   }

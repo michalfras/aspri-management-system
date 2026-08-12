@@ -1,4 +1,4 @@
-<div class="alergens" [class.in-home]="inHome">
+<div class="alergens" [class.in-home]="inHome" [class.in-menu]="!inHome">
   <h1 (click)="toggleAlergens()">{{ "GENERAL.ALERGENS" | translate }}</h1>
 </div>
 <div class="alergens-content" [class.active]="showAlergens">

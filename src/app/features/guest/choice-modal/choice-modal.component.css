@@ -250,3 +250,11 @@ img {
     width: 700px;
   }
 }
+@media (min-width: 1024px) {
+  .navigate-btns {
+    display: none;
+  }
+  .badge-wrapper {
+    display: none;
+  }
+}

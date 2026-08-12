@@ -338,6 +338,7 @@ li {
     display: flex;
     justify-content: center;
     align-items: center;
+    transform: translateX(-20px);
   }
   .delete-button {
     height: 50px;
@@ -346,13 +347,12 @@ li {
     left: 0;
     right: 0;
     margin: 0 auto;
-    width: 650px;
+    width: 600px;
   }
   .order-button-wrapper {
     margin: 0;
     padding-right: 15px;
     flex: 1;
-    transform: translateY(-20px) translateX(-20px);
   }
   .delete-button {
     transform: translateX(50px);

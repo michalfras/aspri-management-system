@@ -45,6 +45,7 @@ h2 span {
     margin: 5px auto;
     width: 400px;
   }
-}
-@media (min-width: 1024px) {
+  .account-form {
+    max-width: 700px;
+  }
 }

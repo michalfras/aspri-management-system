@@ -582,7 +582,7 @@
       "subcategory": "cold-drinks",
       "isPopular": true,
       "forcePopup": false,
-      "showInfoInMenu": true,
+      "showInfoInMenu": false,
       "choices": [
         {
           "labelKey": "MENU.COLA.CHOICE_A",
@@ -1967,8 +1967,8 @@
       "id": 1
     },
     {
-      "status": "new",
-      "waiterReady": false,
+      "status": "completed",
+      "waiterReady": true,
       "chefReady": false,
       "items": [
         {
@@ -2039,13 +2039,21 @@
         {
           "status": "new",
           "changedAt": "2026-08-02T15:42:11.446Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-08-12T18:21:15.826Z"
+        },
+        {
+          "status": "completed",
+          "changedAt": "2026-08-12T18:21:19.102Z"
         }
       ],
       "createdAt": "2026-08-02T15:42:11.446Z",
       "id": 2
     },
     {
-      "status": "new",
+      "status": "preparing",
       "waiterReady": false,
       "chefReady": false,
       "items": [
@@ -2102,14 +2110,18 @@
         {
           "status": "new",
           "changedAt": "2026-08-02T15:42:49.286Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-08-12T18:21:14.008Z"
         }
       ],
       "createdAt": "2026-08-02T15:42:49.286Z",
       "id": 3
     },
     {
-      "status": "new",
-      "waiterReady": false,
+      "status": "completed",
+      "waiterReady": true,
       "chefReady": true,
       "items": [
         {
@@ -2163,15 +2175,27 @@
         {
           "status": "new",
           "changedAt": "2026-08-02T15:43:27.263Z"
+        },
+        {
+          "status": "preparing",
+          "changedAt": "2026-08-12T18:21:13.291Z"
+        },
+        {
+          "status": "ready",
+          "changedAt": "2026-08-12T18:21:14.513Z"
+        },
+        {
+          "status": "completed",
+          "changedAt": "2026-08-12T18:21:15.230Z"
         }
       ],
       "createdAt": "2026-08-02T15:43:27.263Z",
       "id": 4
     },
     {
-      "status": "preparing",
+      "status": "completed",
       "waiterReady": true,
-      "chefReady": false,
+      "chefReady": true,
       "items": [
         {
           "product": {
@@ -2285,6 +2309,14 @@
         {
           "status": "preparing",
           "changedAt": "2026-08-03T17:26:01.219Z"
+        },
+        {
+          "status": "ready",
+          "changedAt": "2026-08-12T18:19:17.821Z"
+        },
+        {
+          "status": "completed",
+          "changedAt": "2026-08-12T18:21:12.425Z"
         }
       ],
       "createdAt": "2026-08-02T15:47:02.548Z",
