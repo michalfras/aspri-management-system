@@ -157,7 +157,7 @@ ng serve --host 0.0.0.0
 
 Open the application in your browser:
 
-http://localhost:4200
+http://localhost:4200/?access=N7vQ2xLp8MzK4RwHc9
 
 > **Note:** This application follows a mobile-first design and provides the best experience when tested on a smartphone.
 
